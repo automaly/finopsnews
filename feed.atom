@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://automaly.github.io/finopsnews/index.html</id>
     <title>Dynamics 365 Finance &amp; Operations Feeds</title>
-    <updated>2026-11-29T04:46:40.112Z</updated>
+    <updated>2026-11-30T05:21:21.856Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://automaly.github.io/finopsnews/index.html"/>
     <link rel="self" href="https://automaly.github.io/finopsnews/feed.atom"/>
@@ -34,6 +34,16 @@ Optimize your Distribution Process with Advanced Warehouse Management System
 How to Choose a Mobile Computer to use with Business Central]]></summary>
         <author>
             <name>Insight Works</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Microsoft Ignite 2026: The Evolution of Cloud Databases and AI-Ready Data Architecture]]></title>
+        <id>https://365community.online/microsoft-ignite-2026-the-evolution-of-cloud-databases-and-ai-ready-data-architecture</id>
+        <link href="https://365community.online/microsoft-ignite-2026-the-evolution-of-cloud-databases-and-ai-ready-data-architecture"/>
+        <updated>2026-11-27T20:05:45.000Z</updated>
+        <summary type="html"><![CDATA[Microsoft Ignite 2026 — Database Perspective From a database and data-platform perspective, Microsoft Ignite is important because Microsoft’s strategy is evolving beyond traditional relational databases toward AI-powered data platforms, cloud-native databases, real-time analytics, and agentic AI applications. For database architects, data engineers,…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
         </author>
     </entry>
     <entry>
@@ -489,6 +499,21 @@ The Evolution of Scheduling for Process Manufacturers
 Inventory Tracking Features in Microsoft Dynamics® GP]]></summary>
         <author>
             <name>Eclipse Corporation</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GitHub Integration for Dynamics 365 Business Central ARVO Delivers the Code, Your Developers Merge It]]></title>
+        <id>https://erpsoftwareblog.com/?p=159642</id>
+        <link href="https://erpsoftwareblog.com/2026/11/github-integration-for-dynamics-365-business-central-arvo-delivers-the-code-your-developers-merge-it/"/>
+        <updated>2026-11-25T16:57:09.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+ARVO now delivers its code into your own GitHub repository as a pull request. Here is how it works, what you need to get started, and what it changes for […]
+The post GitHub Integration for Dynamics 365 Business Central ARVO Delivers the Code, Your Developers Merge It appeared first on ERP Software Blog.
+Why Finance Teams Need Real-Time Visibility Across ERP and CRM
+Heads Up: Successful Forecasting and Demand Planning with AGR
+WebSan Solutions Inc. Invites You to Our Third Annual Interactive Virtual Half-Day Conference: Dynamics Virtual Launchpad!]]></summary>
+        <author>
+            <name>Bluefort</name>
         </author>
     </entry>
     <entry>
@@ -113646,93 +113671,6 @@ Dynamics 365 Business Central and Industry-Tailored Functionality
 Microsoft Dynamics 365 Business Central: Advanced Reporting and Budgeting]]></summary>
         <author>
             <name>DLD Business Solutions, Inc.</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ChatGPT Search reviews Inogic’s App Suite for Microsoft Dynamics 365 CRM!]]></title>
-        <id>https://365community.online/chatgpt-search-reviews-inogics-app-suite-for-microsoft-dynamics-365-crm</id>
-        <link href="https://365community.online/chatgpt-search-reviews-inogics-app-suite-for-microsoft-dynamics-365-crm"/>
-        <updated>2024-11-30T09:54:20.000Z</updated>
-        <summary type="html"><![CDATA[With the tsunami of AI Development, we are witnessing something new every day. ChatGPT Search plugin is one of the newest plugins that the world is raving about. It is a buzz that the results are friendlier, updated, sourced, and well-presented. Let us get an introduction from the horse’s mouth! Sounds intelligent, eh? Let me […]]]></summary>
-        <author>
-            <name>Inogic</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Microsoft Endpoint Configuration Manager (MECM) | What is SCCM in Telugu | MindMajix – YouTube]]></title>
-        <id>https://365community.online/microsoft-endpoint-configuration-manager-mecm-what-is-sccm-in-telugu-mindmajix-youtube</id>
-        <link href="https://365community.online/microsoft-endpoint-configuration-manager-mecm-what-is-sccm-in-telugu-mindmajix-youtube"/>
-        <updated>2024-11-30T07:30:04.000Z</updated>
-        <summary type="html"><![CDATA[In this detailed video, we dive into everything you need to know about Microsoft SCCM (System Center Configuration Manager), now known as Microsoft Endpoint Configuration Manager (MECM). We cover what SCCM is, its different versions and evolution, and the key features that make it indispensable for IT teams. You’ll learn about its major benefits in […]]]></summary>
-        <author>
-            <name>365 Community Online</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Canadian HST and GST to be set to ZERO-PERCENT for 2 months over the Holidays]]></title>
-        <id>https://erpsoftwareblog.com/?p=121384</id>
-        <link href="https://erpsoftwareblog.com/2024/11/canadian-hst-and-gst-to-be-set-to-zero-percent-for-2-months-over-the-holidays/"/>
-        <updated>2024-11-29T21:07:16.000Z</updated>
-        <summary type="html"><![CDATA[xxx
-Your Dynamics GP Tax Tables may need to be updated based on Canadian government stimulus for an approved a retail tax break (0% HST/GST) down from 13% to 15% sales tax on select items for a two-month period ending Feb 15, 2025.
-The post Canadian HST and GST to be set to ZERO-PERCENT for 2 months over the Holidays appeared first on ERP Software Blog.
-Private Cloud Hosting for Dynamics GP: A Strategic Move for Enhanced Performance and Security in 2024
-Video Recording - Dynamics GP 18.5 What's New in 2023
-April 4th News - Microsoft Announces price increases for Dynamics GP]]></summary>
-        <author>
-            <name>GP Support North</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to filter messages in Azure Service Bus using Logic apps as Sender and Receiver]]></title>
-        <id>https://365community.online/how-to-filter-messages-in-azure-service-bus-using-logic-apps-as-sender-and-receiver</id>
-        <link href="https://365community.online/how-to-filter-messages-in-azure-service-bus-using-logic-apps-as-sender-and-receiver"/>
-        <updated>2024-11-29T19:33:03.000Z</updated>
-        <summary type="html"><![CDATA[Service bus Subscribers can define which messages they want to receive from a topic. These messages are specified in the form of one or more named subscription rules. Each rule consists of a filter condition that selects particular message Correlation Filter: This filter focusses on message`s user and system properties. For instance, in the below screenshot , […]]]></summary>
-        <author>
-            <name>Anitha Santosh</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to filter messages in Azure Service Bus using Logic apps as Sender and Receiver]]></title>
-        <id>http://anithasantosh.wordpress.com/?p=3659</id>
-        <link href="https://anithasantosh.wordpress.com/2024/11/29/how-to-filter-messages-in-azure-service-bus-using-logic-apps-as-sender-and-receiver/"/>
-        <updated>2024-11-29T19:33:03.000Z</updated>
-        <summary type="html"><![CDATA[Service bus Subscribers can define which messages they want to receive from a topic. These messages are specified in the form of one or more named subscription rules. Each rule consists of a filter condition that selects particular message Correlation Filter: This … Continue reading →]]></summary>
-        <author>
-            <name>AnithaEswaran</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Using Power Pages Web Application firewall to Rate limit Web API calls]]></title>
-        <id>https://365community.online/using-power-pages-web-application-firewall-to-rate-limit-web-api-calls</id>
-        <link href="https://365community.online/using-power-pages-web-application-firewall-to-rate-limit-web-api-calls"/>
-        <updated>2024-11-29T17:46:11.000Z</updated>
-        <summary type="html"><![CDATA[In some scenarios where you have a custom Power Pages website that leverages the web API for specific pieces of functionality, you might want to add some rate limiting to it so users cannot overuse the API (for example by creating a script to abuse it and running it using chrome developer tools). Enable Web […]]]></summary>
-        <author>
-            <name>michelcarlo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Docentric AX 3.4.9 Released]]></title>
-        <id>https://ax.docentric.com/?p=29950</id>
-        <link href="https://ax.docentric.com/docentric-ax-3-4-9-released/"/>
-        <updated>2024-11-29T17:39:02.000Z</updated>
-        <summary type="html"><![CDATA[Great news! 📢 Docentric version 3.4.9 is here 🚀. This version is packed with Free Edition features, and some of them are just fabulous 🤩 We’ve recently put together the Docentric Free Edition Manifesto to give you a clear overview of what this free toolkit […]
-The post Docentric AX 3.4.9 Released appeared first on Docentric AX.]]></summary>
-        <author>
-            <name>Ana Gligorijevic</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Email Collection Letters without Attached Report in D365FO]]></title>
-        <id>https://ax.docentric.com/?p=29561</id>
-        <link href="https://ax.docentric.com/email-collection-letters-without-attached-report-in-d365fo/"/>
-        <updated>2024-11-29T16:58:43.000Z</updated>
-        <summary type="html"><![CDATA[SSRS framework improved by Docentric offers powerful emailing capabilities, integrated in the process of report posting and printing, supporting execution in batch. There are scenarios such as emailing collection letters or return acknowledgments when you don't need to send an email to the customer with […]
-The post Email Collection Letters without Attached Report in D365FO appeared first on Docentric AX.]]></summary>
-        <author>
-            <name>Jovica Zivkovic</name>
         </author>
     </entry>
     <entry>

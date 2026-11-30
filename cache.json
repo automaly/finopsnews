@@ -1597,6 +1597,16 @@
           "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/2026-11-How-to-Plan-a-Dynamics-ERP-Document-Migration_2.png"
         },
         {
+          "id": "https://erpsoftwareblog.com/?p=159642",
+          "author": "Bluefort",
+          "description": "xxx\nARVO now delivers its code into your own GitHub repository as a pull request. Here is how it works, what you need to get started, and what it changes for […]\nThe post GitHub Integration for Dynamics 365 Business Central ARVO Delivers the Code, Your Developers Merge It appeared first on ERP Software Blog.\nWhy Finance Teams Need Real-Time Visibility Across ERP and CRM\nHeads Up: Successful Forecasting and Demand Planning with AGR\nWebSan Solutions Inc. Invites You to Our Third Annual Interactive Virtual Half-Day Conference: Dynamics Virtual Launchpad!",
+          "link": "https://erpsoftwareblog.com/2026/11/github-integration-for-dynamics-365-business-central-arvo-delivers-the-code-your-developers-merge-it/",
+          "publishedOn": "2026-11-25T16:57:09.000Z",
+          "wordCount": 8308,
+          "title": "GitHub Integration for Dynamics 365 Business Central ARVO Delivers the Code, Your Developers Merge It",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Bluefort-GitHub-Integration-for-Dynamics-365-Business-Central.png"
+        },
+        {
           "id": "https://erpsoftwareblog.com/?p=158120",
           "author": "2-Controlware",
           "description": "xxx\nAn AI agent in Business Central has its own user account, permission sets, and a list of people who can configure it. This article covers how to govern Payables, Sales Order, and Expense agents as identities: ownership, least privilege, segregation of duties with human reviewers, the audit trail, and a periodic review.\nThe post Business Central AI Agent Permissions: Ownership, SoD, and Audit appeared first on ERP Software Blog.\nWhen Business Central Customization Makes Sense\nhat 10 Years of ERP Evolution Can Teach Us\nWhy Manufacturers Need ERP and eCommerce Integration",
@@ -41750,16 +41760,6 @@
           "wordCount": 7727,
           "title": "On-Premises ERP Risks Vs. Dynamics 365 BC",
           "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/2024-11-On-Premises-ERP-Risks-Dynamics-365BC-Saves-the-Day_1200-x-628.png"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=121384",
-          "author": "GP Support North",
-          "description": "xxx\nYour Dynamics GP Tax Tables may need to be updated based on Canadian government stimulus for an approved a retail tax break (0% HST/GST) down from 13% to 15% sales tax on select items for a two-month period ending Feb 15, 2025.\nThe post Canadian HST and GST to be set to ZERO-PERCENT for 2 months over the Holidays appeared first on ERP Software Blog.\nPrivate Cloud Hosting for Dynamics GP: A Strategic Move for Enhanced Performance and Security in 2024\nVideo Recording - Dynamics GP 18.5 What's New in 2023\nApril 4th News - Microsoft Announces price increases for Dynamics GP",
-          "link": "https://erpsoftwareblog.com/2024/11/canadian-hst-and-gst-to-be-set-to-zero-percent-for-2-months-over-the-holidays/",
-          "publishedOn": "2024-11-29T21:07:16.000Z",
-          "wordCount": 7382,
-          "title": "Canadian HST and GST to be set to ZERO-PERCENT for 2 months over the Holidays",
-          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/GP-Support-North-America-Flags-1.jpg"
         }
       ]
     },
@@ -42775,6 +42775,16 @@
       "feedUrl": "https://365community.online/feed",
       "siteUrl": "https://365community.online",
       "articles": [
+        {
+          "id": "https://365community.online/microsoft-ignite-2026-the-evolution-of-cloud-databases-and-ai-ready-data-architecture",
+          "author": "Microsoft Tech Community",
+          "description": "Microsoft Ignite 2026 — Database Perspective From a database and data-platform perspective, Microsoft Ignite is important because Microsoft’s strategy is evolving beyond traditional relational databases toward AI-powered data platforms, cloud-native databases, real-time analytics, and agentic AI applications. For database architects, data engineers,…",
+          "link": "https://365community.online/microsoft-ignite-2026-the-evolution-of-cloud-databases-and-ai-ready-data-architecture",
+          "publishedOn": "2026-11-27T20:05:45.000Z",
+          "wordCount": 2532,
+          "title": "Microsoft Ignite 2026: The Evolution of Cloud Databases and AI-Ready Data Architecture",
+          "imageUrl": null
+        },
         {
           "id": "https://365community.online/microsoft-agent-365-the-controls-that-come-after-the-identity-part-2",
           "author": "Richa Pandit",
@@ -81274,46 +81284,6 @@
           "wordCount": 1012,
           "title": "AI Strategy: Partnering for Faster Success in Your Business – YouTube",
           "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/chatgpt-search-reviews-inogics-app-suite-for-microsoft-dynamics-365-crm",
-          "author": "Inogic",
-          "description": "With the tsunami of AI Development, we are witnessing something new every day. ChatGPT Search plugin is one of the newest plugins that the world is raving about. It is a buzz that the results are friendlier, updated, sourced, and well-presented. Let us get an introduction from the horse’s mouth! Sounds intelligent, eh? Let me […]",
-          "link": "https://365community.online/chatgpt-search-reviews-inogics-app-suite-for-microsoft-dynamics-365-crm",
-          "publishedOn": "2024-11-30T09:54:20.000Z",
-          "wordCount": 1367,
-          "title": "ChatGPT Search reviews Inogic’s App Suite for Microsoft Dynamics 365 CRM!",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/microsoft-endpoint-configuration-manager-mecm-what-is-sccm-in-telugu-mindmajix-youtube",
-          "author": null,
-          "description": "In this detailed video, we dive into everything you need to know about Microsoft SCCM (System Center Configuration Manager), now known as Microsoft Endpoint Configuration Manager (MECM). We cover what SCCM is, its different versions and evolution, and the key features that make it indispensable for IT teams. You’ll learn about its major benefits in […]",
-          "link": "https://365community.online/microsoft-endpoint-configuration-manager-mecm-what-is-sccm-in-telugu-mindmajix-youtube",
-          "publishedOn": "2024-11-30T07:30:04.000Z",
-          "wordCount": 1451,
-          "title": "Microsoft Endpoint Configuration Manager (MECM) | What is SCCM in Telugu | MindMajix – YouTube",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/how-to-filter-messages-in-azure-service-bus-using-logic-apps-as-sender-and-receiver",
-          "author": "Anitha Santosh",
-          "description": "Service bus Subscribers can define which messages they want to receive from a topic. These messages are specified in the form of one or more named subscription rules. Each rule consists of a filter condition that selects particular message Correlation Filter: This filter focusses on message`s user and system properties. For instance, in the below screenshot , […]",
-          "link": "https://365community.online/how-to-filter-messages-in-azure-service-bus-using-logic-apps-as-sender-and-receiver",
-          "publishedOn": "2024-11-29T19:33:03.000Z",
-          "wordCount": 1106,
-          "title": "How to filter messages in Azure Service Bus using Logic apps as Sender and Receiver",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/using-power-pages-web-application-firewall-to-rate-limit-web-api-calls",
-          "author": "michelcarlo",
-          "description": "In some scenarios where you have a custom Power Pages website that leverages the web API for specific pieces of functionality, you might want to add some rate limiting to it so users cannot overuse the API (for example by creating a script to abuse it and running it using chrome developer tools). Enable Web […]",
-          "link": "https://365community.online/using-power-pages-web-application-firewall-to-rate-limit-web-api-calls",
-          "publishedOn": "2024-11-29T17:46:11.000Z",
-          "wordCount": 1237,
-          "title": "Using Power Pages Web Application firewall to Rate limit Web API calls",
-          "imageUrl": null
         }
       ]
     },
@@ -82854,16 +82824,6 @@
           "wordCount": 3704,
           "title": "Debugging Test/UAT Data from Development VM in D365FO: Configuration and Best Practice",
           "imageUrl": "https://anithasantosh.wordpress.com/wp-content/uploads/2025/01/image-11.png"
-        },
-        {
-          "id": "http://anithasantosh.wordpress.com/?p=3659",
-          "author": "AnithaEswaran",
-          "description": "Service bus Subscribers can define which messages they want to receive from a topic. These messages are specified in the form of one or more named subscription rules. Each rule consists of a filter condition that selects particular message Correlation Filter: This … Continue reading →",
-          "link": "https://anithasantosh.wordpress.com/2024/11/29/how-to-filter-messages-in-azure-service-bus-using-logic-apps-as-sender-and-receiver/",
-          "publishedOn": "2024-11-29T19:33:03.000Z",
-          "wordCount": 3342,
-          "title": "How to filter messages in Azure Service Bus using Logic apps as Sender and Receiver",
-          "imageUrl": "https://anithasantosh.wordpress.com/wp-content/uploads/2024/11/image-26.png"
         }
       ]
     },
@@ -88148,26 +88108,6 @@
           "wordCount": 12706,
           "title": "Copy Text to Clipboard in D365FO",
           "imageUrl": "https://ax.docentric.com/wp-content/uploads/2024/12/D365Blog_CopyToClipboard_TitleImage.png"
-        },
-        {
-          "id": "https://ax.docentric.com/?p=29950",
-          "author": "Ana Gligorijevic",
-          "description": "Great news! 📢 Docentric version 3.4.9 is here 🚀. This version is packed with Free Edition features, and some of them are just fabulous 🤩 We’ve recently put together the Docentric Free Edition Manifesto to give you a clear overview of what this free toolkit […]\nThe post Docentric AX 3.4.9 Released appeared first on Docentric AX.",
-          "link": "https://ax.docentric.com/docentric-ax-3-4-9-released/",
-          "publishedOn": "2024-11-29T17:39:02.000Z",
-          "wordCount": 11927,
-          "title": "Docentric AX 3.4.9 Released",
-          "imageUrl": null
-        },
-        {
-          "id": "https://ax.docentric.com/?p=29561",
-          "author": "Jovica Zivkovic",
-          "description": "SSRS framework improved by Docentric offers powerful emailing capabilities, integrated in the process of report posting and printing, supporting execution in batch. There are scenarios such as emailing collection letters or return acknowledgments when you don't need to send an email to the customer with […]\nThe post Email Collection Letters without Attached Report in D365FO appeared first on Docentric AX.",
-          "link": "https://ax.docentric.com/email-collection-letters-without-attached-report-in-d365fo/",
-          "publishedOn": "2024-11-29T16:58:43.000Z",
-          "wordCount": 11659,
-          "title": "Email Collection Letters without Attached Report in D365FO",
-          "imageUrl": "https://ax.docentric.com/wp-content/uploads/2024/11/D365Blog_EmailCollectionLettersWithoutAttachedReport_Topic.png"
         }
       ]
     },
