@@ -1331,16 +1331,6 @@
           "wordCount": 4392,
           "title": "Advent of 2024, Day 2 – Microsoft Azure AI – Working with Azure AI Foundry",
           "imageUrl": "https://s0.wp.com/i/blank.jpg"
-        },
-        {
-          "id": "http://tomaztsql.wordpress.com/?p=10101",
-          "author": "tomaztsql",
-          "description": "Microsoft Azure offers multiple services that enable developers to build amazing AI-powered solutions. Azure AI Foundry brings these services together in a single unified experience for AI development on the Azure cloud platform. Until now, developers needed to work with…\nRead more ›",
-          "link": "https://tomaztsql.wordpress.com/2024/12/01/advent-of-2024-day-1-microsoft-azure-ai-what-is-foundry/",
-          "publishedOn": "2024-12-01T18:58:00.000Z",
-          "wordCount": 4629,
-          "title": "Advent of 2024, Day 1 – Microsoft Azure AI – What is Foundry?",
-          "imageUrl": "https://tomaztsql.wordpress.com/wp-content/uploads/2024/12/image-1.png"
         }
       ]
     },
@@ -1366,6 +1356,111 @@
       "feedUrl": "https://erpsoftwareblog.com/feed/",
       "siteUrl": "https://erpsoftwareblog.com/",
       "articles": [
+        {
+          "id": "https://erpsoftwareblog.com/?p=159738",
+          "author": "Insight Works",
+          "description": "xxx\nInsight Works added 10 new Microsoft Partners to its global reseller network across six countries.\nThe post 10 new Microsoft Partners join the Insight Works reseller network appeared first on ERP Software Blog.\nWarehouse Insight Now Available for Dynamics 365 Business Central\nOptimize your Distribution Process with Advanced Warehouse Management System\nHow to Choose a Mobile Computer to use with Business Central",
+          "link": "https://erpsoftwareblog.com/2026/12/insight-works-welcomes-10-new-microsoft-partners/",
+          "publishedOn": "2026-12-01T12:00:02.000Z",
+          "wordCount": 8026,
+          "title": "10 new Microsoft Partners join the Insight Works reseller network",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/10-new-Microsoft-Partners-join-the-Insight-Works-reseller-network.jpg"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=159757",
+          "author": "Folio3 Dynamics",
+          "description": "xxx\nThe Digital Agriculture Summit will hold its sixth edition on Thursday, March 11, 2027, at the Computer History Museum in Mountain View, California. The one-day summit will bring together 200 […]\nThe post Digital Agriculture Summit Returns for Its 6th Edition, Convening 130+ C-Level Executives on Where Agriculture Is Heading appeared first on ERP Software Blog.\nBetter Information = Stronger Company in Tough Economy\nHassle Free Upgrades with Dynamics GP Resellers!\nWith Microsoft Dynamics GP, you really can have it all! Here's how...",
+          "link": "https://erpsoftwareblog.com/2026/12/digital-agriculture-summit/",
+          "publishedOn": "2026-12-01T08:20:13.000Z",
+          "wordCount": 7949,
+          "title": "Digital Agriculture Summit Returns for Its 6th Edition, Convening 130+ C-Level Executives on Where Agriculture Is Heading",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/DAS-2027-Event-Banner-1.png"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=159750",
+          "author": "Dynamics Square UK",
+          "description": "xxx\nMicrosoft Dynamics NAV has been a reliable ERP solution for thousands of businesses, helping manage finance, inventory, manufacturing, sales and day-to-day operations. However, as businesses grow and technology requirements evolve, […]\nThe post When Should Your Business Upgrade from Dynamics NAV to Business Central? appeared first on ERP Software Blog.\nWhen Business Central Customization Makes Sense\nhat 10 Years of ERP Evolution Can Teach Us\nWhy Manufacturers Need ERP and eCommerce Integration",
+          "link": "https://erpsoftwareblog.com/2026/12/when-should-your-business-upgrade-from-dynamics-nav-to-business-central/",
+          "publishedOn": "2026-12-01T07:46:37.000Z",
+          "wordCount": 9093,
+          "title": "When Should Your Business Upgrade from Dynamics NAV to Business Central?",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Upgrade-from-Dynamics-NAV-to-Business-Central.png"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=159741",
+          "author": "OnActuate",
+          "description": "xxx\nWhen your ERP and HCM work together, approved time, project and financial data flows between Business Central and Dayforce automatically, so you get more accurate project costing, stronger controls and […]\nThe post Business Central + Dayforce: What Changes When Your ERP and HCM Actually Work Together? appeared first on ERP Software Blog.\nHow to efficiently nurture leads through the sales process in Microsoft Dynamics 365?\nManaging Human Resources Through Microsoft Dynamics 365 Business Central\nWorkforce Management in Microsoft Dynamics 365:  Business Central & Integrity Data HRP Payroll and HR solutions have you covered.",
+          "link": "https://erpsoftwareblog.com/2026/11/business-central-dayforce-what-changes-when-your-erp-and-hcm-actually-work-together/",
+          "publishedOn": "2026-11-30T23:55:36.000Z",
+          "wordCount": 9602,
+          "title": "Business Central + Dayforce: What Changes When Your ERP and HCM Actually Work Together?",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/business-applications-integration.jpg"
+        },
+        {
+          "id": "https://www.erpsoftwareblog.com/?p=76398",
+          "author": "Integrity Data",
+          "description": "xxx\nConnected payroll, HR, and time processes can improve data accuracy, reporting, and the employee experience without forcing teams to maintain separate versions of the same information.  Key Takeaways  Payroll NOW […]\nThe post Dynamics 365 Business Central HR and Payroll: Reduce Duplicate Work with a Connected Approach appeared first on ERP Software Blog.\nAmplify Reporting with Power BI, Dynamics 365 Business Central and Payroll NOW\nWorkforce Management in Microsoft Dynamics 365:  Business Central & Integrity Data HRP Payroll and HR solutions have you covered.\nWill Your Payroll System Withstand the Pace of Change?",
+          "link": "https://erpsoftwareblog.com/2026/11/explore-dynamics-365-business-central-payroll-reporting-payroll-now/",
+          "publishedOn": "2026-11-30T21:10:53.000Z",
+          "wordCount": 8068,
+          "title": "Dynamics 365 Business Central HR and Payroll: Reduce Duplicate Work with a Connected Approach",
+          "enclosure": {
+            "url": "https://erpsoftwareblog.com/wp-content/uploads/Integrity-Data-HRP-Overview-1.mp4",
+            "length": "11133223",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Payroll-NOW-Payroll-Setup.jpg"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=159198",
+          "author": "Insight Works",
+          "description": "xxx\nA handheld scanner for Business Central should be a rugged Android device with a built-in scan engine.\nThe post Choosing a handheld scanner for Business Central: Android, tiers and checks appeared first on ERP Software Blog.\nWarehouse Insight Now Available for Dynamics 365 Business Central\nOptimize your Distribution Process with Advanced Warehouse Management System\nHow to Choose a Mobile Computer to use with Business Central",
+          "link": "https://erpsoftwareblog.com/2026/11/handheld-scanner-for-business-central/",
+          "publishedOn": "2026-11-30T21:00:15.000Z",
+          "wordCount": 9374,
+          "title": "Choosing a handheld scanner for Business Central: Android, tiers and checks",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Choosing-a-handheld-scanner-for-Business-Central-Android-tiers-and-checks.jpg"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=159656",
+          "author": "commercebuild",
+          "description": "xxx\nMoving B2B sales online can help manufacturers and distributors improve operational efficiency, simplify purchasing, and support business growth. However, for organizations using Microsoft Dynamics 365 Business Central, implementing eCommerce involves […]\nThe post 10 B2B eCommerce Mistakes Business Central Users Should Avoid appeared first on ERP Software Blog.\nTop 5 Dynamics 365 Business Central and NAV Add-Ons that will Transform your Business Process\nCut Costs, Save Time with LS Central for your Retail Business\n5 things to consider when opening an Online Retail Store",
+          "link": "https://erpsoftwareblog.com/2026/11/10-b2b-ecommerce-mistakes-business-central-users-should-avoid/",
+          "publishedOn": "2026-11-30T17:50:56.000Z",
+          "wordCount": 8894,
+          "title": "10 B2B eCommerce Mistakes Business Central Users Should Avoid",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Blog-cover-·-1200×588@1x-1.png"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=159753",
+          "author": "Dynamics Square UK",
+          "description": "xxx\nMany growing businesses start with Sage to manage accounting, invoicing, payroll or day-to-day financial operations. For smaller organisations, Sage can provide a practical way to manage finances and maintain accounting […]\nThe post 7 Signs Your Business Has Outgrown Sage and Needs Business Central appeared first on ERP Software Blog.\nBetter Information = Stronger Company in Tough Economy\nHassle Free Upgrades with Dynamics GP Resellers!\nWith Microsoft Dynamics GP, you really can have it all! Here's how...",
+          "link": "https://erpsoftwareblog.com/2026/11/7-signs-your-business-has-outgrown-sage-and-needs-business-central/",
+          "publishedOn": "2026-11-30T17:01:05.000Z",
+          "wordCount": 9135,
+          "title": "7 Signs Your Business Has Outgrown Sage and Needs Business Central",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/From-Sage-to-Business-Central.png"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=159681",
+          "author": "Velixo",
+          "description": "xxx\nWhy is an AI budget so hard to measure? Most finance teams can't measure AI's return because their ERP was never set up to record it. Protiviti's 2026 Global Finance […]\nThe post How to Track AI Spend in Business Central Before 2027 Budgeting appeared first on ERP Software Blog.\nMekorma Payment Hub v0.9: New Features for Business Central\nWinning the AP Game with Mekorma Embedded Solutions\nVendor Data in Accounts Payable: Best Management Practices",
+          "link": "https://erpsoftwareblog.com/2026/11/track-ai-spend-business-central-2027/",
+          "publishedOn": "2026-11-30T16:49:37.000Z",
+          "wordCount": 9382,
+          "title": "How to Track AI Spend in Business Central Before 2027 Budgeting",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Featured-image-1200×630@1x-1.png"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=159547",
+          "author": "Thomas Werkhoven, Exsion365",
+          "description": "xxx\nWhen Excel reports connected to Dynamics 365 Business Central run quickly one day but take several minutes to refresh the next, the problem may not be the report itself. In […]\nThe post Fix Slow Business Central Excel Reports: 5 Practical Solutions appeared first on ERP Software Blog.\nGet More in the Cloud with Dynamics 365 Business Central\nAdditional Apps/Modules that accelerate the benefits of Business Central\nDeFacto Global Named Top-Rated Corporate Performance Management Vendor For 2021",
+          "link": "https://erpsoftwareblog.com/2026/11/fix-slow-business-central-excel-reports-5-practical-solutions/",
+          "publishedOn": "2026-11-30T14:00:24.000Z",
+          "wordCount": 9282,
+          "title": "Fix Slow Business Central Excel Reports: 5 Practical Solutions",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/2026-11-Fix-Slow-Business-Central-Excel-Reports-5-Practical-Solutions_2.png"
+        },
         {
           "id": "https://erpsoftwareblog.com/?p=159148",
           "author": "Soluciones LLB",
@@ -41730,36 +41825,6 @@
             "type": "video/mp4"
           },
           "imageUrl": "https://static.wixstatic.com/media/6aa1d7_84f8d24a79e7463c86338e3d5a9ed4a7~mv2.png/v1/fill/w_667,h_685,al_c,q_90,usm_0.66_1.00_0.01,enc_auto/6aa1d7_84f8d24a79e7463c86338e3d5a9ed4a7~mv2.png"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=121405",
-          "author": "MetaOption LLC",
-          "description": "xxx\nManaging a mountain of paperwork in the dynamic world of financial services is a formidable challenge. Contracts, invoices, statements, and reports can overwhelm the most efficient teams. Enter MetaDocs Document Management—a […]\nThe post Streamlining Financial Services with Document Management Systems appeared first on ERP Software Blog.\nTransforming Professional Services with Document Management Solution\nHow to Improve Compliance with a Document Management Solution?\nTop 5 reasons to move your business to the cloud in 2022",
-          "link": "https://erpsoftwareblog.com/2024/12/streamlining-financial-services-with-document-management-systems/",
-          "publishedOn": "2024-12-01T20:48:53.000Z",
-          "wordCount": 7334,
-          "title": "Streamlining Financial Services with Document Management Systems",
-          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/post-banner-8-1.jpg"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=121422",
-          "author": "Dynamics Square UK",
-          "description": "xxx\nMicrosoft Dynamics 365 is a comprehensive suite of business applications designed to streamline operations, enhance customer engagement and help organizations meet their goals. Leveraging cloud technology as its foundation, Dynamics […]\nThe post What is Microsoft Dynamics 365 Used For? appeared first on ERP Software Blog.\nMicrosoft Dynamics 365 Business Central: Advanced Reporting and Budgeting\nMicrosoft Dynamics 365 Business Central is now available! Business without silos, actionable insights, built to evolve\nMore Than Just a Name Change: The New Microsoft Dynamics 365 Business Central",
-          "link": "https://erpsoftwareblog.com/2024/12/what-is-microsoft-dynamics-365-used-for/",
-          "publishedOn": "2024-12-01T09:04:20.000Z",
-          "wordCount": 8003,
-          "title": "What is Microsoft Dynamics 365 Used For?",
-          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Education.jpeg"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=121577",
-          "author": "DLD Business Solutions, Inc.",
-          "description": "xxx\nData drives your business. Your ERP system is at the core of everything from managing financials to streamlining operations. However,  the on-premises ERP risks have grown significantly in today’s fast-paced […]\nThe post On-Premises ERP Risks Vs. Dynamics 365 BC appeared first on ERP Software Blog.\n5 Steps to a Successful Implementation of Your New Accounting System\nDynamics 365 Business Central and Industry-Tailored Functionality\nMicrosoft Dynamics 365 Business Central: Advanced Reporting and Budgeting",
-          "link": "https://erpsoftwareblog.com/2024/11/on-premises-erp-risks-vs-dynamics-365-bc/",
-          "publishedOn": "2024-11-30T19:58:13.000Z",
-          "wordCount": 7727,
-          "title": "On-Premises ERP Risks Vs. Dynamics 365 BC",
-          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/2024-11-On-Premises-ERP-Risks-Dynamics-365BC-Saves-the-Day_1200-x-628.png"
         }
       ]
     },
@@ -42775,6 +42840,96 @@
       "feedUrl": "https://365community.online/feed",
       "siteUrl": "https://365community.online",
       "articles": [
+        {
+          "id": "https://365community.online/how-i-put-a-copilot-studio-agent-on-sharepoint-pages-with-spfx-open-source",
+          "author": "Billy Peralta",
+          "description": "Build a permission-aware Copilot Studio chat in SharePoint with SPFx, Azure Functions and delegated authentication. Open-source code, setup and demo.",
+          "link": "https://365community.online/how-i-put-a-copilot-studio-agent-on-sharepoint-pages-with-spfx-open-source",
+          "publishedOn": "2026-12-01T05:00:00.000Z",
+          "wordCount": 3266,
+          "title": "How I Put a Copilot Studio Agent on SharePoint Pages with SPFx (Open Source)",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/copilot-studio-governance-governing-agent-accounts-the-risks-your-controls-miss",
+          "author": "Valantis Avramopoulos",
+          "description": "Your All users Conditional Access policy skips Copilot Studio agent accounts. Fix Conditional Access, policy templates, Agent Map and shared memory.",
+          "link": "https://365community.online/copilot-studio-governance-governing-agent-accounts-the-risks-your-controls-miss",
+          "publishedOn": "2026-11-30T21:19:07.000Z",
+          "wordCount": 4083,
+          "title": "Copilot Studio Governance: Governing Agent Accounts, the Risks Your Controls Miss",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/building-a-custom-preference-centre-using-marketing-forms-in-dynamics-365-customer-insights-journeys",
+          "author": "Nishant Rana",
+          "description": "Introduction Dynamics 365 Customer Insights – Journeys provides a built-in Preference Centre that allows customers to manage their marketing communication preferences. However, business requirements sometimes call for a more customised experience, such as capturing unsubscribe reasons, additional comments, or providing…",
+          "link": "https://365community.online/building-a-custom-preference-centre-using-marketing-forms-in-dynamics-365-customer-insights-journeys",
+          "publishedOn": "2026-11-30T18:35:00.000Z",
+          "wordCount": 3203,
+          "title": "Building a Custom Preference Centre Using Marketing Forms in Dynamics 365 Customer Insights – Journeys",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/call-sql-in-x",
+          "author": "Peter Ramer",
+          "description": "The X++ language used in Microsoft Dynamics 365 for Finance and Supply Chain has support for working with data. While it should almost never be done, there is a way to call SQL in X++ code. Using X++ queries is…",
+          "link": "https://365community.online/call-sql-in-x",
+          "publishedOn": "2026-11-30T14:00:00.000Z",
+          "wordCount": 3567,
+          "title": "Call SQL in X++",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/test-drive-first-then-check-the-fuel-bill",
+          "author": "Simon Owen",
+          "description": "Change Radar’s docs said 0.46 Copilot Credits a call, but nobody had been billed that. We tested three models on quality first, then read the actual bill. Two answers surprised me.",
+          "link": "https://365community.online/test-drive-first-then-check-the-fuel-bill",
+          "publishedOn": "2026-11-30T08:00:11.000Z",
+          "wordCount": 3573,
+          "title": "Test Drive First, Then Check the Fuel Bill",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/get-the-data-order-right-and-your-first-work-order-just-works",
+          "author": "Proximo 3",
+          "description": "Field Service depends on data loaded in sequence, from currency and units through to bookings. The dependency chain, with an ice hockey worked example.",
+          "link": "https://365community.online/get-the-data-order-right-and-your-first-work-order-just-works",
+          "publishedOn": "2026-11-30T07:30:00.000Z",
+          "wordCount": 2146,
+          "title": "Get the data order right and your first work order just works",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/has-ai-broken-rsa-2048-what-microsoft-365-admins-should-actually-do",
+          "author": "Billy Peralta",
+          "description": "No confirmed RSA-2048 break has been demonstrated. What it could mean for Microsoft 365, SharePoint and Entra ID, plus seven practical security checks.",
+          "link": "https://365community.online/has-ai-broken-rsa-2048-what-microsoft-365-admins-should-actually-do",
+          "publishedOn": "2026-11-30T05:30:00.000Z",
+          "wordCount": 4384,
+          "title": "Has AI Broken RSA-2048? What Microsoft 365 Admins Should Actually Do",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/microsoft-agent-365-keeping-your-ai-agents-in-check-at-runtime-part-2",
+          "author": "Richa Pandit",
+          "description": "Tblisi, Georgia | August, 2024In Part 1, we saw how Microsoft Entra can be leveraged to control which agent identities can reach resources. Custom security attributes describe an agent’s approval status, and a Conditional Access policy blocks every agent that isn’t…",
+          "link": "https://365community.online/microsoft-agent-365-keeping-your-ai-agents-in-check-at-runtime-part-2",
+          "publishedOn": "2026-11-30T01:05:13.000Z",
+          "wordCount": 4022,
+          "title": "Microsoft Agent 365: Keeping Your AI Agents in Check at Runtime, Part 2",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/microsoft-agent-365-keeping-your-ai-agents-in-check-at-runtime-part-1",
+          "author": "Richa Pandit",
+          "description": "Mumbai, India | January, 2018This is Part 1 of 2 in the third post of my Agent 365 governance series. Earlier posts covered agent identity (Blog 1) and access governance, lifecycle controls and information protection (Blog 2, Parts 1 and 2).…",
+          "link": "https://365community.online/microsoft-agent-365-keeping-your-ai-agents-in-check-at-runtime-part-1",
+          "publishedOn": "2026-11-29T23:31:01.000Z",
+          "wordCount": 3326,
+          "title": "Microsoft Agent 365: Keeping Your AI Agents in Check at Runtime, Part 1",
+          "imageUrl": null
+        },
         {
           "id": "https://365community.online/microsoft-ignite-2026-the-evolution-of-cloud-databases-and-ai-ready-data-architecture",
           "author": "Microsoft Tech Community",
@@ -81244,46 +81399,6 @@
           "wordCount": 1085,
           "title": "Dynamics 365 Business Central: Partner access control to SaaS tenants.",
           "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/are-scrum-masters-overrated",
-          "author": "Neil Benson",
-          "description": "#157. Rethink the role of the scrum master. Two recent events—a thought-provoking article by agile coach Maarten Dalmijn and a leave of absence by Matthew, a beloved scrum master in my team—prompted me to question if scrum masters might be overrated. Comparing scrum teams to sports teams like Ultimate Frisbee, where players self-regulate without referees. […]",
-          "link": "https://365community.online/are-scrum-masters-overrated",
-          "publishedOn": "2024-12-02T00:42:00.000Z",
-          "wordCount": 1006,
-          "title": "Are Scrum Masters Overrated?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/hide-resources-from-schedule-board-in-project-operations-quick-tip",
-          "author": "Priyesh Wagh",
-          "description": "Here’s how you can quickly hide a Bookable Resource from the Schedule Board in Project Operations The post Hide Resources from Schedule Board in Project Operations [Quick Tip] appeared first on D365 Demystified. Continue Reading priyeshwagh777’s Article on their blog Hide Resources from Schedule Board in Project Operations [Quick Tip] – D365 Demystified Here’s how […]",
-          "link": "https://365community.online/hide-resources-from-schedule-board-in-project-operations-quick-tip",
-          "publishedOn": "2024-12-01T15:17:14.000Z",
-          "wordCount": 1013,
-          "title": "Hide Resources from Schedule Board in Project Operations [Quick Tip]",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/get-a-power-pages-site-url-dynamically-per-environment-to-send-emails-via-power-automate",
-          "author": "michelcarlo",
-          "description": "When we deploy Power Automate flows that send emails with URLs in the body across environments, it’s never a good practice to have those URLs hardcoded in the body. For the cases where those URLs target a Power Pages site, there are some ways we can make them dynamic per environment, you can think of […]",
-          "link": "https://365community.online/get-a-power-pages-site-url-dynamically-per-environment-to-send-emails-via-power-automate",
-          "publishedOn": "2024-12-01T10:19:00.000Z",
-          "wordCount": 1246,
-          "title": "Get a Power Pages site URL dynamically per environment to send emails via Power Automate",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/ai-strategy-partnering-for-faster-success-in-your-business-youtube",
-          "author": "NZ365Guy",
-          "description": "AI Strategy: Partnering for Faster Success in Your Business Building AI from scratch? Avoid costly mistakes. Discover how partnering with AI strategy experts accelerates your success and delivers early wins. Building AI from scratch? Avoid costly mistakes. Discover how partnering with AI strategy experts accelerates your success and delivers early wins. source",
-          "link": "https://365community.online/ai-strategy-partnering-for-faster-success-in-your-business-youtube",
-          "publishedOn": "2024-12-01T07:00:25.000Z",
-          "wordCount": 1012,
-          "title": "AI Strategy: Partnering for Faster Success in Your Business – YouTube",
-          "imageUrl": null
         }
       ]
     },
@@ -82832,6 +82947,16 @@
       "feedUrl": "https://dynamics365musings.com/feed/",
       "siteUrl": "https://dynamics365musings.com/",
       "articles": [
+        {
+          "id": "https://dynamics365musings.com/?p=4949",
+          "author": "Peter Ramer",
+          "description": "The X++ language used in Microsoft Dynamics 365 for Finance and Supply Chain has support for working with data. While it should almost never be done, there is a way to call SQL in X++ code. Using X++ queries is the preferred method for security reasons. That said, there may be a few special cases... Continue Reading →\nThe post Call SQL in X++ appeared first on Dynamics 365 Musings.",
+          "link": "https://dynamics365musings.com/call-sql-in-xpp/?utm_source=rss&utm_medium=rss&utm_campaign=call-sql-in-xpp",
+          "publishedOn": "2026-11-30T14:00:00.000Z",
+          "wordCount": 5421,
+          "title": "Call SQL in X++",
+          "imageUrl": "https://dynamics365musings.com/wp-content/uploads/2026/11/Call-SQL-in-X.png"
+        },
         {
           "id": "https://dynamics365musings.com/?p=4936",
           "author": "Peter Ramer",
