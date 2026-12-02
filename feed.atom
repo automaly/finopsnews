@@ -2,10 +2,273 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://automaly.github.io/finopsnews/index.html</id>
     <title>Dynamics 365 Finance &amp; Operations Feeds</title>
-    <updated>2026-12-01T13:16:01.354Z</updated>
+    <updated>2026-12-02T19:21:51.010Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://automaly.github.io/finopsnews/index.html"/>
     <link rel="self" href="https://automaly.github.io/finopsnews/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Advent of 2026, Day 02 – T-SQL Math – Factorial numbers]]></title>
+        <id>http://tomaztsql.wordpress.com/?p=11237</id>
+        <link href="https://tomaztsql.wordpress.com/2026/12/02/advent-of-2026-day-02-t-sql-math-factorial-numbers/"/>
+        <updated>2026-12-02T18:20:03.000Z</updated>
+        <summary type="html"><![CDATA[In this Microsoft Fabric series: Dec 01: Fibonacci sequence What are factorial numbers? The factorial of a non-negative integer n is the product of all positive integers up to n. It is written as: and defined as: And important special…
+Read more ›]]></summary>
+        <author>
+            <name>tomaztsql</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Revisiting AI Data Analysis and MCP Agents for D365FSC]]></title>
+        <id>https://alexdmeyer.com/?p=4100</id>
+        <link href="https://alexdmeyer.com/2026/12/02/revisiting-ai-data-analysis-and-mcp-agents-for-d365fsc/"/>
+        <updated>2026-12-02T17:34:31.000Z</updated>
+        <summary type="html"><![CDATA[While getting ready to present my session on ‘Mining D365 F&SC Data with AI for Administration Wins’ at the upcoming Convergence conference, I had the opportunity to take a second look at two previous AI focused projects / blog posts I made earlier this year. As I started going through them both I quickly realized […]
+The post Revisiting AI Data Analysis and MCP Agents for D365FSC appeared first on Alex Meyer.]]></summary>
+        <author>
+            <name>Alex</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Hidden Productivity Advantage of Business Central Copilot]]></title>
+        <id>https://erpsoftwareblog.com/?p=159683</id>
+        <link href="https://erpsoftwareblog.com/2026/12/the-hidden-productivity-advantage-of-business-central-copilot/"/>
+        <updated>2026-12-02T16:38:34.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+Your ERP system probably already has the information you need. So why does finding a simple answer sometimes mean clicking through multiple screens, opening a report, checking an email, and […]
+The post The Hidden Productivity Advantage of Business Central Copilot appeared first on ERP Software Blog.
+When Business Central Customization Makes Sense
+hat 10 Years of ERP Evolution Can Teach Us
+Why Manufacturers Need ERP and eCommerce Integration]]></summary>
+        <author>
+            <name>John Uder</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Warehouse Management System Cost and Pricing in 2027]]></title>
+        <id>https://erpsoftwareblog.com/?p=159832</id>
+        <link href="https://erpsoftwareblog.com/2026/12/warehouse-management-system-cost-price/"/>
+        <updated>2026-12-02T15:53:33.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+Warehouse Management Systems (WMS) vary widely in cost – from a few hundred dollars per month for small setups, to hundreds of thousands per year for large enterprises. For example, […]
+The post Warehouse Management System Cost and Pricing in 2027 appeared first on ERP Software Blog.
+Better Information = Stronger Company in Tough Economy
+Hassle Free Upgrades with Dynamics GP Resellers!
+With Microsoft Dynamics GP, you really can have it all! Here's how...]]></summary>
+        <author>
+            <name>Andrew Scotts</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Hidden Cost of Spreadsheets: When Excel Becomes Your ERP]]></title>
+        <id>https://erpsoftwareblog.com/?p=159629</id>
+        <link href="https://erpsoftwareblog.com/2026/12/the-hidden-cost-of-spreadsheets-when-excel-becomes-your-erp/"/>
+        <updated>2026-12-02T14:44:34.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+I love Microsoft Excel. It is probably one of the most useful business applications ever developed. But there is a difference between using Excel as a productivity tool and using […]
+The post The Hidden Cost of Spreadsheets: When Excel Becomes Your ERP appeared first on ERP Software Blog.
+ERP Pricing: What You Need to Know Before You Get a Quote
+Microsoft Dynamics 365 Business Central is now available! Business without silos, actionable insights, built to evolve
+Self-Service Analytics: Exploring Your ERP Data for Maximum Insights]]></summary>
+        <author>
+            <name>Thomas García, ICON Business Consulting</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Power Automate Flows That Actually Hold Up Under Pressure]]></title>
+        <id>https://erpsoftwareblog.com/?p=159812</id>
+        <link href="https://erpsoftwareblog.com/2026/12/power-automate/"/>
+        <updated>2026-12-02T14:29:40.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+A flow that runs perfectly in testing can still fall over the moment it meets the real world. The logic might be flawless, and the failure still comes from somewhere […]
+The post Power Automate Flows That Actually Hold Up Under Pressure appeared first on ERP Software Blog.
+Better Information = Stronger Company in Tough Economy
+Hassle Free Upgrades with Dynamics GP Resellers!
+With Microsoft Dynamics GP, you really can have it all! Here's how...]]></summary>
+        <author>
+            <name>Dan Kosanovic, Reach International</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Business Central 'Not Enough Permissions' Error: How to Fix User Security Groups]]></title>
+        <id>https://erpsoftwareblog.com/?p=159809</id>
+        <link href="https://erpsoftwareblog.com/2026/12/business-central-not-enough-permissions-error-security-groups/"/>
+        <updated>2026-12-02T14:11:19.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+Quick Answer (TL;DR) Business Central's "you do not have the following permissions" error means your user account lacks a permission set that covers the table or action you tried. Fix […]
+The post Business Central 'Not Enough Permissions' Error: How to Fix User Security Groups appeared first on ERP Software Blog.
+How to Reduce Microsoft Licensing Costs
+When Business Central Customization Makes Sense
+5 Steps to a Successful Implementation of Your New Accounting System]]></summary>
+        <author>
+            <name>Trango Tech Dynamics</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Business Central MCP Server Permissions: Least Privilege Is the Real Work]]></title>
+        <id>https://erpsoftwareblog.com/?p=159098</id>
+        <link href="https://erpsoftwareblog.com/2026/12/business-central-mcp-server-permissions/"/>
+        <updated>2026-12-02T14:00:54.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+Connecting Claude or ChatGPT to Business Central through the MCP Server is quick. With the BC29 Data Query Tools, the signed-in user's permission sets decide what an agent can read, so least privilege and a recorded access review become the real work.
+The post Business Central MCP Server Permissions: Least Privilege Is the Real Work appeared first on ERP Software Blog.
+How to Reduce Microsoft Licensing Costs
+When Business Central Customization Makes Sense
+5 Steps to a Successful Implementation of Your New Accounting System]]></summary>
+        <author>
+            <name>2-Controlware</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Deploy faster, fix faster: Six months of developer experience wins on Azure App Service for Linux]]></title>
+        <id>https://365community.online/deploy-faster-fix-faster-six-months-of-developer-experience-wins-on-azure-app-service-for-linux</id>
+        <link href="https://365community.online/deploy-faster-fix-faster-six-months-of-developer-experience-wins-on-azure-app-service-for-linux"/>
+        <updated>2026-12-02T11:28:22.000Z</updated>
+        <summary type="html"><![CDATA[Over the last six months, we have shipped a steady stream of developer experience improvements to Azure App Service for Linux. Each was announced on its own, but they share one goal: you should not need to know how App…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cattlytics Is Now Available on AWS Marketplace]]></title>
+        <id>https://erpsoftwareblog.com/?p=159761</id>
+        <link href="https://erpsoftwareblog.com/2026/12/cattlytics-available-on-aws-marketplace/"/>
+        <updated>2026-12-02T08:22:31.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+After years of helping ranchers, dairies, feedlots, and reproduction labs move their herds off paper, Cattlytics now makes it easier for growing operations to buy and deploy the platform through […]
+The post Cattlytics Is Now Available on AWS Marketplace appeared first on ERP Software Blog.
+“Best of Breed” – Why Include Third Party (ISV) Products with Microsoft Dynamics GP?
+Web Portals Interfaced to Microsoft Dynamics GP – Economical, Efficient and Effective
+Managing Rental Equipment In Microsoft Dynamics GP]]></summary>
+        <author>
+            <name>Folio3 Dynamics</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Build a Cash Flow Forecast in Business Central]]></title>
+        <id>https://erpsoftwareblog.com/?p=158664</id>
+        <link href="https://erpsoftwareblog.com/2026/12/business-central-cash-flow-forecast/"/>
+        <updated>2026-12-02T08:02:16.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+A Business Central cash flow forecast shows the cash you expect in and out over the coming weeks. To do this, Microsoft Dynamics 365 Business Central builds it from open […]
+The post How to Build a Cash Flow Forecast in Business Central appeared first on ERP Software Blog.
+Self-Service Analytics: Exploring Your ERP Data for Maximum Insights
+Navigating Business Central Reporting Options
+Navigating Business Central Power BI Challenges: Strategies for Effective Data Management]]></summary>
+        <author>
+            <name>Craig McCracken, Business Central Insights</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Operationalizing Azure Infrastructure Resiliency Manager]]></title>
+        <id>https://365community.online/operationalizing-azure-infrastructure-resiliency-manager</id>
+        <link href="https://365community.online/operationalizing-azure-infrastructure-resiliency-manager"/>
+        <updated>2026-12-02T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Executive Summary The true measure of enterprise resilience is the ability to demonstrate that critical business applications can withstand disruption and recover within agreed business objectives. For technology leaders, the challenge is to translate architectural intent into operational assurance. Controlled…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I wanted GPT 6.1 Sol and GPT 6 Astra from Microsoft Foundry inside T3 Code. Here’s how it went.]]></title>
+        <id>https://365community.online/i-wanted-gpt-6-1-sol-and-gpt-6-astra-from-microsoft-foundry-inside-t3-code-heres-how-it-went</id>
+        <link href="https://365community.online/i-wanted-gpt-6-1-sol-and-gpt-6-astra-from-microsoft-foundry-inside-t3-code-heres-how-it-went"/>
+        <updated>2026-12-02T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[First attempt: wrong target My first pass tested the Foundry endpoint with curl and a small Python script. Both models answered fine. But none of that put them in T3 Code, which is what I actually wanted. Lesson learned: say…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Medical Device ERP: Business Central for Traceability]]></title>
+        <id>https://erpsoftwareblog.com/?p=159767</id>
+        <link href="https://erpsoftwareblog.com/2026/12/business-central-medical-device-erp-uk-mhra-traceability/"/>
+        <updated>2026-12-02T06:00:26.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+Medical Device ERP in the UK: Business Central for Traceability, MHRA Compliance and Audit Readiness A supplier rings on a Tuesday morning. A batch of raw material used in one […]
+The post Medical Device ERP: Business Central for Traceability appeared first on ERP Software Blog.
+Stila Cosmetics Selects Dynamics ERP Over Oracle And Sage
+Microsoft Dynamics GP Reduces ERP Costs For Popular Restaurant Chain And Food Manufacturer
+How Microsoft Dynamics GP Beat Sage MAS 500]]></summary>
+        <author>
+            <name>Dynamics Square UK</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Organize Minimal APIs for scale for large production Systems]]></title>
+        <id>https://365community.online/organize-minimal-apis-for-scale-for-large-production-systems</id>
+        <link href="https://365community.online/organize-minimal-apis-for-scale-for-large-production-systems"/>
+        <updated>2026-12-02T05:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Tags: ASP.NET Core, ASP.NET Minimal APIs, .NET 10, .NET Architecture, Microservices, Middleware, Dependency Injection, OpenTelemetry, Distributed Systems, Messaging, API Design, Health Checks, Observability, Resilience, Platform Engineering Audience: Solution Architects, Principal Engineers, Lead Developers, Platform Engineers, Cloud-Native Application Teams Technologies: ASP.NET…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Reuse Your BizTalk Host Integration Artifacts in Logic Apps Standard]]></title>
+        <id>https://365community.online/reuse-your-biztalk-host-integration-artifacts-in-logic-apps-standard</id>
+        <link href="https://365community.online/reuse-your-biztalk-host-integration-artifacts-in-logic-apps-standard"/>
+        <updated>2026-12-02T03:49:40.000Z</updated>
+        <summary type="html"><![CDATA[Mainframe and midrange systems still run the transactions that matter most: payments, policies, claims, orders and inventory. For two decades, Microsoft Host Integration Server (HIS) has connected those IBM systems to the Windows world, and many organizations reach them from…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Advent of 2026, Day 01 – T-SQL Math – Fibonacci sequence]]></title>
+        <id>http://tomaztsql.wordpress.com/?p=11221</id>
+        <link href="https://tomaztsql.wordpress.com/2026/12/01/advent-of-2026-day-01-t-sql-math-fibonacci-sequence/"/>
+        <updated>2026-12-01T18:39:01.000Z</updated>
+        <summary type="html"><![CDATA[T-SQL with Microsoft SQL Server 2025 offers multiple ways to to mathematical operations. With the series of blogposts 2026 a.k.a.: Advent of BlogPosts 2026, we will cover several multiple mathematical methods, matrix functions, algorithms, optimizations and many more using only…
+Read more ›]]></summary>
+        <author>
+            <name>tomaztsql</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Beyond the Annual Budget: How Better Forecasting Helps Non-Profits Grow With Confidence]]></title>
+        <id>https://erpsoftwareblog.com/?p=159124</id>
+        <link href="https://erpsoftwareblog.com/2026/12/beyond-the-annual-budget-how-better-forecasting-helps-non-profits-grow-with-confidence/"/>
+        <updated>2026-12-01T16:28:33.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+Static annual budgets can’t keep up with shifting grant cycles and program needs. Discover how dynamic forecasting helps non-profits manage restricted funds, plan staffing, and grow sustainably. Every non-profit wants […]
+The post Beyond the Annual Budget: How Better Forecasting Helps Non-Profits Grow With Confidence appeared first on ERP Software Blog.
+What’s New in Microsoft Dynamics GP 2015?
+The Important Business Function Your ERP System CAN'T Do
+How to Seamlessly Transfer Data from Excel to Microsoft Dynamics GP]]></summary>
+        <author>
+            <name>Dynamic Budgets</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What's New in Microsoft Dynamics 365 Finance and Operations 10.0.50]]></title>
+        <id>https://erpsoftwareblog.com/?p=159699</id>
+        <link href="https://erpsoftwareblog.com/2026/12/dynamics-365-finance-operations-10-0-50/"/>
+        <updated>2026-12-01T16:11:06.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+Microsoft Dynamics 365 Finance and Operations (F&O) version 10.0.50 is the first service update after the major 10.0.49 release, and it lands at a busy time of year. Self-update opens […]
+The post What's New in Microsoft Dynamics 365 Finance and Operations 10.0.50 appeared first on ERP Software Blog.
+Better Information = Stronger Company in Tough Economy
+Hassle Free Upgrades with Dynamics GP Resellers!
+With Microsoft Dynamics GP, you really can have it all! Here's how...]]></summary>
+        <author>
+            <name>TheTestMart</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How Dynamics Partners Can Split a Store Project With a Specialist]]></title>
+        <id>https://erpsoftwareblog.com/?p=158791</id>
+        <link href="https://erpsoftwareblog.com/2026/12/dynamics-partners-split-store-project-ecommerce-specialist/"/>
+        <updated>2026-12-01T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+How Dynamics partners and an eCommerce specialist can split a B2B store project: scope, customer contact, go-live, support, and keeping the account.
+The post How Dynamics Partners Can Split a Store Project With a Specialist appeared first on ERP Software Blog.
+10 New Microsoft Partners Join Insight Works in September
+Benefits of Email Automation in Business Central
+Benefits of Automatic Collection Efforts in Business Central]]></summary>
+        <author>
+            <name>ProjectThunder</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[10 new Microsoft Partners join the Insight Works reseller network]]></title>
         <id>https://erpsoftwareblog.com/?p=159738</id>
@@ -19,6 +282,21 @@ Optimize your Distribution Process with Advanced Warehouse Management System
 How to Choose a Mobile Computer to use with Business Central]]></summary>
         <author>
             <name>Insight Works</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Custom vs Prebuilt Business Central Integrations: Which Is Right for You?]]></title>
+        <id>https://erpsoftwareblog.com/?p=141942</id>
+        <link href="https://erpsoftwareblog.com/2026/12/custom-vs-prebuilt-business-central-integrations/"/>
+        <updated>2026-12-01T08:39:31.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+As US businesses scale, disconnected systems quickly become a growth bottleneck. Finance teams struggle with manual reconciliations, sales teams lack real-time visibility, and operations teams rely on spreadsheets to fill […]
+The post Custom vs Prebuilt Business Central Integrations: Which Is Right for You? appeared first on ERP Software Blog.
+Better Information = Stronger Company in Tough Economy
+Hassle Free Upgrades with Dynamics GP Resellers!
+With Microsoft Dynamics GP, you really can have it all! Here's how...]]></summary>
+        <author>
+            <name>Dynamics Square USA</name>
         </author>
     </entry>
     <entry>
@@ -52,6 +330,16 @@ Why Manufacturers Need ERP and eCommerce Integration]]></summary>
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Sysprep under SYSTEM token is not supported]]></title>
+        <id>https://365community.online/sysprep-under-system-token-is-not-supported</id>
+        <link href="https://365community.online/sysprep-under-system-token-is-not-supported"/>
+        <updated>2026-12-01T07:11:58.000Z</updated>
+        <summary type="html"><![CDATA[Applies to: Configuration Manager 2509 update rollup (KB36949461) and later; Windows 11 24H2 and later (build 26100 and later); Windows Server 2025  If your Configuration Manager Build and Capture task sequence suddenly stops with the message below, you are in…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[How I Put a Copilot Studio Agent on SharePoint Pages with SPFx (Open Source)]]></title>
         <id>https://365community.online/how-i-put-a-copilot-studio-agent-on-sharepoint-pages-with-spfx-open-source</id>
         <link href="https://365community.online/how-i-put-a-copilot-studio-agent-on-sharepoint-pages-with-spfx-open-source"/>
@@ -74,6 +362,41 @@ Managing Human Resources Through Microsoft Dynamics 365 Business Central
 Workforce Management in Microsoft Dynamics 365:  Business Central & Integrity Data HRP Payroll and HR solutions have you covered.]]></summary>
         <author>
             <name>OnActuate</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A basic overview of query planning and execution in PostgreSQL]]></title>
+        <id>https://365community.online/a-basic-overview-of-query-planning-and-execution-in-postgresql</id>
+        <link href="https://365community.online/a-basic-overview-of-query-planning-and-execution-in-postgresql"/>
+        <updated>2026-11-30T22:41:46.000Z</updated>
+        <summary type="html"><![CDATA[This article is part of Microsoft's Perspectives on PostgreSQL series, featuring insights from engineers, contributors, and builders working with PostgreSQL. The author this month is David Rowley, PostgreSQL Contributor and Committer, specializing in query planning and execution.  SQL is a…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Join us for the vector data support preview in Microsoft Planetary Computer Pro]]></title>
+        <id>https://365community.online/join-us-for-the-vector-data-support-preview-in-microsoft-planetary-computer-pro</id>
+        <link href="https://365community.online/join-us-for-the-vector-data-support-preview-in-microsoft-planetary-computer-pro"/>
+        <updated>2026-11-30T21:46:30.000Z</updated>
+        <summary type="html"><![CDATA[A telecommunications provider planning coverage for a remote region needs to identify mountains above 3,000 meters within its service area before evaluating candidate relay sites. Answering that question should not require the network planning team to download, prepare and filter an…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why Does My Microsoft Dynamics 365 Business Central Job Budget Keeps Changing on Its Own?]]></title>
+        <id>https://erpsoftwareblog.com/?p=159723</id>
+        <link href="https://erpsoftwareblog.com/2026/11/why-does-my-microsoft-dynamics-365-business-central-job-budget-keeps-changing-on-its-own/"/>
+        <updated>2026-11-30T21:41:09.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+In Dynamics 365 Business Central, project budgets live on Job Planning Lines, not on separate, dedicated budget records. When a planning line is set to Budget (or Both Budget and […]
+The post Why Does My Microsoft Dynamics 365 Business Central Job Budget Keeps Changing on Its Own? appeared first on ERP Software Blog.
+Can the web client be your answer to a portal?
+Timely Invoicing: A Guide for Service Companies
+Bridging the Gaps: Navigating the Journey from Microsoft Dynamics GP to Dynamics 365 Business Central for Professional Service Firms]]></summary>
+        <author>
+            <name>OMZY</name>
         </author>
     </entry>
     <entry>
@@ -1896,6 +2219,21 @@ hat 10 Years of ERP Evolution Can Teach Us
 Why Manufacturers Need ERP and eCommerce Integration]]></summary>
         <author>
             <name>MetaOption LLC</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How Advanced Quality Management Improves Dynamics 365 Quality Processes]]></title>
+        <id>https://erpsoftwareblog.com/?p=157660</id>
+        <link href="https://erpsoftwareblog.com/2026/11/dynamics-365-advanced-quality-management/"/>
+        <updated>2026-11-19T13:15:58.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+Advanced Quality Management in Dynamics 365 Supply Chain Management A passed inspection tells you that a sample met your requirements. It doesn’t necessarily tell you how much to test on […]
+The post How Advanced Quality Management Improves Dynamics 365 Quality Processes appeared first on ERP Software Blog.
+Five Ways to Make Your Supply Chain More Dynamic
+Supply Chain Management in Microsoft Dynamics 365 Business Central
+TrinSoft Introduces TrinAuto Mfg - Automotive Manufacturing & Supply Chain Management Solution]]></summary>
+        <author>
+            <name>Sunrise Technologies</name>
         </author>
     </entry>
     <entry>
@@ -113556,41 +113894,6 @@ Keep Daxing!!]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[PCF: Extended work with linking in Dataset PCF Components]]></title>
-        <id>https://365community.online/pcf-extended-work-with-linking-in-dataset-pcf-components</id>
-        <link href="https://365community.online/pcf-extended-work-with-linking-in-dataset-pcf-components"/>
-        <updated>2024-12-03T05:52:50.000Z</updated>
-        <summary type="html"><![CDATA[I have been building PCF control since the early days of this Power Platform Component. Even now, after 5 years of using it, I keep finding interesting challenges. In this case, it was linking and filtration of the data based on the further-then-1 hop way from the “main” dataset entity. Challenge Let’s consider the following […]]]></summary>
-        <author>
-            <name>Andrew Butenko</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to perform Bulk Updates in Dynamics 365 using Plugins and ExecuteMultiple – YouTube]]></title>
-        <id>https://365community.online/how-to-perform-bulk-updates-in-dynamics-365-using-plugins-and-executemultiple-youtube</id>
-        <link href="https://365community.online/how-to-perform-bulk-updates-in-dynamics-365-using-plugins-and-executemultiple-youtube"/>
-        <updated>2024-12-03T04:45:02.000Z</updated>
-        <summary type="html"><![CDATA[In this video, we explore how to use Plugins in Dynamics 365 to perform bulk updates effectively, leveraging the power of the Executing multiple request. Learn step-by-step how to: • Implement a plugin triggered by an update event. • Use paging and ExecuteMultiple for optimized performance. • Address common challenges like timeout errors. • Improve […]]]></summary>
-        <author>
-            <name>Manish chauhan</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Simplify Data Analysis with Pivot Tables in Business Central]]></title>
-        <id>https://erpsoftwareblog.com/?p=121527</id>
-        <link href="https://erpsoftwareblog.com/2024/12/simplify-data-analysis-with-pivot-tables-in-business-central/"/>
-        <updated>2024-12-03T04:20:39.000Z</updated>
-        <summary type="html"><![CDATA[xxx
-Your business can now create and manage pivot tables directly within Business Central, eliminating the need to rely on Excel. In our previous blog, we detailed how to enable this […]
-The post Simplify Data Analysis with Pivot Tables in Business Central appeared first on ERP Software Blog.
-5 Steps to a Successful Implementation of Your New Accounting System
-Dynamics 365 Business Central and Industry-Tailored Functionality
-Microsoft Dynamics 365 Business Central: Advanced Reporting and Budgeting]]></summary>
-        <author>
-            <name>Logan Consulting</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Optimize your email marketing campaigns with advanced analytics features]]></title>
         <id>https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2024/12/02/optimize-your-email-marketing-with-advanced-analytics-features/</id>
         <link href="https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2024/12/02/optimize-your-email-marketing-with-advanced-analytics-features/"/>
@@ -113602,82 +113905,6 @@ The post Optimize your email marketing campaigns with advanced analytics feature
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[HttpClient and certificate validation in Business Central v25]]></title>
-        <id>https://365community.online/httpclient-and-certificate-validation-in-business-central-v25</id>
-        <link href="https://365community.online/httpclient-and-certificate-validation-in-business-central-v25"/>
-        <updated>2024-12-02T22:33:15.000Z</updated>
-        <summary type="html"><![CDATA[You may have heard about a change in Business Central v25 regarding validating remote certificates when calling an external web service. If this is new to you, then please read this blog post from Stefano Demiliani: https://demiliani.com/2024/09/23/dynamics-365-business-central-httpclient-and-remote-certificate-validation-future-changes/ Great, now we are all on the same page: validation… Continue Reading ajk’s Article on their blog HttpClient […]]]></summary>
-        <author>
-            <name>ajkauffmann</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Advent of 2024, Day 2 – Microsoft Azure AI – Working with Azure AI Foundry]]></title>
-        <id>http://tomaztsql.wordpress.com/?p=10113</id>
-        <link href="https://tomaztsql.wordpress.com/2024/12/02/advent-of-2024-day-2-microsoft-azure-ai-working-with-azure-ai-foundry/"/>
-        <updated>2024-12-02T21:12:41.000Z</updated>
-        <summary type="html"><![CDATA[In this Microsoft Azure AI series: Azure AI Foundry is all purpose tool that provides all of the capital ingredients that data scientists would need in order to create, develop and deploy the generative AI applications. The platfrom supports and…
-Read more ›]]></summary>
-        <author>
-            <name>tomaztsql</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Top 10 Ways Maintenance Manager for Business Central Saves Asset Headaches]]></title>
-        <id>https://erpsoftwareblog.com/?p=121467</id>
-        <link href="https://erpsoftwareblog.com/2024/12/top-10-ways-maintenance-manager-for-business-central-saves-asset-headaches/"/>
-        <updated>2024-12-02T20:32:46.000Z</updated>
-        <summary type="html"><![CDATA[xxx
-Learn how Maintenance Manager enhances asset maintenance in Business Central with top features like proactive scheduling, real-time inventory tracking, and mobile access to improve efficiency and reliability. 
-The post Top 10 Ways Maintenance Manager for Business Central Saves Asset Headaches appeared first on ERP Software Blog.
-License Plating v1.97: Transforming Warehouse Management in Business Central
-Top 10 Reasons to Use Business Central’s License Plating App
-Business Central’s Most Trusted License Plating App, a Five-Star Rating on AppSource]]></summary>
-        <author>
-            <name>Insight Works</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Mekorma Enhances Remote Payment Services with Greater Value, Flexibility, and Security]]></title>
-        <id>https://erpsoftwareblog.com/?p=121459</id>
-        <link href="https://erpsoftwareblog.com/2024/12/mekorma-enhances-remote-payment-services-with-greater-value-flexibility-and-security/"/>
-        <updated>2024-12-02T18:29:24.000Z</updated>
-        <summary type="html"><![CDATA[xxx
-Boulder, CO - December 2, 2024 – Mekorma, a trusted leader in AP automation for over 30 years, announces major updates to its Remote Payment Services (RPS) within the Payment […]
-The post Mekorma Enhances Remote Payment Services with Greater Value, Flexibility, and Security appeared first on ERP Software Blog.
-How to Seamlessly Transfer Data from Excel to Microsoft Dynamics GP
-Why Are Microsoft Dynamics GP Customers Moving Their Solution to the Cloud?
-What’s New in Microsoft Dynamics GP 2015?]]></summary>
-        <author>
-            <name>Mekorma</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Exciting Enhancements to Dynamics 365 Business Central in 2024 and Beyond]]></title>
-        <id>https://erpsoftwareblog.com/?p=121456</id>
-        <link href="https://erpsoftwareblog.com/2024/12/exciting-enhancements-to-dynamics-365-business-central-in-2024-and-beyond/"/>
-        <updated>2024-12-02T18:04:06.000Z</updated>
-        <summary type="html"><![CDATA[xxx
-As we move through 2024, Microsoft continues to innovate and make enhancements to Dynamics 365 Business Central, bringing a host of new features that streamline operations and boost productivity. Let's […]
-The post Exciting Enhancements to Dynamics 365 Business Central in 2024 and Beyond appeared first on ERP Software Blog.
-Self-Service Analytics: Exploring Your ERP Data for Maximum Insights
-A Path to Intelligent Cloud – Learn about Microsoft Dynamics GP and Intelligent Edge
-How a Bookkeeper Can Use Dynamics 365 Business Central]]></summary>
-        <author>
-            <name>Express Info</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Display Countdown Timer Using Nifty Images In Customer Insights – Journeys]]></title>
-        <id>https://365community.online/display-countdown-timer-using-nifty-images-in-customer-insights-journeys</id>
-        <link href="https://365community.online/display-countdown-timer-using-nifty-images-in-customer-insights-journeys"/>
-        <updated>2024-12-02T17:01:20.000Z</updated>
-        <summary type="html"><![CDATA[Have you ever wanted to add a Countdown Timer to your marketing emails? I WISH this feature existed in Customer Insights – Journeys, maybe one day we will get it. For now, you CAN still do this using a really cool 3rd party bit of functionality that I found thanks to a wonderful person I […]]]></summary>
-        <author>
-            <name>Megan V. Walker</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Microsoft is recognized as a Leader in the 2024 Gartner® Magic Quadrant™ for Cloud ERP for Service-Centric and Product-Centric Enterprises]]></title>
         <id>https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2024/12/02/microsoft-is-recognized-as-a-leader-in-the-2024-gartner-magic-quadrant-for-cloud-erp-for-service-centric-enterprises/</id>
         <link href="https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2024/12/02/microsoft-is-recognized-as-a-leader-in-the-2024-gartner-magic-quadrant-for-cloud-erp-for-service-centric-enterprises/"/>
@@ -113686,146 +113913,6 @@ How a Bookkeeper Can Use Dynamics 365 Business Central]]></summary>
 The post Microsoft is recognized as a Leader in the 2024 Gartner® Magic Quadrant™ for Cloud ERP for Service-Centric and Product-Centric Enterprises appeared first on Microsoft Dynamics 365 Blog.]]></summary>
         <author>
             <name>Georg Glantschnig</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Tracking Manufacturing Subcontractors in Business Central: Best Practices]]></title>
-        <id>https://erpsoftwareblog.com/?p=121281</id>
-        <link href="https://erpsoftwareblog.com/2024/12/tracking-manufacturing-subcontractors-in-business-central-best-practices/"/>
-        <updated>2024-12-02T15:26:43.000Z</updated>
-        <summary type="html"><![CDATA[xxx
-Many manufacturers find it more efficient to subcontract certain parts of their process rather than to handle it all in-house. Whether it’s for a specialty process, such as painting, plating, […]
-The post Tracking Manufacturing Subcontractors in Business Central: Best Practices appeared first on ERP Software Blog.
-Dynamics 365 Business Central and Industry-Tailored Functionality
-Microsoft Dynamics 365 Business Central: Advanced Reporting and Budgeting
-Don’t Stop the Flow: Managing a Job Shop]]></summary>
-        <author>
-            <name>Innovia Consulting</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2: Analyze Fixed Asset And Subscription Billing In Power BI]]></title>
-        <id>https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-analyze-fixed-asset-and-subscription-billing-in-power-bi</id>
-        <link href="https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-analyze-fixed-asset-and-subscription-billing-in-power-bi"/>
-        <updated>2024-12-02T15:00:14.000Z</updated>
-        <summary type="html"><![CDATA[This post is part of the New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2 series in which I am taking a look at the new functionality introduced in Microsoft Dynamics 365 Business Central 2024 Wave 2. The 24th of the new functionality in the section is analyze fixed asset and subscription billing […]]]></summary>
-        <author>
-            <name>Ian Grieve</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[10 Signs You Need a New Supply Chain Solution]]></title>
-        <id>https://erpsoftwareblog.com/?p=121434</id>
-        <link href="https://erpsoftwareblog.com/2024/12/10-signs-you-need-a-new-supply-chain-solution/"/>
-        <updated>2024-12-02T14:59:45.000Z</updated>
-        <summary type="html"><![CDATA[xxx
-  In the evolving world of supply chain management, the right technology is critical to staying competitive. Yet, businesses stick with outdated systems that hinder growth and efficiency. Is yourcurrent […]
-The post 10 Signs You Need a New Supply Chain Solution appeared first on ERP Software Blog.
-3 Steps of Forecastability Analysis
-Five Reasons to Work with StockIQ Technologies
-Selecting the Right Demand Planning Software]]></summary>
-        <author>
-            <name>StockIQ Technologies</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Top 5 Ways Shipping Automation Can Cut Costs for Your Business]]></title>
-        <id>https://erpsoftwareblog.com/?p=121433</id>
-        <link href="https://erpsoftwareblog.com/2024/12/top-5-ways-shipping-automation-can-cut-costs-for-your-business/"/>
-        <updated>2024-12-02T14:31:53.000Z</updated>
-        <summary type="html"><![CDATA[xxx
-Shipping operations are a critical part of any business, especially those handling significant logistics, retail, or e-commerce. However, inefficiencies in packaging, tracking, or order fulfillment can escalate costs, creating a […]
-The post Top 5 Ways Shipping Automation Can Cut Costs for Your Business appeared first on ERP Software Blog.
-Enhancing Efficiency with Advanced Packing and Shipping Options
-Streamline Your Shipping with MetaShip’s Advanced Inventory Management Tools
-Packaging Regulations: How MetaWMS Boosts Warehouse Efficiency]]></summary>
-        <author>
-            <name>MetaOption LLC</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[5 Key Reasons ERP Implementations Go Off the Rails and How to Keep Yours on Track]]></title>
-        <id>https://erpsoftwareblog.com/?p=121398</id>
-        <link href="https://erpsoftwareblog.com/2024/12/5-key-reasons-erp-implementations-go-off-the-rails/"/>
-        <updated>2024-12-02T14:06:32.000Z</updated>
-        <summary type="html"><![CDATA[xxx
-Taking the plunge into an ERP implementation can feel like hopping on a rollercoaster—as you get started, you're thrilled about the potential yet unprepared for the bumps ahead. Fast-forward a […]
-The post 5 Key Reasons ERP Implementations Go Off the Rails and How to Keep Yours on Track appeared first on ERP Software Blog.
-ERP Implementation
-Switch to the Cloud and Reduce your Costs
-IRAP DTAPP Funding for Small Business]]></summary>
-        <author>
-            <name>Stephanie Clark, Elliott Clark Consulting</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Are Scrum Masters Overrated? – YouTube]]></title>
-        <id>https://365community.online/are-scrum-masters-overrated-youtube</id>
-        <link href="https://365community.online/are-scrum-masters-overrated-youtube"/>
-        <updated>2024-12-02T11:24:00.000Z</updated>
-        <summary type="html"><![CDATA[Rethink the role of the scrum master. Two recent events—a thought-provoking article by agile coach Maarten Dalmijn and a leave of absence by Matthew, a beloved scrum master in my team—prompted me to question if scrum masters might be overrated. Comparing scrum teams to sports teams like Ultimate Frisbee, where players self-regulate without referees. Imagine […]]]></summary>
-        <author>
-            <name>Neil Benson</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2: Stay Current With Shopify Connector]]></title>
-        <id>https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-stay-current-with-shopify-connector</id>
-        <link href="https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-stay-current-with-shopify-connector"/>
-        <updated>2024-12-02T11:00:39.000Z</updated>
-        <summary type="html"><![CDATA[This post is part of the New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2 series in which I am taking a look at the new functionality introduced in Microsoft Dynamics 365 Business Central 2024 Wave 2. The 23rd of the new functionality in the section is stay current with Shopify connector. The […]]]></summary>
-        <author>
-            <name>Ian Grieve</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Escenarios Multiagente: Cómo Transformarán los Proyectos y las Empresas del Futuro]]></title>
-        <id>https://365community.online/escenarios-multiagente-como-transformaran-los-proyectos-y-las-empresas-del-futuro</id>
-        <link href="https://365community.online/escenarios-multiagente-como-transformaran-los-proyectos-y-las-empresas-del-futuro"/>
-        <updated>2024-12-02T10:26:00.000Z</updated>
-        <summary type="html"><![CDATA[Los sistemas multiagente están ganando protagonismo en el ámbito empresarial, ofreciendo una evolución significativa en la manera en que las organizaciones automatizan, escalan y optimizan sus operaciones. Pero, ¿qué significa realmente un escenario multiagente y cómo puede impactar en los proyectos y estrategias empresariales? Este artículo explora el concepto, sus oportunidades,… Continue Reading Javier.Armesto’s Article […]]]></summary>
-        <author>
-            <name>jarmesto</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Dynamics 365 Business Central: Partner access control to SaaS tenants.]]></title>
-        <id>https://365community.online/dynamics-365-business-central-partner-access-control-to-saas-tenants</id>
-        <link href="https://365community.online/dynamics-365-business-central-partner-access-control-to-saas-tenants"/>
-        <updated>2024-12-02T08:56:01.000Z</updated>
-        <summary type="html"><![CDATA[Dynamics 365 Business Central version 25 introduces a new feature in the environment’s Admin Center panel: Partner Access. By default, all Dynamics 365 Business Central environments are set up to allow all partner access (very partner with a delegated admin relationship with the customer can access every environment in the tenant). With this new feature, […]]]></summary>
-        <author>
-            <name>Stefano Demiliani</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Intersection of Finance and Operations: Driving Business Agility with Dynamics 365]]></title>
-        <id>https://erpsoftwareblog.com/?p=121415</id>
-        <link href="https://erpsoftwareblog.com/2024/12/finance-operations-business-agility-dynamics-365/"/>
-        <updated>2024-12-02T07:57:08.000Z</updated>
-        <summary type="html"><![CDATA[xxx
-In a world of constant change and fierce competition, businesses must be more agile than ever to thrive. Success today isn’t just about working harder—it’s about working smarter with tools […]
-The post The Intersection of Finance and Operations: Driving Business Agility with Dynamics 365 appeared first on ERP Software Blog.
-Integrated Planning with deFacto Power Planning - Webinar
-How Cloud ERP Helps Build Strong Supply Chains
-DeFacto Global Named Top-Rated Corporate Performance Management Vendor For 2021]]></summary>
-        <author>
-            <name>Dynamics Square AU</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Multi-Company Sync for Business Central - G/L and Vendor Inserts]]></title>
-        <id>https://erpsoftwareblog.com/?p=121388</id>
-        <link href="https://erpsoftwareblog.com/2024/12/multi-company-sync-for-business-central-g-l-and-vendor-inserts/"/>
-        <updated>2024-12-02T05:20:15.000Z</updated>
-        <summary type="html"><![CDATA[xxx
-Inserts of new G/L Accounts and new Vendors are replicated from the Master Company to all other Companies Overview:  The client, who has migrated from Microsoft Solomon to Business Central, […]
-The post Multi-Company Sync for Business Central - G/L and Vendor Inserts appeared first on ERP Software Blog.
-5 Steps to a Successful Implementation of Your New Accounting System
-Microsoft Dynamics 365 Business Central: Advanced Reporting and Budgeting
-Get More in the Cloud with Dynamics 365 Business Central]]></summary>
-        <author>
-            <name>Written by Steve Simon, PDG Consultants, Inc., www.prettydarngood.com.</name>
         </author>
     </entry>
     <entry>
