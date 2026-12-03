@@ -398,16 +398,6 @@
           "wordCount": 2974,
           "title": "D365 FO Export package using Rest API",
           "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDcZbrlGLeElOywOhHYM8izdlLex09nlFrYiB2zzkapDTBQsBmdJ6Y1gLfENA3cLyRwY9O-EtpkRrHxDLwQg0JHvDBxSkdO8qjeOnVWqEwqC1xMlIcT9qQrU7A_LcJmshJ90dA-pqF3U5jzDYmIq8X8PkKaKmNKnW0bcObrdBB72A8y_7I_ZRbxDQqoqM/w1200-h630-p-k-no-nu/Screenshot_1.jpg"
-        },
-        {
-          "id": "https://kishoredynamics11.blogspot.com/2024/12/import-package-in-d365-using-rest-api.html",
-          "author": null,
-          "description": "Import package to D365 using Rest API.\n\n\n1. Before importing the package, we have to upload it into the blob. by triggering the below URL to get the Azure Write URL. You need to pass the UniqueFileName.\nURL : \nPOST : {Resource}/data/DataManagementDefinitionGroups/Microsoft.Dynamics.DataEntities.GetAzureWriteUrl\nInput parameters : \n{\n    \"uniqueFileName\":\"<string>\"\n}\n\n2.It will return a 200 OK response with the AzureWriteURL.\n\n3.Copy the URL from the previous step's response and paste it into a new request. \n4.I have used Postman for this process. So In headers, add the required key and value; otherwise, it will throw an error.\nKey   : x-ms-blob-type\nValue : BlockBlob\n\n\n\n\n\n5.While triggering this, use the PUT method. Under binary, upload the file and click send.\n\n\n\n\n\n6.If the file is successfully added to the temporary blob URL, the system will return a 201 Created status.\n7.Create an import project and add the required data entities.\n\n\n\n\n\n8.After this, trigger the ImportFromPackage URL. The required parameters should be passed.\nURL : \nPOST: {Resource}/data/DataManagementDefinitionGroups/Microsoft.Dynamics.DataEntities.ImportFromPackage\nInput parameters : \n{\n    \"packageUrl\":\"URL from 1st step\",\n    \"definitionGroupId\":\"Import Data project name\",\n    \"executionId\":\"<string>\",\n    \"execute\":<bool>,\n    \"overwrite\":<bool>,\n    \"legalEntityId\":\"<string>\"\n}\n\n\n\n\n\n9. The system will return a 200 OK response and an execution ID.\n10. Go to job history and you will find a new transaction.\n\n\n\n\n\n11. Once it is processed, you will find the data in the staging and main tables.\n\n\n\n\n\n\n\n\n\n\n\n\nKeep Daxing!!",
-          "link": "https://kishoredynamics11.blogspot.com/2024/12/import-package-in-d365-using-rest-api.html",
-          "publishedOn": "2024-12-03T10:23:00.000Z",
-          "wordCount": 2972,
-          "title": "Import package in D365 using Rest API.",
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizuXYKlVSQkGQoc2L3A_5KrqRnLHf_KupHkFzShkw3XcsCKA8Z3WcGuUF8kKmBSbyZcp8dBJJ6Z_tkZHne8GpmNE40uFI9-b0nXB47Bf0V5UEs_0tSmoMnRBWqazDSrGzHp6cu0D2Cqli4RRZaZSfQaLvytwIZjKbGC0Fy4PIvbzjQrWIshPVxmoKgVDU/w1200-h630-p-k-no-nu/Screenshot_7.jpg"
         }
       ]
     },
@@ -667,6 +657,16 @@
       "feedUrl": "https://tomaztsql.wordpress.com/feed/",
       "siteUrl": "https://tomaztsql.wordpress.com",
       "articles": [
+        {
+          "id": "http://tomaztsql.wordpress.com/?p=11257",
+          "author": "tomaztsql",
+          "description": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers What are prime numbers? A prime number is a whole number greater than 1 that has exactly two positive divisors: 1 and itself. For example:…\nRead more ›",
+          "link": "https://tomaztsql.wordpress.com/2026/12/03/advent-of-2026-day-03-t-sql-math-prime-numbers/",
+          "publishedOn": "2026-12-03T18:18:13.000Z",
+          "wordCount": 4470,
+          "title": "Advent of 2026, Day 03 – T-SQL Math – Prime numbers",
+          "imageUrl": null
+        },
         {
           "id": "http://tomaztsql.wordpress.com/?p=11237",
           "author": "tomaztsql",
@@ -1331,16 +1331,6 @@
           "wordCount": 4485,
           "title": "Advent of 2024, Day 4 – Microsoft Azure AI – Deployment in Azure AI Foundry",
           "imageUrl": "https://tomaztsql.wordpress.com/wp-content/uploads/2024/12/image-10.png"
-        },
-        {
-          "id": "http://tomaztsql.wordpress.com/?p=10123",
-          "author": "tomaztsql",
-          "description": "In this Microsoft Azure AI series: In Azure AI Foundry yo u will be able to create project that will keep your solution together. Select the “+ Create Project” and give a hub name. And you will get all the…\nRead more ›",
-          "link": "https://tomaztsql.wordpress.com/2024/12/03/advent-of-2024-day-3-microsoft-azure-ai-creating-project-in-azure-ai-foundry/",
-          "publishedOn": "2024-12-03T20:33:56.000Z",
-          "wordCount": 4512,
-          "title": "Advent of 2024, Day 3 – Microsoft Azure AI – Creating project in Azure AI Foundry",
-          "imageUrl": "https://tomaztsql.wordpress.com/wp-content/uploads/2024/12/image-5.png"
         }
       ]
     },
@@ -1366,6 +1356,86 @@
       "feedUrl": "https://erpsoftwareblog.com/feed/",
       "siteUrl": "https://erpsoftwareblog.com/",
       "articles": [
+        {
+          "id": "https://erpsoftwareblog.com/?p=159780",
+          "author": "Insight Works",
+          "description": "xxx\nEvery parcel shipment in Business Central used to mean a trip to a carrier’s website and a guess at which service costs less. Here’s how one workflow change puts rate comparison, label printing, and freight margin visibility right on the sales order.\nThe post Stop manually rate shopping carriers in Microsoft Dynamics 365 Business Central appeared first on ERP Software Blog.\nWarehouse Insight Now Available for Dynamics 365 Business Central\nOptimize your Distribution Process with Advanced Warehouse Management System\nHow to Choose a Mobile Computer to use with Business Central",
+          "link": "https://erpsoftwareblog.com/2026/12/manual-carrier-rate-shopping-business-central/",
+          "publishedOn": "2026-12-03T21:00:58.000Z",
+          "wordCount": 8558,
+          "title": "Stop manually rate shopping carriers in Microsoft Dynamics 365 Business Central",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Stop-manually-rate-shopping-carriers-in-Microsoft-Dynamics-365-Business-Central-1.jpg"
+        },
+        {
+          "id": "https://www.erpsoftwareblog.com/?p=46937",
+          "author": "Integrity Data",
+          "description": "xxx\nForm 1095-C reports information about employer-provided health coverage and remains an important part of ACA information reporting for applicable employers. Key Takeaways Applicable Large Employer members use Form 1095-C to […]\nThe post What is a 1095-C? A Guide for Tax Year 2026 Forms to be Filed in 2027 appeared first on ERP Software Blog.\nGood-faith Reprieve for 1095-Cs? No Thanks, Say Detail-driven Employers\nACA Code 1A Alert: IRS Clarifies 1095-C Guidance for a Qualifying Offer\nThe Heat Is On: ACA Is No Myth for Some Small U.S. Businesses",
+          "link": "https://erpsoftwareblog.com/2026/12/what-is-a-1095-c/",
+          "publishedOn": "2026-12-03T19:55:17.000Z",
+          "wordCount": 8273,
+          "title": "What is a 1095-C? A Guide for Tax Year 2026 Forms to be Filed in 2027",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Form-1095-C-Image.png"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=159777",
+          "author": "Qixas Group",
+          "description": "xxx\nThe Customization Trap: When to Extend Business Central and When to Build a Power App Instead Did you know, that some customizations become permanent additions to Business Central when they […]\nThe post Business Central Customization Vs. Power Apps appeared first on ERP Software Blog.\nBetter Information = Stronger Company in Tough Economy\nHassle Free Upgrades with Dynamics GP Resellers!\nWith Microsoft Dynamics GP, you really can have it all! Here's how...",
+          "link": "https://erpsoftwareblog.com/2026/12/when-to-extend-business-central-vs-when-to-build-a-power-app/",
+          "publishedOn": "2026-12-03T17:00:45.000Z",
+          "wordCount": 8458,
+          "title": "Business Central Customization Vs. Power Apps",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/YouTube-Thumbnails-11.png"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=159661",
+          "author": "Brendan Murphy",
+          "description": "xxx\nPart 2 of 4 in the series \"One Order, Four Hand-offs: What Business Central 2026 Wave 2 Means for Food & Beverage\" In Part 1, the Sales Order Agent helped […]\nThe post The Lot That Didn't Ship: Quality Management and Co-Packers in Business Central 2026 Wave 2 appeared first on ERP Software Blog.\nBetter Information = Stronger Company in Tough Economy\nHassle Free Upgrades with Dynamics GP Resellers!\nWith Microsoft Dynamics GP, you really can have it all! Here's how...",
+          "link": "https://erpsoftwareblog.com/2026/12/the-lot-that-didnt-ship-quality-management-and-co-packers-in-business-central-2026-wave-2/",
+          "publishedOn": "2026-12-03T15:17:12.000Z",
+          "wordCount": 9113,
+          "title": "The Lot That Didn't Ship: Quality Management and Co-Packers in Business Central 2026 Wave 2",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Food-and-Beverage-Quality-Management-Wave-2-Business-Central.jpeg"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=159853",
+          "author": "Admiral Consulting Group",
+          "description": "xxx\nThe Integration Tax: What Disconnected Systems Cost Your Business Your financial reports arrive on time. Orders get processed. Customer issues eventually get resolved. From the executive office, the business appears […]\nThe post Are Disconnected Systems Costing Your Business More Than You Think? | Integration Tax appeared first on ERP Software Blog.\nStart Collecting Sales Tax In Under 5 minutes in Dynamics 365 Business Central\n2 Demo Days - Microsoft Dynamics GP and 365 Business Central\nD365 Business Central Health Check",
+          "link": "https://erpsoftwareblog.com/2026/12/hidden-costs-of-disconnected-systems-integration-tax/",
+          "publishedOn": "2026-12-03T15:02:42.000Z",
+          "wordCount": 8408,
+          "title": "Are Disconnected Systems Costing Your Business More Than You Think? | Integration Tax",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Episode-11-Image.jpg"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=159790",
+          "author": "Rohinii K By Dax software solutions",
+          "description": "xxx\nAre you about to pay for a full ERP license for someone who only approves purchase orders? When firms move from Dynamics GP, most of the attention goes to data […]\nThe post Business Central Licensing Explained: Essentials vs Premium vs Team Members for GP Customers appeared first on ERP Software Blog.\nMicrosoft Dynamics 365 Business Central: Advanced Reporting and Budgeting\nSelf-Service Analytics: Exploring Your ERP Data for Maximum Insights\nMicrosoft Dynamics 365 Business Central: Essentials vs. Premium",
+          "link": "https://erpsoftwareblog.com/2026/12/business-central-licensing-essentials-vs-premium-vs-team-members/",
+          "publishedOn": "2026-12-03T12:00:55.000Z",
+          "wordCount": 8422,
+          "title": "Business Central Licensing Explained: Essentials vs Premium vs Team Members for GP Customers",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/business-central-licensing-essentials-premium-team-members-768x512-1.webp"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=159883",
+          "author": "proMX Group",
+          "description": "xxx\nThe transition from fossil fuels to renewable energy is about much more than replacing one energy source with another. It requires fundamental changes to how energy companies plan, deliver, and […]\nThe post How Dynamics 365 Project Operations helps renewable energy companies scale appeared first on ERP Software Blog.\nSimplifying ERP Processes: Map the Way with a Microsoft 365 Information Architecture\nThe Product-as-a-Service advantage — a potential game-changer for equipment manufacturers\nTech Insider Update Reviews Latest Enhancements to Microsoft Technology Stack",
+          "link": "https://erpsoftwareblog.com/2026/12/how-dynamics-365-project-operations-helps-renewable-energy-companies-scale/",
+          "publishedOn": "2026-12-03T09:26:31.000Z",
+          "wordCount": 7802,
+          "title": "How Dynamics 365 Project Operations helps renewable energy companies scale",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Energy.png"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=159785",
+          "author": "Insight Works",
+          "description": "xxx\nEvery parcel that ships out of a warehouse, retail counter, or home office usually means leaving Business Central: logging into a carrier's website, retyping an address that's already on the sales order, and guessing which service will actually be cheapest.\nThe post Parcel Shipping in Business Central: Rate shop and label without leaving the order appeared first on ERP Software Blog.\nWarehouse Insight Now Available for Dynamics 365 Business Central\nOptimize your Distribution Process with Advanced Warehouse Management System\nHow to Choose a Mobile Computer to use with Business Central",
+          "link": "https://erpsoftwareblog.com/2026/12/parcel-shipping-business-central-rate-shop-label/",
+          "publishedOn": "2026-12-02T21:00:26.000Z",
+          "wordCount": 7851,
+          "title": "Parcel Shipping in Business Central: Rate shop and label without leaving the order",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Webinar-Linkedin-Event-OSE-NA.jpg"
+        },
         {
           "id": "https://erpsoftwareblog.com/?p=159683",
           "author": "John Uder",
@@ -41790,96 +41860,6 @@
           "wordCount": 7719,
           "title": "Achieve Financial Goals with Dynamics 365 Business Central or Finance",
           "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Dynamics-GP-screenshot-Nov-2020.jpg"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=121529",
-          "author": "Dynamics Square USA",
-          "description": "xxx\nCustomizing Microsoft Dynamics CRM to align with your business needs can significantly enhance your operational efficiency and customer relationship management. In this article, we will explore the best practices for […]\nThe post Streamline Customer Service with a Customized Dynamics 365 CRM  appeared first on ERP Software Blog.\nBetter Information = Stronger Company in Tough Economy\nHassle Free Upgrades with Dynamics GP Resellers!\nWith Microsoft Dynamics GP, you really can have it all! Here's how...",
-          "link": "https://erpsoftwareblog.com/2024/12/customer-service-with-dynamics-365-crm/",
-          "publishedOn": "2024-12-04T09:19:54.000Z",
-          "wordCount": 7992,
-          "title": "Streamline Customer Service with a Customized Dynamics 365 CRM",
-          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/12982070_5095451.jpg"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=121605",
-          "author": "ERP Software Blog Writer",
-          "description": "xxx\nDo you want to know which posts (and authors) are the most popular on the ERP Software Blog? Subscribe to the Trending ERP Topics newsletter on LinkedIn. Each month, the […]\nThe post Subscribe to Trending ERP Topics Newsletter to See Top Posts at Authors on ERP Software Blog appeared first on ERP Software Blog.\nBetter Information = Stronger Company in Tough Economy\nHassle Free Upgrades with Dynamics GP Resellers!\nWith Microsoft Dynamics GP, you really can have it all! Here's how...",
-          "link": "https://erpsoftwareblog.com/2024/12/subscribe-to-trending-erp-topics-newsletter-to-see-top-posts-at-authors-on-erp-software-blog/",
-          "publishedOn": "2024-12-03T22:14:48.000Z",
-          "wordCount": 7206,
-          "title": "Subscribe to Trending ERP Topics Newsletter to See Top Posts at Authors on ERP Software Blog",
-          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Trending-ERP-Topics_300-x-300.png"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=121572",
-          "author": "Mekorma",
-          "description": "xxx\nMekorma’s latest Build x96 introduces powerful new features designed to enhance your accounts payable (AP) workflows. This update focuses on improving efficiency, security, and user experience for Dynamics GP users. […]\nThe post Mekorma Build x96: Unlocking New Features for Smarter AP Processes appeared first on ERP Software Blog.\nTime to Upgrade Your TMS or Maybe Move to a New Provider ?\nSupporting the Entrepreneurs Vision with ERP\nHow to Prevent Fraud and Embezzlement with Dynamics GP and Mekorma MICR",
-          "link": "https://erpsoftwareblog.com/2024/12/mekorma-build-x96-unlocking-new-features-for-smarter-ap-processes/",
-          "publishedOn": "2024-12-03T20:22:22.000Z",
-          "wordCount": 7035,
-          "title": "Mekorma Build x96: Unlocking New Features for Smarter AP Processes",
-          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/build-x96-blog-graphic.png"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=121567",
-          "author": "DynamicPoint",
-          "description": "xxx\nOver the years DynamicPoint has experienced many different use cases for its Microsoft 365-based SharePoint vendor portal application. At the core of every vendor portal is the need for centralized […]\nThe post Use Cases for a Vendor Portal appeared first on ERP Software Blog.\nThe 5 Best SharePoint Features You Don’t Know About\nPower BI – Sharing the Wealth\nOffice 365 and Dynamics 365 for Finance and Operations: The Perfect Match",
-          "link": "https://erpsoftwareblog.com/2024/12/use-cases-for-a-vendor-portal/",
-          "publishedOn": "2024-12-03T20:07:52.000Z",
-          "wordCount": 7024,
-          "title": "Use Cases for a Vendor Portal",
-          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/DP-112524-2.png"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=121181",
-          "author": "Pharos Solutions, Inc.",
-          "description": "xxx\nChoosing the right partner for implementing Dynamics 365 Finance and Operations (Dynamics 365FO) is a critical step in ensuring the success of your ERP solution. The process involves evaluating the […]\nThe post Dynamics 365FO: Choosing The Right Partner appeared first on ERP Software Blog.\nBank Reconciliation: A Smooth Sailing with Dynamics 365 Finance and Operations\nAccelerating Sales Growth with Dynamics 365 F&O: A Strategic Approach\nSolar ERP Software for the Renewable Energy Industry",
-          "link": "https://erpsoftwareblog.com/2024/12/dynamics-365fo-choosing-the-right-partner/",
-          "publishedOn": "2024-12-03T15:45:43.000Z",
-          "wordCount": 7792,
-          "title": "Dynamics 365FO: Choosing The Right Partner",
-          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Dynamics-GP-screenshot-Nov-2020.jpg"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=121543",
-          "author": "SmartBOL",
-          "description": "xxx\nThe Benefits of SmartBOL Shipping Document Digital Transformation   The following are the top 6 ways that SmartBOL digital transformation benefits your shipping processes: SmartBOL's Cloud Computing platform and services, […]\nThe post Are You Experiencing Shipping Document Kaos? appeared first on ERP Software Blog.\nBetter Information = Stronger Company in Tough Economy\nHassle Free Upgrades with Dynamics GP Resellers!\nWith Microsoft Dynamics GP, you really can have it all! Here's how...",
-          "link": "https://erpsoftwareblog.com/2024/12/are-you-experiencing-shipping-document-kaos/",
-          "publishedOn": "2024-12-03T15:07:51.000Z",
-          "wordCount": 7136,
-          "title": "Are You Experiencing Shipping Document Kaos?",
-          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Dynamics-GP-screenshot-Nov-2020.jpg"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=121540",
-          "author": "Dynamics Square CA",
-          "description": "xxx\nYour business productivity may depend on the ERP system you select. Microsoft Dynamics GP (Great Plains) and Dynamics NAV (Navision) are legacy ERP systems that have been used by SMBs […]\nThe post Dynamics GP vs NAV | ERP Comparison appeared first on ERP Software Blog.\nJourneyTEAM Announced a 2022 VAR Stars Award Winner\nMicrosoft Dynamics GP, NAV and SL Field Service with Smartphones and Tablets\nGlobal Standards for Traceability:  GS1, Pedigree Tracking, PTI, GHS and their Compliance",
-          "link": "https://erpsoftwareblog.com/2024/12/dynamics-gp-vs-nav/",
-          "publishedOn": "2024-12-03T14:19:47.000Z",
-          "wordCount": 7872,
-          "title": "Dynamics GP vs NAV | ERP Comparison",
-          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Dynamics-GP-VS-NAV-2.png"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=121441",
-          "author": "x2x eCommerce",
-          "description": "xxx\nIn the rather highly regulated and complex pharmaceutical industry, supply chain visibility is a critical component in ensuring the availability, quality, and safety of their products. End-to-end Supply Chain Visibility […]\nThe post Supply Chain Visibility for Pharmaceuticals with Business Central appeared first on ERP Software Blog.\nPurchase Advice in Business Central\nEfficient Inventory Management: Unlocking Stock Levels with LS Central\nSustainability in ERP & eCommerce Integration",
-          "link": "https://erpsoftwareblog.com/2024/12/supply-chain-visibility-for-pharmaceuticals-with-business-central/",
-          "publishedOn": "2024-12-03T13:42:06.000Z",
-          "wordCount": 7322,
-          "title": "Supply Chain Visibility for Pharmaceuticals with Business Central",
-          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Modern-Promotion-Business-Agency-Blog-Banner-2024-12-02T114903.841-625x352.png"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=121535",
-          "author": "Intelegain Technologies",
-          "description": "xxx\nEnterprise Resource Planning (ERP) systems have long served as the core of organizations, optimizing workflows and consolidating data. With the rise of cloud technology, the ERP landscape has been revolutionized, […]\nThe post How Cloud Based ERP Architecture is Transforming the ERP Landscape? appeared first on ERP Software Blog.\nMicrosoft Dynamics 365 Business Central vs QuickBooks\nPopular Coffee Chain Automates Its Distribution and Financial Processes with Microsoft Dynamics Business Central\nWhat type of Business central license is right for you?",
-          "link": "https://erpsoftwareblog.com/2024/12/how-cloud-based-erp-architecture-is-transforming-the-erp-landscape/",
-          "publishedOn": "2024-12-03T10:39:54.000Z",
-          "wordCount": 7717,
-          "title": "How Cloud Based ERP Architecture is Transforming the ERP Landscape?",
-          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Dynamics-GP-screenshot-Nov-2020.jpg"
         }
       ]
     },
@@ -42895,6 +42875,66 @@
       "feedUrl": "https://365community.online/feed",
       "siteUrl": "https://365community.online",
       "articles": [
+        {
+          "id": "https://365community.online/segmentation-update",
+          "author": "Malin Martnes",
+          "description": "A new feature in the November release makes building segments easier by allowing users to rename numbered blocks and optionally change their colours. This helps identify which query belongs to each block, reducing confusion when working with multiple segments. Though…",
+          "link": "https://365community.online/segmentation-update",
+          "publishedOn": "2026-12-03T15:59:06.000Z",
+          "wordCount": 1598,
+          "title": "Segmentation update!",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/agentic-erp-is-slashing-the-exception-queue",
+          "author": "Dag Calafell",
+          "description": "Order automation used to stop at the first transaction without a written rule. Agents in Dynamics 365 learn from each correction, and one manufacturer reached 50% touchless orders in year one.",
+          "link": "https://365community.online/agentic-erp-is-slashing-the-exception-queue",
+          "publishedOn": "2026-12-03T15:29:29.000Z",
+          "wordCount": 2872,
+          "title": "Agentic ERP Is Slashing the Exception Queue",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/rebuilding-infopath-list-forms-in-sharepoint-online-with-an-spfx-form-customizer-open-source",
+          "author": "Billy Peralta",
+          "description": "Rebuild legacy InfoPath list forms with an open-source SPFx Form Customizer for SharePoint Online, with rules, validation and cascading lookups.",
+          "link": "https://365community.online/rebuilding-infopath-list-forms-in-sharepoint-online-with-an-spfx-form-customizer-open-source",
+          "publishedOn": "2026-12-03T09:00:00.000Z",
+          "wordCount": 2832,
+          "title": "Rebuilding InfoPath List Forms in SharePoint Online with an SPFx Form Customizer (Open Source)",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/copilot-quota-and-ai-consumption-in-business-central",
+          "author": "Stefano Demiliani",
+          "description": "Agents and a growing set of AI features in Business Central are no longer free to run without limits. They … More",
+          "link": "https://365community.online/copilot-quota-and-ai-consumption-in-business-central",
+          "publishedOn": "2026-12-03T08:19:27.000Z",
+          "wordCount": 2817,
+          "title": "Copilot Quota and AI consumption in Business Central.",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/revisiting-ai-data-analysis-and-mcp-agents-for-d365fsc",
+          "author": "Alex Meyer",
+          "description": "While getting ready to present my session on ‘Mining D365 F&SC Data with AI for Administration Wins’ at the upcoming Convergence conference, I had the opportunity to take a second look at two previous AI focused projects / blog posts…",
+          "link": "https://365community.online/revisiting-ai-data-analysis-and-mcp-agents-for-d365fsc",
+          "publishedOn": "2026-12-02T17:34:31.000Z",
+          "wordCount": 4905,
+          "title": "Revisiting AI Data Analysis and MCP Agents for D365FSC",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/can-you-check-an-ai-answer-the-document-page-and-version-behind-a-sharepoint-citation",
+          "author": "Kaspars Jurjāns",
+          "description": "A citation under an AI answer only counts as proof if a person can follow it back to the right document, the right page and the version that was in force.",
+          "link": "https://365community.online/can-you-check-an-ai-answer-the-document-page-and-version-behind-a-sharepoint-citation",
+          "publishedOn": "2026-12-02T14:59:56.000Z",
+          "wordCount": 3092,
+          "title": "Can You Check an AI Answer? The Document, Page and Version Behind a SharePoint Citation",
+          "imageUrl": null
+        },
         {
           "id": "https://365community.online/deploy-faster-fix-faster-six-months-of-developer-experience-wins-on-azure-app-service-for-linux",
           "author": "Microsoft Tech Community",
@@ -81344,106 +81384,6 @@
           "wordCount": 1036,
           "title": "How to master Bulk Deletion in Dynamics 365 | Step-by-Step Solution Guide – YouTube",
           "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/business-central-codeunit-afs-file-client-usable-with-saas-token-and-shared-key",
-          "author": "Roberto Stefanetti",
-          "description": "I have already talked about it in a previous post, I return to the topic because I find it interesting. In this post I show a scenario in which I use some methods that I consider extremely useful (and all with authorization access via token) to perform some operations on files and directories. Test scenario […]",
-          "link": "https://365community.online/business-central-codeunit-afs-file-client-usable-with-saas-token-and-shared-key",
-          "publishedOn": "2024-12-04T10:27:31.000Z",
-          "wordCount": 1122,
-          "title": "Business Central Codeunit “AFS File Client” – usable with SaaS Token and Shared Key",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/las-novedades-de-business-central-para-diciembre-nuestro-erp-se-viste-de-navidad-%e2%9c%a8%f0%9f%98%85",
-          "author": "jarmesto",
-          "description": "Diciembre llega con su habitual espíritu festivo, y Business Central no es la excepción. Microsoft ha preparado un regalo adelantado para todos sus usuarios con un conjunto de nuevas funcionalidades que prometen mejorar la productividad, optimizar procesos y simplificar la vida de las empresas. Estas novedades, que forman parte de la Wave 2 de 2024, […]",
-          "link": "https://365community.online/las-novedades-de-business-central-para-diciembre-nuestro-erp-se-viste-de-navidad-%e2%9c%a8%f0%9f%98%85",
-          "publishedOn": "2024-12-04T08:00:00.000Z",
-          "wordCount": 1113,
-          "title": "Las novedades de Business Central para diciembre: ¡Nuestro ERP se viste de Navidad ! ✨😅",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/2024-october-and-november-dc-chapter-meetings",
-          "author": "Kylie Kiser",
-          "description": "Engaged crowd for the November DC Chapter meeting! Let’s quickly recap the 2024 October and November DC Chapter Meetings! These meetings featured great networking and educational presentations. Extending Copilot with Pro-Code Learn about code first copilot actions from Michael Ochs and Aiden Kaskela. Power Automate Performance Sean Astrakhan engaged our audience… Continue Reading Kylie Kiser’s […]",
-          "link": "https://365community.online/2024-october-and-november-dc-chapter-meetings",
-          "publishedOn": "2024-12-03T16:14:00.000Z",
-          "wordCount": 1021,
-          "title": "2024 October and November DC Chapter Meetings",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-use-refreshed-demo-data-for-sustainability",
-          "author": "Ian Grieve",
-          "description": "This post is part of the New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2 series in which I am taking a look at the new functionality introduced in Microsoft Dynamics 365 Business Central 2024 Wave 2. The 25th of the new functionality in the section is use refreshed demo data for Sustainability. […]",
-          "link": "https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-use-refreshed-demo-data-for-sustainability",
-          "publishedOn": "2024-12-03T15:00:34.000Z",
-          "wordCount": 1129,
-          "title": "New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2: Use Refreshed Demo Data For Sustainability",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/how-to-enter-data-into-data-verse-without-using-forms-in-dynamics-365-ce-youtube",
-          "author": "Manish chauhan",
-          "description": "In this video, we will show you how to enter data into Data Verse in Microsoft Dynamics 365 Customer Engagement (CE) without using traditional forms. This approach can save time and help automate data entry, providing you with more control and flexibility over your Dynamics 365 environment. Make relatable hastags #microsoftdynamics #DataVerse #customerengagement #dataautomation #NoCodeSolutions […]",
-          "link": "https://365community.online/how-to-enter-data-into-data-verse-without-using-forms-in-dynamics-365-ce-youtube",
-          "publishedOn": "2024-12-03T11:42:21.000Z",
-          "wordCount": 1054,
-          "title": "How to enter Data into Data Verse without using Forms in Dynamics 365 CE – YouTube",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/prevent-duplicate-icons-in-the-focused-view-of-the-side-pane-in-dynamics-365-crm",
-          "author": "Inogic",
-          "description": "Recently while working on adding a sidepane dynamically using code on my custom model-driven app, I encountered an issue that led to a double icon display when I clicked on the “Focussed View” button, which caused the UI to become cluttered and messy. In this blog, I’ll walk you through the issue I faced, the […]",
-          "link": "https://365community.online/prevent-duplicate-icons-in-the-focused-view-of-the-side-pane-in-dynamics-365-crm",
-          "publishedOn": "2024-12-03T11:07:09.000Z",
-          "wordCount": 1386,
-          "title": "Prevent Duplicate Icons in the Focused View of the Side Pane in Dynamics 365 CRM",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/source-codes-in-microsoft-dynamics-365-business-central-series-index",
-          "author": "Ian Grieve",
-          "description": "This article is part of the Word Template Mail Merge in Business Central series, but articles within it will also be part of the larger ongoing In Microsoft Dynamics 365 Business Central, how do I… and In Microsoft Dynamics 365 Business Central (Administration), how do I… series which I am posting as I familiarise myself […]",
-          "link": "https://365community.online/source-codes-in-microsoft-dynamics-365-business-central-series-index",
-          "publishedOn": "2024-12-03T11:00:33.000Z",
-          "wordCount": 1102,
-          "title": "Source Codes in Microsoft Dynamics 365 Business Central: Series Index",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/sustainable-christmas-2024-lets-celebrate-mindfully",
-          "author": "Inogic",
-          "description": "Dear Team, With the approaching holiday season, we’re all set to celebrate Christmas with joy and togetherness!As responsible global citizens, how about starting a new tradition this time? How about embracing sustainability—giving back to the planet as much as we give to each other? Together, we can create memories while being mindful of our environment. […]",
-          "link": "https://365community.online/sustainable-christmas-2024-lets-celebrate-mindfully",
-          "publishedOn": "2024-12-03T10:27:42.000Z",
-          "wordCount": 1279,
-          "title": "Sustainable Christmas 2024: Let’s Celebrate Mindfully!",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/microsoft-365-copilot-pages",
-          "author": "Dian Taylor",
-          "description": "It rained (or should I say poured?) new features last September, during the Power Platform Community Conference and the Microsoft Copilot Wave 2 event. I even wrote an article and recorded a video about the top announcements at the Power Platform Community Conference to make sure you wouldn’t miss out! If you haven’t read the […]",
-          "link": "https://365community.online/microsoft-365-copilot-pages",
-          "publishedOn": "2024-12-03T09:08:00.000Z",
-          "wordCount": 1055,
-          "title": "Microsoft 365 Copilot Pages",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/microsoft-365-copilot-pages-youtube",
-          "author": "Dian Taylor",
-          "description": "Microsoft 365 Copilot Pages One of the features that was announced back in September is Microsoft 365 Copilot Pages. This feature is part of Microsoft 365 Copilot, but Microsoft announced that this feature will also become available for the free Microsoft Copilot (for users signed in with a Microsoft Entra account) at a later date. […]",
-          "link": "https://365community.online/microsoft-365-copilot-pages-youtube",
-          "publishedOn": "2024-12-03T09:06:00.000Z",
-          "wordCount": 1096,
-          "title": "Microsoft 365 Copilot Pages – YouTube",
-          "imageUrl": null
         }
       ]
     },
@@ -87469,6 +87409,16 @@
       "feedUrl": "https://ax.docentric.com/blog/feed/",
       "siteUrl": "https://ax.docentric.com/blog/",
       "articles": [
+        {
+          "id": "https://ax.docentric.com/?p=35923",
+          "author": "Miha Vuk",
+          "description": "In mid-November 2026, Microsoft released a public preview of business skills in D365FO. That is a big game changer allowing you to include your custom knowledge and business processes in your agentic work on a completely new level. Skills can be defined by a developer […]\nThe post D365FO Business Skills in AOT appeared first on Docentric AX.",
+          "link": "https://ax.docentric.com/d365fo-business-skills-in-aot/",
+          "publishedOn": "2026-12-03T10:54:24.000Z",
+          "wordCount": 12563,
+          "title": "D365FO Business Skills in AOT",
+          "imageUrl": "https://ax.docentric.com/wp-content/uploads/2026/12/D365Blog_BusinessSkillsInAOT_Title.png"
+        },
         {
           "id": "https://ax.docentric.com/?p=35770",
           "author": "Marko Panjan",
