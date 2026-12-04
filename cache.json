@@ -388,16 +388,6 @@
           "wordCount": 2961,
           "title": "Enqueue Process in D365FO.",
           "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMu7s96zWIoXa-suyQIfm4COyznbuHTK33-2YvCJ3un_jq5CRKQ1H-BS_Jl0u7wsW1T60smqkmqrb9GcDLLmcteWh2zSJqxF5_pLHXCg1nRblxAPZV3-VqRtmnrHWQHvHSj83SYTuOoyZqXeZJy7uTl1NMA1FGevt-WcozelONQU_1gSjw8MD42BFZfKs/w1200-h630-p-k-no-nu/Screenshot_6.jpg"
-        },
-        {
-          "id": "https://kishoredynamics11.blogspot.com/2024/12/d365-fo-export-package-using-rest-api.html",
-          "author": null,
-          "description": "D365 FO Export package.\n1.Create the export project in Data Management and add the required data entities to the export project.\n\nStart the process:\n2.Trigger the below URL with the required parameters to export the data in package.\n\nYou can assign an execution ID, otherwise, the system will generate the ID.\n\n\nURL : \n\nPOST : {Resource}/data/DataManagementDefinitionGroups/Microsoft.Dynamics.DataEntities.ExportToPackage\nInput parameters:\n\n{\n    \"definitionGroupId\":\"<Data project name>\",\n    \"packageName\":\"<Name to use for downloaded file.>\",\n    \"executionId\":\"<Execution Id if it is a rerun>\",\n    \"reExecute\":<bool>,\n    \"legalEntityId\":\"<Legal entity Id>\"\n}\n\n\n\n\n\n\n3.In response, the system will send a 200k response and return the execution ID in the response payload.\n4.In job history, you will find the transaction.\n\n\n\n\n\nGet or Download file:\n5.Trigger getExportedPackageURL to retrieve the package, passing the execution ID as an input parameter.\nURL : \nPOST : {Resource}/data/DataManagementDefinitionGroups/Microsoft.Dynamics.DataEntities.GetExportedPackageUrl\nInput parameters:\n{\"executionId\":\"<Execution Id>\"}\n\n\n\n\n\n6.The system will return the temporary blob URL in the value field. By using this URL, you can download the file.\nOutput:\n\n\n\n\n\nGet the status:\n7. In some scenarios, the data is huge and the system will take some time to process. In such cases, the above step will not work immediately. Before that, we need to check the status of that transaction.\n8.To get the status of the transaction, trigger the below URL and pass the execution ID as an input parameter.\nURL : \nPOST : {Resource}/data/DataManagementDefinitionGroups/Microsoft.Dynamics.DataEntities.GetExecutionSummaryStatus\nInput parameters:\n{\"executionId\":\"<executionId>\"}\n\n\n\n\n\n\n\nKeep Daxing!!",
-          "link": "https://kishoredynamics11.blogspot.com/2024/12/d365-fo-export-package-using-rest-api.html",
-          "publishedOn": "2024-12-04T12:57:00.000Z",
-          "wordCount": 2974,
-          "title": "D365 FO Export package using Rest API",
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDcZbrlGLeElOywOhHYM8izdlLex09nlFrYiB2zzkapDTBQsBmdJ6Y1gLfENA3cLyRwY9O-EtpkRrHxDLwQg0JHvDBxSkdO8qjeOnVWqEwqC1xMlIcT9qQrU7A_LcJmshJ90dA-pqF3U5jzDYmIq8X8PkKaKmNKnW0bcObrdBB72A8y_7I_ZRbxDQqoqM/w1200-h630-p-k-no-nu/Screenshot_1.jpg"
         }
       ]
     },
@@ -1321,16 +1311,6 @@
           "wordCount": 4765,
           "title": "Advent of 2024, Day 5 – Microsoft Azure AI – Deployment parameters in Azure AI Foundry",
           "imageUrl": "https://tomaztsql.wordpress.com/wp-content/uploads/2024/12/image-15.png"
-        },
-        {
-          "id": "http://tomaztsql.wordpress.com/?p=10142",
-          "author": "tomaztsql",
-          "description": "In this Microsoft Azure AI series: When you are in Azure AI Foundry, on the left navigation bar, select “Model Catalog”. For this demo, I will be selecting multimodal model “gpt-4” that can work with images and text. Click “>…\nRead more ›",
-          "link": "https://tomaztsql.wordpress.com/2024/12/04/advent-of-2024-day-4-microsoft-azure-ai-deployment-in-azure-ai-foundry/",
-          "publishedOn": "2024-12-04T21:27:35.000Z",
-          "wordCount": 4485,
-          "title": "Advent of 2024, Day 4 – Microsoft Azure AI – Deployment in Azure AI Foundry",
-          "imageUrl": "https://tomaztsql.wordpress.com/wp-content/uploads/2024/12/image-10.png"
         }
       ]
     },
@@ -1356,6 +1336,16 @@
       "feedUrl": "https://erpsoftwareblog.com/feed/",
       "siteUrl": "https://erpsoftwareblog.com/",
       "articles": [
+        {
+          "id": "https://erpsoftwareblog.com/?p=159966",
+          "author": "proMX Group",
+          "description": "xxx\nERP systems are full of processes that could benefit from AI agents: repetitive data entry, financial adjustments, approvals. The list goes on and on, but identifying opportunities is the easy part. […]\nThe post AI agents in ERP: How to accelerate adoption  appeared first on ERP Software Blog.\nTop 5 Project Management Features to Look for in a Project Accounting Solution\n6 Myths About Digital Solutions\nSimplifying ERP Processes: Map the Way with a Microsoft 365 Information Architecture",
+          "link": "https://erpsoftwareblog.com/2026/12/ai-agents-in-erp-how-to-accelerate-adoption/",
+          "publishedOn": "2026-12-04T11:44:37.000Z",
+          "wordCount": 8109,
+          "title": "AI agents in ERP: How to accelerate adoption",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Designer-20.png"
+        },
         {
           "id": "https://erpsoftwareblog.com/?p=159780",
           "author": "Insight Works",
@@ -1525,6 +1515,16 @@
           "wordCount": 9429,
           "title": "Medical Device ERP: Business Central for Traceability",
           "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Medical-Device-ERP-Traceability.png"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=156735",
+          "author": "Mike Ahrenhoersterbaeumer",
+          "description": "xxx\nChoosing an ERP is a long-term investment. One of the strongest arguments for GovCon365 is that it isn't an isolated tool; it is part of the extensive Microsoft ecosystem. This […]\nThe post The Microsoft Advantage: AI, Automation, and the Future of GovCon ERP appeared first on ERP Software Blog.\nWhen Business Central Customization Makes Sense\nhat 10 Years of ERP Evolution Can Teach Us\nWhy Manufacturers Need ERP and eCommerce Integration",
+          "link": "https://erpsoftwareblog.com/2026/12/microsoft-advantage-ai-automation-and-the-future-of-govcon-erp/",
+          "publishedOn": "2026-12-02T02:36:48.000Z",
+          "wordCount": 7768,
+          "title": "The Microsoft Advantage: AI, Automation, and the Future of GovCon ERP",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/ERP-software-blog-The-Microsoft-Advantage-AI-Automation-and-the-Future-of-GovCon-ERP.png"
         },
         {
           "id": "https://erpsoftwareblog.com/?p=159124",
@@ -41810,56 +41810,6 @@
           "wordCount": 7957,
           "title": "Future-Proof Your Finances: Leveraging AI and Automation in Dynamics 365 Finance",
           "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Dynamics-GP-screenshot-Nov-2020.jpg"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=121622",
-          "author": "TrinSoft, LLC",
-          "description": "xxx\nAs the year draws to a close, businesses face the critical task of wrapping up their financials and preparing for the new fiscal year. To help you navigate this process […]\nThe post Easily Prepare for Year-End with Dynamics 365 Business Central appeared first on ERP Software Blog.\n5 Steps to a Successful Implementation of Your New Accounting System\nDynamics 365 Business Central and Industry-Tailored Functionality\nMicrosoft Dynamics 365 Business Central: Advanced Reporting and Budgeting",
-          "link": "https://erpsoftwareblog.com/2024/12/easily-prepare-for-year-end-with-dynamics-365-business-central/",
-          "publishedOn": "2024-12-04T17:47:07.000Z",
-          "wordCount": 7556,
-          "title": "Easily Prepare for Year-End with Dynamics 365 Business Central",
-          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/BC-Year-End-Processing-2024-Webinar-YouTube-Thumbnail.png"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=121630",
-          "author": "MetaOption LLC",
-          "description": "xxx\nEfficient packing and shipping processes are the backbone of any thriving business. Managing orders, tracking inventory, and ensuring timely delivery are essential to meeting customer expectations. Yet, for many businesses, […]\nThe post Effortless Packing and Shipping: How to Simplify Fulfillment with MetaShip appeared first on ERP Software Blog.\nBoost your Operations with Effortless Packing and Shipping: MetaShip\nRevolutionize Your Shipping Experience with MetaShip for Business Central\nDelivery Management: Carrier Optimization and Shipment Efficiency",
-          "link": "https://erpsoftwareblog.com/2024/12/effortless-packing-and-shipping-how-to-simplify-fulfillment/",
-          "publishedOn": "2024-12-04T16:12:30.000Z",
-          "wordCount": 7330,
-          "title": "Effortless Packing and Shipping: How to Simplify Fulfillment with MetaShip",
-          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/post-banner-10-1.jpg"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=121549",
-          "author": "Michael Ramatowski",
-          "description": "xxx\nAs we head into 2025, Dynamics GP users must ensure their systems are optimized for the future. A proactive approach helps you avoid disruptions and seize new opportunities. We've put […]\nThe post Dynamics GP Checklist for 2025 appeared first on ERP Software Blog.\nHow to Set Up Recurring Sales Transactions in Microsoft Dynamics GP\nIdentifying Bottlenecks on a SQL Server\n10 Ways To Take Better Care of Your SQL Server",
-          "link": "https://erpsoftwareblog.com/2024/12/dynamics-gp-checklist-for-2025/",
-          "publishedOn": "2024-12-04T16:03:04.000Z",
-          "wordCount": 7321,
-          "title": "Dynamics GP Checklist for 2025",
-          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Dynamics-GP-Checklist-fof-2025.png"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=121245",
-          "author": "Tigunia",
-          "description": "xxx\nWhen global IT spending is projected to hit $5.24 trillion a year (Gartner, 2024), advancements in business technology will undoubtedly reshape how organizations operate. Innovations in efficiency, automation, and analytics […]\nThe post Is it Time to Replace Your Outdated Business Technology? 6 Ways to Tell. appeared first on ERP Software Blog.\nObsolete Technology: The Hidden Enemy of Business Growth\nMicrosoft Business Central Benefits for Owners\nIs Dynamics 365 Business Central or Finance & Supply Chain Right for My Business?",
-          "link": "https://erpsoftwareblog.com/2024/12/how-to-tell-your-business-technology-is-outdated/",
-          "publishedOn": "2024-12-04T14:07:28.000Z",
-          "wordCount": 7914,
-          "title": "Is it Time to Replace Your Outdated Business Technology? 6 Ways to Tell.",
-          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/6-signs-tech-failing-header.jpg"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=121576",
-          "author": "Western Computer",
-          "description": "xxx\nRegardless of size or industry, every organization typically aims for growth as a key strategic goal. However, CFOs and finance leaders often face obstacles like outdated financial systems, manual processes, […]\nThe post Achieve Financial Goals with Dynamics 365 Business Central or Finance appeared first on ERP Software Blog.\nStreamlining F&O Process with Microsoft Dynamics 365 finance & operations\nHow an Industry-Specific Solution Can Change Your Life\nOLAP Cube vs. Data Warehouse",
-          "link": "https://erpsoftwareblog.com/2024/12/achieve-financial-goals-with-dynamics-365-business-central-or-finance/",
-          "publishedOn": "2024-12-04T14:00:43.000Z",
-          "wordCount": 7719,
-          "title": "Achieve Financial Goals with Dynamics 365 Business Central or Finance",
-          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Dynamics-GP-screenshot-Nov-2020.jpg"
         }
       ]
     },
@@ -42857,16 +42807,6 @@
           "wordCount": 2301,
           "title": "What Is Microsoft Dynamics 365 CRM?",
           "imageUrl": "https://www.encorebusiness.com/wp-content/uploads/2021/11/CRM-blog-image.png"
-        },
-        {
-          "id": "https://www.encorebusiness.com/?p=66219",
-          "author": "Debra Huntly",
-          "description": "2024 Changes to Canadian Payroll for Dynamics GP\nThe year end tax update for Dynamics GP hasn’t been released yet, but this article covers what we know at this time. We will continue to update this blog as more information becomes available. There are minimal changes from last year. While tax credits and some tax brackets have changed, the significant changes happened last December, so...\nRead Next: 18 Warning Signs Your Business Need the Cloud\nThis post first appeared first on Encore Business Solutions.",
-          "link": "https://www.encorebusiness.com/blog/2024-changes-to-canadian-payroll-for-dynamics-gp/",
-          "publishedOn": "2024-12-04T15:10:37.000Z",
-          "wordCount": 1521,
-          "title": "2024 Changes to Canadian Payroll for Dynamics GP",
-          "imageUrl": "https://www.encorebusiness.com/wp-content/uploads/2021/11/Dynamics-GP-Img.png"
         }
       ]
     },
@@ -42875,6 +42815,16 @@
       "feedUrl": "https://365community.online/feed",
       "siteUrl": "https://365community.online",
       "articles": [
+        {
+          "id": "https://365community.online/hiring-a-sharepoint-migration-consultant-what-to-ask-before-you-sign",
+          "author": "Billy Peralta",
+          "description": "Hiring a SharePoint migration consultant? The questions to ask, what a good answer sounds like, red flags in a proposal, and a checklist to use before you sign.",
+          "link": "https://365community.online/hiring-a-sharepoint-migration-consultant-what-to-ask-before-you-sign",
+          "publishedOn": "2026-12-04T04:30:00.000Z",
+          "wordCount": 3432,
+          "title": "Hiring a SharePoint Migration Consultant: What to Ask Before You Sign",
+          "imageUrl": null
+        },
         {
           "id": "https://365community.online/segmentation-update",
           "author": "Malin Martnes",
@@ -81354,36 +81304,6 @@
           "wordCount": 1104,
           "title": "Explorando los sistemas multiagente de Microsoft: hacia una IA colaborativa y transformadora",
           "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-submit-irs-1099-forms-electronically-to-iris",
-          "author": "Ian Grieve",
-          "description": "This post is part of the New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2 series in which I am taking a look at the new functionality introduced in Microsoft Dynamics 365 Business Central 2024 Wave 2. The 14th of the new functionality in the section is submit IRS 1099 forms electronically to […]",
-          "link": "https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-submit-irs-1099-forms-electronically-to-iris",
-          "publishedOn": "2024-12-04T15:00:46.000Z",
-          "wordCount": 1134,
-          "title": "New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2: Submit IRS 1099 Forms Electronically To IRIS",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-use-copilot-with-agent-capabilities-to-automate-sales-order-taking",
-          "author": "Ian Grieve",
-          "description": "This post is part of the New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2 series in which I am taking a look at the new functionality introduced in Microsoft Dynamics 365 Business Central 2024 Wave 2. The 15th of the new functionality in the section is use Copilot with agent capabilities to […]",
-          "link": "https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-use-copilot-with-agent-capabilities-to-automate-sales-order-taking",
-          "publishedOn": "2024-12-04T11:00:18.000Z",
-          "wordCount": 1143,
-          "title": "New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2: Use Copilot With Agent Capabilities To Automate Sales Order-Taking",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/how-to-master-bulk-deletion-in-dynamics-365-step-by-step-solution-guide-youtube",
-          "author": "Manish chauhan",
-          "description": "Learn how to efficiently manage and remove records in Dynamics 365 with the built-in Bulk Deletion feature. In this video, we explore the step-by-step process to configure bulk deletion jobs, automate cleanup tasks, and ensure your data stays organized. #dynamics365 #BulkDeletion #datamanagement #crm #microsoftdynamics #datacleanup #automation #crmmanagement #efficientworkflows #DynamicsTips #tutorial #techtutorial #microsoftsoftware source",
-          "link": "https://365community.online/how-to-master-bulk-deletion-in-dynamics-365-step-by-step-solution-guide-youtube",
-          "publishedOn": "2024-12-04T11:00:04.000Z",
-          "wordCount": 1036,
-          "title": "How to master Bulk Deletion in Dynamics 365 | Step-by-Step Solution Guide – YouTube",
-          "imageUrl": null
         }
       ]
     },
@@ -89801,26 +89721,6 @@
           "wordCount": 2953,
           "title": "Unlock new possibilities by customizing Copilot chat in your apps with Copilot Studio (Preview)",
           "imageUrl": "https://www.microsoft.com/en-us/power-platform/blog/wp-content/uploads/2024/05/MSC24_1260.png"
-        },
-        {
-          "id": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/react-and-fluent-based-virtual-code-components-are-now-generally-available/",
-          "author": "Hemant Gaur",
-          "description": "We are excited to announce the general availability of React and Fluent-based virtual code components in Microsoft Power Apps\nThe post React and Fluent based virtual code components are now generally available appeared first on Microsoft Power Platform Blog.",
-          "link": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/react-and-fluent-based-virtual-code-components-are-now-generally-available/",
-          "publishedOn": "2024-12-04T20:45:09.000Z",
-          "wordCount": 2680,
-          "title": "React and Fluent based virtual code components are now generally available",
-          "imageUrl": "https://www.microsoft.com/en-us/power-platform/blog/wp-content/uploads/2024/12/VirtualCodeComponents.png"
-        },
-        {
-          "id": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/whats-new-in-power-apps-november-2024-feature-update/",
-          "author": "Clay Wesener",
-          "description": "AI-powered Development Check out some of our latest improvements in this month’s Power Apps Pulse! This month, it’s all about adding that shine! Power Apps Studio has a fresh new look, we’ve given you more ways to add web resources, and now you can customize your modern themes to get exactly the right color at each\nThe post What’s new in Power Apps: November 2024 Feature Update appeared first on Microsoft Power Platform Blog.",
-          "link": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/whats-new-in-power-apps-november-2024-feature-update/",
-          "publishedOn": "2024-12-04T18:08:29.000Z",
-          "wordCount": 4929,
-          "title": "What’s new in Power Apps: November 2024 Feature Update",
-          "imageUrl": "https://www.microsoft.com/en-us/power-platform/blog/wp-content/uploads/2024/11/2024.11.1-Smart-Paste-with-Citations-2.gif"
         }
       ]
     },
