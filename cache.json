@@ -648,6 +648,16 @@
       "siteUrl": "https://tomaztsql.wordpress.com",
       "articles": [
         {
+          "id": "http://tomaztsql.wordpress.com/?p=11273",
+          "author": "tomaztsql",
+          "description": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Prime factorization means expressing a positive integer as a product of prime numbers. or, using exponents: And another example: written as:…\nRead more ›",
+          "link": "https://tomaztsql.wordpress.com/2026/12/04/advent-of-2026-day-04-t-sql-math-prime-factorization/",
+          "publishedOn": "2026-12-04T16:13:00.000Z",
+          "wordCount": 4559,
+          "title": "Advent of 2026, Day 04 – T-SQL Math – Prime factorization",
+          "imageUrl": "https://tomaztsql.wordpress.com/wp-content/uploads/2026/12/image-3.png"
+        },
+        {
           "id": "http://tomaztsql.wordpress.com/?p=11257",
           "author": "tomaztsql",
           "description": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers What are prime numbers? A prime number is a whole number greater than 1 that has exactly two positive divisors: 1 and itself. For example:…\nRead more ›",
@@ -1336,6 +1346,36 @@
       "feedUrl": "https://erpsoftwareblog.com/feed/",
       "siteUrl": "https://erpsoftwareblog.com/",
       "articles": [
+        {
+          "id": "https://erpsoftwareblog.com/?p=159977",
+          "author": "DATABASICS",
+          "description": "xxx\nA Dynamics 365 roadmap should include timesheets and expense reports, because every approved hour and receipt becomes a journal line, payable or project cost in Business Central (BC) or F&O. […]\nThe post Your 2027 Dynamics roadmap: 5 timesheet and expense report priorities for BC and F&O teams appeared first on ERP Software Blog.\nHow to Reduce Microsoft Licensing Costs\nWhen Business Central Customization Makes Sense\n5 Steps to a Successful Implementation of Your New Accounting System",
+          "link": "https://erpsoftwareblog.com/2026/12/your-2027-dynamics-roadmap-5-timesheet-and-expense-report-priorities-for-bc-and-fo-teams/",
+          "publishedOn": "2026-12-04T21:08:38.000Z",
+          "wordCount": 9206,
+          "title": "Your 2027 Dynamics roadmap: 5 timesheet and expense report priorities for BC and F&O teams",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/dynamics-2027-featured-option-3-665x460-1.png"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=159868",
+          "author": "Insight Works",
+          "description": "xxx\nArmes Precision, a build-to-print contract manufacturer in Lynchburg, Virginia, extended Business Central with Shop Floor Insight, MxAPS, and DocXtender, raising on-time delivery from about 20 to about 70 percent.\nThe post Armes Precision: Raising on-time delivery from 20 to 70 percent with Business Central and Insight Works apps appeared first on ERP Software Blog.\nLone Star Distribution Fast Tracks Growth with i95Dev Magento & Microsoft Dynamics NAV Integration\nAchieving ROI with a Best-of-Breed Warehouse Management Solution (WMS)\nCustomize Your Microsoft Dynamics AX…?? Learn from Travel Industry",
+          "link": "https://erpsoftwareblog.com/2026/12/armes-precision-case-study/",
+          "publishedOn": "2026-12-04T21:00:48.000Z",
+          "wordCount": 8509,
+          "title": "Armes Precision: Raising on-time delivery from 20 to 70 percent with Business Central and Insight Works apps",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Armes-Precision.webp"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=159976",
+          "author": "Dexpro Dynamics",
+          "description": "xxx\nWhen choosing a Microsoft Dynamics 365 Business Central partner, most companies compare technical expertise, industry experience, implementation costs, and customer references. But there's another question worth asking: How does this […]\nThe post Why Should You Care How Your Dynamics 365 Business Central Partner Treats Its Employees? appeared first on ERP Software Blog.\nMicrosoft makes training options available for Dynamics GP easy and convenient.\nGoogle for the perfect Microsoft Dynamics GP (Great Plains) Partner for you!\nHassle Free Upgrades with Dynamics GP Resellers!",
+          "link": "https://erpsoftwareblog.com/2026/12/why-care-how-partner-treats-employees/",
+          "publishedOn": "2026-12-04T20:21:19.000Z",
+          "wordCount": 8627,
+          "title": "Why Should You Care How Your Dynamics 365 Business Central Partner Treats Its Employees?",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Why-Employee-Happiness-Strengthens-Partnerships.png"
+        },
         {
           "id": "https://erpsoftwareblog.com/?p=159966",
           "author": "proMX Group",
@@ -41770,46 +41810,6 @@
           "wordCount": 7460,
           "title": "Top 10 Practices for Document Management Software in Financial Services",
           "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/post-banner-11-1.jpg"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=121675",
-          "author": "Boyer &#38; Associates",
-          "description": "xxx\nData is more than just numbers; it's the way that you learn what is working and what isn’t. The problem is that we often have a lot of data, and […]\nThe post Unleashing the Power of F&SCM Data with Azure Synapse Link for Dataverse appeared first on ERP Software Blog.\nShould Profit Margins or Cash-Flow Drive Business Decisions?\nFind Mismatches in Less than 5 Minutes - Microsoft Dynamics GP and The Closer for Quick and Easy Reconciliation\nSpreadsheets are Helpful, But You Can’t Rely on Them Forever",
-          "link": "https://erpsoftwareblog.com/2024/12/unleashing-the-power-of-fscm-data-with-azure-synapse-link-for-dataverse/",
-          "publishedOn": "2024-12-05T15:52:12.000Z",
-          "wordCount": 7783,
-          "title": "Unleashing the Power of F&SCM Data with Azure Synapse Link for Dataverse",
-          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/AzureSynapseFI.png"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=121664",
-          "author": "Intelegain Technologies",
-          "description": "xxx\nAn ERP Consultant assists in managing and implementing Enterprise Resource Planning (ERP) systems for both large organizations and small-to-medium-sized businesses by aiding in resource planning. Their goal is to ensure […]\nThe post The Role of ERP Consultant in Successful Implementations appeared first on ERP Software Blog.\nThe Top 7 ERP Vendors for All Industries in 2025\nStreamline Your Make to Order Supply Chain Automation in Dynamics 365\nMicrosoft Dynamics 365 Business Central vs QuickBooks",
-          "link": "https://erpsoftwareblog.com/2024/12/the-role-of-erp-consultant-in-successful-implementations/",
-          "publishedOn": "2024-12-05T13:14:44.000Z",
-          "wordCount": 7660,
-          "title": "The Role of ERP Consultant in Successful Implementations",
-          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Dynamics-GP-screenshot-Nov-2020.jpg"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=121471",
-          "author": "Insight Works",
-          "description": "xxx\nMaintenance Manager by Insight Works integrates seamlessly with Business Central, offering a powerful solution for asset maintenance through proactive scheduling, real-time inventory tracking, and mobile access.\nThe post Business Central Extends Asset Life with Maintenance Manager appeared first on ERP Software Blog.\nBetter Information = Stronger Company in Tough Economy\nHassle Free Upgrades with Dynamics GP Resellers!\nWith Microsoft Dynamics GP, you really can have it all! Here's how...",
-          "link": "https://erpsoftwareblog.com/2024/12/business-central-extends-asset-life-with-maintenance-manager/",
-          "publishedOn": "2024-12-05T10:39:06.000Z",
-          "wordCount": 7403,
-          "title": "Business Central Extends Asset Life with Maintenance Manager",
-          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Maintenance-Manager-1200-1.png"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=121657",
-          "author": "Dynamics Square AU",
-          "description": "xxx\nThe modern business landscape is marked by uncertainty. Chief Financial Officers (CFOs) face mounting challenges in managing their organization’s finances. From navigating economic uncertainties and adhering to evolving regulatory requirements […]\nThe post Future-Proof Your Finances: Leveraging AI and Automation in Dynamics 365 Finance appeared first on ERP Software Blog.\nMicrosoft Dynamics Invoice Capture – Key Functionalities And Benefits\nMicrosoft Recognized as Visionary in 2021 Magic Quadrant for Cloud Financial Systems\nMicrosoft nommée « Visionnaire » pour sa vision technologique des systèmes financiers cloud",
-          "link": "https://erpsoftwareblog.com/2024/12/ai-automation-dynamics-365-finance-cfo-solutions/",
-          "publishedOn": "2024-12-05T09:03:16.000Z",
-          "wordCount": 7957,
-          "title": "Future-Proof Your Finances: Leveraging AI and Automation in Dynamics 365 Finance",
-          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Dynamics-GP-screenshot-Nov-2020.jpg"
         }
       ]
     },
@@ -42816,6 +42816,46 @@
       "siteUrl": "https://365community.online",
       "articles": [
         {
+          "id": "https://365community.online/whats-new-in-microsoft-teams-october-december-2026",
+          "author": "Microsoft Tech Community",
+          "description": "Teams is evolving from a place where people and agents talk about work to one where they get work done together. AI shows up across the whole experience. You can turn any search into a conversation with Copilot on mobile,…",
+          "link": "https://365community.online/whats-new-in-microsoft-teams-october-december-2026",
+          "publishedOn": "2026-12-04T11:00:00.000Z",
+          "wordCount": 7256,
+          "title": "What’s New in Microsoft Teams | October – December 2026",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/connect-vnets-with-overlapping-ipv4-address-spaces-ipv6-only-vnet-peering-a-step-by-step-guide",
+          "author": "Microsoft Tech Community",
+          "description": "By Amit Pallab Mishra (Senior Product Manager, Azure Networking) Introduction Virtual network peering is one of the simplest ways to connect workloads in Azure. Traffic stays on the Microsoft backbone, latency is low, and you don’t need gateways. However, standard…",
+          "link": "https://365community.online/connect-vnets-with-overlapping-ipv4-address-spaces-ipv6-only-vnet-peering-a-step-by-step-guide",
+          "publishedOn": "2026-12-04T10:16:01.000Z",
+          "wordCount": 2496,
+          "title": "Connect VNets with Overlapping IPv4 Address Spaces: IPv6-Only VNet Peering, a Step-by-Step Guide",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/land-your-offer-anatomy-of-revenue-generating-partner-offer-part-5-agents",
+          "author": "Microsoft Tech Community",
+          "description": "Every business runs on work no ready-made tool was designed for. This post turns building agents for that work into an engagement you plan once and deliver again and again: prioritise, build, adopt, run, then start on the next agent.…",
+          "link": "https://365community.online/land-your-offer-anatomy-of-revenue-generating-partner-offer-part-5-agents",
+          "publishedOn": "2026-12-04T09:00:00.000Z",
+          "wordCount": 5240,
+          "title": "Land Your Offer – Anatomy of Revenue Generating Partner Offer – Part 5 – Agents",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/designing-an-agent-skill-for-exam-grading-architecture-preflight-and-computer-vision-pipeline",
+          "author": "Microsoft Tech Community",
+          "description": "In this 5-part Microsoft MVP technical series, we dissect the architecture of Azure Handwriting Grader Skills—an open-source, enterprise-grade system designed to grade handwritten exams with human-in-the-loop oversight on Azure OpenAI. The hardest engineering problem in real-world AI is rarely the…",
+          "link": "https://365community.online/designing-an-agent-skill-for-exam-grading-architecture-preflight-and-computer-vision-pipeline",
+          "publishedOn": "2026-12-04T08:00:00.000Z",
+          "wordCount": 3423,
+          "title": "Designing an Agent Skill for Exam Grading: Architecture, Preflight, and Computer Vision Pipeline",
+          "imageUrl": null
+        },
+        {
           "id": "https://365community.online/hiring-a-sharepoint-migration-consultant-what-to-ask-before-you-sign",
           "author": "Billy Peralta",
           "description": "Hiring a SharePoint migration consultant? The questions to ask, what a good answer sounds like, red flags in a proposal, and a checklist to use before you sign.",
@@ -42823,6 +42863,16 @@
           "publishedOn": "2026-12-04T04:30:00.000Z",
           "wordCount": 3432,
           "title": "Hiring a SharePoint Migration Consultant: What to Ask Before You Sign",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/congrats-to-the-winners-of-the-2026-mecc-mewc",
+          "author": "Microsoft Tech Community",
+          "description": "The 2026 Microsoft Excel World Championship and Microsoft Excel Collegiate Challenge brought another thrilling season of Excel esports to a close at the HyperX Esports Arena in Las Vegas. Competitors from around the world came together to showcase their extraordinary…",
+          "link": "https://365community.online/congrats-to-the-winners-of-the-2026-mecc-mewc",
+          "publishedOn": "2026-12-03T21:39:21.000Z",
+          "wordCount": 1760,
+          "title": "Congrats to the Winners of the 2026 MECC & MEWC!",
           "imageUrl": null
         },
         {
@@ -81253,56 +81303,6 @@
           "publishedOn": "2024-12-05T20:50:35.000Z",
           "wordCount": 1058,
           "title": "D365 Deprecation Wishlist",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-use-the-e-documents-framework-in-the-spanish-version",
-          "author": "Ian Grieve",
-          "description": "This post is part of the New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2 series in which I am taking a look at the new functionality introduced in Microsoft Dynamics 365 Business Central 2024 Wave 2. The 15th of the new functionality in the section is use the e-documents framework in the […]",
-          "link": "https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-use-the-e-documents-framework-in-the-spanish-version",
-          "publishedOn": "2024-12-05T15:00:22.000Z",
-          "wordCount": 1140,
-          "title": "New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2: Use The E-Documents Framework In The Spanish Version",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/setting-autonumber-seed-in-a-managed-solution-in-power-platform",
-          "author": "Jonas Rapp ᴹᴠᴾ ??",
-          "description": "Some details in the Power Platform are intentionally excluded from the solutions. Still, most of us developers think they are part of them—unless we read enough about the docs (which is boooring).One example is Seed for columns that have the type Autonumber. As far as I know, the seed is not stored in our tables or columns; it […]",
-          "link": "https://365community.online/setting-autonumber-seed-in-a-managed-solution-in-power-platform",
-          "publishedOn": "2024-12-05T13:33:40.000Z",
-          "wordCount": 1066,
-          "title": "Setting Autonumber Seed in a Managed Solution in Power Platform",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/how-to-hide-command-bar-ribbon-buttons-in-model-driven-power-apps-dynamics-365-ce-mscrm-youtube",
-          "author": "Manish chauhan",
-          "description": "In this video, I’ll show you how to hide command bar buttons easily in Model-driven Power Apps and Dynamics 365 Customer Engagement (CE). This tutorial will guide you step-by-step through the process. Learn how to manage and control the visibility of buttons on the command bar and optimize your app’s user experience. #powerapps #dynamics365 #ModelDrivenApps […]",
-          "link": "https://365community.online/how-to-hide-command-bar-ribbon-buttons-in-model-driven-power-apps-dynamics-365-ce-mscrm-youtube",
-          "publishedOn": "2024-12-05T13:30:23.000Z",
-          "wordCount": 1061,
-          "title": "How to Hide Command Bar Ribbon Buttons in Model-Driven Power Apps & Dynamics 365 CE MSCRM – YouTube",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/source-codes-in-microsoft-dynamics-365-business-central-understand-source-codes",
-          "author": "Ian Grieve",
-          "description": "This article is part of the Source Codes in Microsoft Dynamics 365 Business Central and of the larger ongoing In Microsoft Dynamics 365 Business Central (Administration), how do I… series and of the wider In Microsoft Dynamics 365 Business Central, how do I… series which I am posting as I familiarise myself with Microsoft Dynamics […]",
-          "link": "https://365community.online/source-codes-in-microsoft-dynamics-365-business-central-understand-source-codes",
-          "publishedOn": "2024-12-05T11:00:50.000Z",
-          "wordCount": 1105,
-          "title": "Source Codes in Microsoft Dynamics 365 Business Central: Understand Source Codes",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/explorando-los-sistemas-multiagente-de-microsoft-hacia-una-ia-colaborativa-y-transformadora",
-          "author": "jarmesto",
-          "description": "Los sistemas multiagente están cambiando la forma en que la inteligencia artificial impacta nuestras vidas, y Microsoft está a la vanguardia de este desarrollo. En este artículo, me gustaría explorar la evolución de los sistemas multiagente de Microsoft, tomando como base el artículo recientemente publicado en la TechCommunity de Microsoft: «The Evolution of AI Frameworks:… […]",
-          "link": "https://365community.online/explorando-los-sistemas-multiagente-de-microsoft-hacia-una-ia-colaborativa-y-transformadora",
-          "publishedOn": "2024-12-05T08:24:00.000Z",
-          "wordCount": 1104,
-          "title": "Explorando los sistemas multiagente de Microsoft: hacia una IA colaborativa y transformadora",
           "imageUrl": null
         }
       ]

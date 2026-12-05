@@ -2,10 +2,66 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://automaly.github.io/finopsnews/index.html</id>
     <title>Dynamics 365 Finance &amp; Operations Feeds</title>
-    <updated>2026-12-04T12:12:10.335Z</updated>
+    <updated>2026-12-05T05:23:43.173Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://automaly.github.io/finopsnews/index.html"/>
     <link rel="self" href="https://automaly.github.io/finopsnews/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Your 2027 Dynamics roadmap: 5 timesheet and expense report priorities for BC and F&O teams]]></title>
+        <id>https://erpsoftwareblog.com/?p=159977</id>
+        <link href="https://erpsoftwareblog.com/2026/12/your-2027-dynamics-roadmap-5-timesheet-and-expense-report-priorities-for-bc-and-fo-teams/"/>
+        <updated>2026-12-04T21:08:38.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+A Dynamics 365 roadmap should include timesheets and expense reports, because every approved hour and receipt becomes a journal line, payable or project cost in Business Central (BC) or F&O. […]
+The post Your 2027 Dynamics roadmap: 5 timesheet and expense report priorities for BC and F&O teams appeared first on ERP Software Blog.
+How to Reduce Microsoft Licensing Costs
+When Business Central Customization Makes Sense
+5 Steps to a Successful Implementation of Your New Accounting System]]></summary>
+        <author>
+            <name>DATABASICS</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Armes Precision: Raising on-time delivery from 20 to 70 percent with Business Central and Insight Works apps]]></title>
+        <id>https://erpsoftwareblog.com/?p=159868</id>
+        <link href="https://erpsoftwareblog.com/2026/12/armes-precision-case-study/"/>
+        <updated>2026-12-04T21:00:48.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+Armes Precision, a build-to-print contract manufacturer in Lynchburg, Virginia, extended Business Central with Shop Floor Insight, MxAPS, and DocXtender, raising on-time delivery from about 20 to about 70 percent.
+The post Armes Precision: Raising on-time delivery from 20 to 70 percent with Business Central and Insight Works apps appeared first on ERP Software Blog.
+Lone Star Distribution Fast Tracks Growth with i95Dev Magento & Microsoft Dynamics NAV Integration
+Achieving ROI with a Best-of-Breed Warehouse Management Solution (WMS)
+Customize Your Microsoft Dynamics AX…?? Learn from Travel Industry]]></summary>
+        <author>
+            <name>Insight Works</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why Should You Care How Your Dynamics 365 Business Central Partner Treats Its Employees?]]></title>
+        <id>https://erpsoftwareblog.com/?p=159976</id>
+        <link href="https://erpsoftwareblog.com/2026/12/why-care-how-partner-treats-employees/"/>
+        <updated>2026-12-04T20:21:19.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+When choosing a Microsoft Dynamics 365 Business Central partner, most companies compare technical expertise, industry experience, implementation costs, and customer references. But there's another question worth asking: How does this […]
+The post Why Should You Care How Your Dynamics 365 Business Central Partner Treats Its Employees? appeared first on ERP Software Blog.
+Microsoft makes training options available for Dynamics GP easy and convenient.
+Google for the perfect Microsoft Dynamics GP (Great Plains) Partner for you!
+Hassle Free Upgrades with Dynamics GP Resellers!]]></summary>
+        <author>
+            <name>Dexpro Dynamics</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Advent of 2026, Day 04 – T-SQL Math – Prime factorization]]></title>
+        <id>http://tomaztsql.wordpress.com/?p=11273</id>
+        <link href="https://tomaztsql.wordpress.com/2026/12/04/advent-of-2026-day-04-t-sql-math-prime-factorization/"/>
+        <updated>2026-12-04T16:13:00.000Z</updated>
+        <summary type="html"><![CDATA[In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Prime factorization means expressing a positive integer as a product of prime numbers. or, using exponents: And another example: written as:…
+Read more ›]]></summary>
+        <author>
+            <name>tomaztsql</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[AI agents in ERP: How to accelerate adoption]]></title>
         <id>https://erpsoftwareblog.com/?p=159966</id>
@@ -22,6 +78,46 @@ Simplifying ERP Processes: Map the Way with a Microsoft 365 Information Architec
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[What’s New in Microsoft Teams | October – December 2026]]></title>
+        <id>https://365community.online/whats-new-in-microsoft-teams-october-december-2026</id>
+        <link href="https://365community.online/whats-new-in-microsoft-teams-october-december-2026"/>
+        <updated>2026-12-04T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Teams is evolving from a place where people and agents talk about work to one where they get work done together. AI shows up across the whole experience. You can turn any search into a conversation with Copilot on mobile,…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Connect VNets with Overlapping IPv4 Address Spaces: IPv6-Only VNet Peering, a Step-by-Step Guide]]></title>
+        <id>https://365community.online/connect-vnets-with-overlapping-ipv4-address-spaces-ipv6-only-vnet-peering-a-step-by-step-guide</id>
+        <link href="https://365community.online/connect-vnets-with-overlapping-ipv4-address-spaces-ipv6-only-vnet-peering-a-step-by-step-guide"/>
+        <updated>2026-12-04T10:16:01.000Z</updated>
+        <summary type="html"><![CDATA[By Amit Pallab Mishra (Senior Product Manager, Azure Networking) Introduction Virtual network peering is one of the simplest ways to connect workloads in Azure. Traffic stays on the Microsoft backbone, latency is low, and you don’t need gateways. However, standard…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Land Your Offer – Anatomy of Revenue Generating Partner Offer – Part 5 – Agents]]></title>
+        <id>https://365community.online/land-your-offer-anatomy-of-revenue-generating-partner-offer-part-5-agents</id>
+        <link href="https://365community.online/land-your-offer-anatomy-of-revenue-generating-partner-offer-part-5-agents"/>
+        <updated>2026-12-04T09:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Every business runs on work no ready-made tool was designed for. This post turns building agents for that work into an engagement you plan once and deliver again and again: prioritise, build, adopt, run, then start on the next agent.…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Designing an Agent Skill for Exam Grading: Architecture, Preflight, and Computer Vision Pipeline]]></title>
+        <id>https://365community.online/designing-an-agent-skill-for-exam-grading-architecture-preflight-and-computer-vision-pipeline</id>
+        <link href="https://365community.online/designing-an-agent-skill-for-exam-grading-architecture-preflight-and-computer-vision-pipeline"/>
+        <updated>2026-12-04T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[In this 5-part Microsoft MVP technical series, we dissect the architecture of Azure Handwriting Grader Skills—an open-source, enterprise-grade system designed to grade handwritten exams with human-in-the-loop oversight on Azure OpenAI. The hardest engineering problem in real-world AI is rarely the…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Hiring a SharePoint Migration Consultant: What to Ask Before You Sign]]></title>
         <id>https://365community.online/hiring-a-sharepoint-migration-consultant-what-to-ask-before-you-sign</id>
         <link href="https://365community.online/hiring-a-sharepoint-migration-consultant-what-to-ask-before-you-sign"/>
@@ -29,6 +125,16 @@ Simplifying ERP Processes: Map the Way with a Microsoft 365 Information Architec
         <summary type="html"><![CDATA[Hiring a SharePoint migration consultant? The questions to ask, what a good answer sounds like, red flags in a proposal, and a checklist to use before you sign.]]></summary>
         <author>
             <name>Billy Peralta</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Congrats to the Winners of the 2026 MECC & MEWC!]]></title>
+        <id>https://365community.online/congrats-to-the-winners-of-the-2026-mecc-mewc</id>
+        <link href="https://365community.online/congrats-to-the-winners-of-the-2026-mecc-mewc"/>
+        <updated>2026-12-03T21:39:21.000Z</updated>
+        <summary type="html"><![CDATA[The 2026 Microsoft Excel World Championship and Microsoft Excel Collegiate Challenge brought another thrilling season of Excel esports to a close at the HyperX Esports Arena in Las Vegas. Competitors from around the world came together to showcase their extraordinary…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
         </author>
     </entry>
     <entry>
@@ -113456,116 +113562,6 @@ Best Practices for Effective MetaDocs and SharePoint Integration
 How to Improve Compliance with a Document Management Solution?]]></summary>
         <author>
             <name>MetaOption LLC</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Unleashing the Power of F&SCM Data with Azure Synapse Link for Dataverse]]></title>
-        <id>https://erpsoftwareblog.com/?p=121675</id>
-        <link href="https://erpsoftwareblog.com/2024/12/unleashing-the-power-of-fscm-data-with-azure-synapse-link-for-dataverse/"/>
-        <updated>2024-12-05T15:52:12.000Z</updated>
-        <summary type="html"><![CDATA[xxx
-Data is more than just numbers; it's the way that you learn what is working and what isn’t. The problem is that we often have a lot of data, and […]
-The post Unleashing the Power of F&SCM Data with Azure Synapse Link for Dataverse appeared first on ERP Software Blog.
-Should Profit Margins or Cash-Flow Drive Business Decisions?
-Find Mismatches in Less than 5 Minutes - Microsoft Dynamics GP and The Closer for Quick and Easy Reconciliation
-Spreadsheets are Helpful, But You Can’t Rely on Them Forever]]></summary>
-        <author>
-            <name>Boyer &amp;#38; Associates</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2: Use The E-Documents Framework In The Spanish Version]]></title>
-        <id>https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-use-the-e-documents-framework-in-the-spanish-version</id>
-        <link href="https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-use-the-e-documents-framework-in-the-spanish-version"/>
-        <updated>2024-12-05T15:00:22.000Z</updated>
-        <summary type="html"><![CDATA[This post is part of the New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2 series in which I am taking a look at the new functionality introduced in Microsoft Dynamics 365 Business Central 2024 Wave 2. The 15th of the new functionality in the section is use the e-documents framework in the […]]]></summary>
-        <author>
-            <name>Ian Grieve</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Setting Autonumber Seed in a Managed Solution in Power Platform]]></title>
-        <id>https://365community.online/setting-autonumber-seed-in-a-managed-solution-in-power-platform</id>
-        <link href="https://365community.online/setting-autonumber-seed-in-a-managed-solution-in-power-platform"/>
-        <updated>2024-12-05T13:33:40.000Z</updated>
-        <summary type="html"><![CDATA[Some details in the Power Platform are intentionally excluded from the solutions. Still, most of us developers think they are part of them—unless we read enough about the docs (which is boooring).One example is Seed for columns that have the type Autonumber. As far as I know, the seed is not stored in our tables or columns; it […]]]></summary>
-        <author>
-            <name>Jonas Rapp ᴹᴠᴾ ??</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Hide Command Bar Ribbon Buttons in Model-Driven Power Apps & Dynamics 365 CE MSCRM – YouTube]]></title>
-        <id>https://365community.online/how-to-hide-command-bar-ribbon-buttons-in-model-driven-power-apps-dynamics-365-ce-mscrm-youtube</id>
-        <link href="https://365community.online/how-to-hide-command-bar-ribbon-buttons-in-model-driven-power-apps-dynamics-365-ce-mscrm-youtube"/>
-        <updated>2024-12-05T13:30:23.000Z</updated>
-        <summary type="html"><![CDATA[In this video, I’ll show you how to hide command bar buttons easily in Model-driven Power Apps and Dynamics 365 Customer Engagement (CE). This tutorial will guide you step-by-step through the process. Learn how to manage and control the visibility of buttons on the command bar and optimize your app’s user experience. #powerapps #dynamics365 #ModelDrivenApps […]]]></summary>
-        <author>
-            <name>Manish chauhan</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Role of ERP Consultant in Successful Implementations]]></title>
-        <id>https://erpsoftwareblog.com/?p=121664</id>
-        <link href="https://erpsoftwareblog.com/2024/12/the-role-of-erp-consultant-in-successful-implementations/"/>
-        <updated>2024-12-05T13:14:44.000Z</updated>
-        <summary type="html"><![CDATA[xxx
-An ERP Consultant assists in managing and implementing Enterprise Resource Planning (ERP) systems for both large organizations and small-to-medium-sized businesses by aiding in resource planning. Their goal is to ensure […]
-The post The Role of ERP Consultant in Successful Implementations appeared first on ERP Software Blog.
-The Top 7 ERP Vendors for All Industries in 2025
-Streamline Your Make to Order Supply Chain Automation in Dynamics 365
-Microsoft Dynamics 365 Business Central vs QuickBooks]]></summary>
-        <author>
-            <name>Intelegain Technologies</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Source Codes in Microsoft Dynamics 365 Business Central: Understand Source Codes]]></title>
-        <id>https://365community.online/source-codes-in-microsoft-dynamics-365-business-central-understand-source-codes</id>
-        <link href="https://365community.online/source-codes-in-microsoft-dynamics-365-business-central-understand-source-codes"/>
-        <updated>2024-12-05T11:00:50.000Z</updated>
-        <summary type="html"><![CDATA[This article is part of the Source Codes in Microsoft Dynamics 365 Business Central and of the larger ongoing In Microsoft Dynamics 365 Business Central (Administration), how do I… series and of the wider In Microsoft Dynamics 365 Business Central, how do I… series which I am posting as I familiarise myself with Microsoft Dynamics […]]]></summary>
-        <author>
-            <name>Ian Grieve</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Business Central Extends Asset Life with Maintenance Manager]]></title>
-        <id>https://erpsoftwareblog.com/?p=121471</id>
-        <link href="https://erpsoftwareblog.com/2024/12/business-central-extends-asset-life-with-maintenance-manager/"/>
-        <updated>2024-12-05T10:39:06.000Z</updated>
-        <summary type="html"><![CDATA[xxx
-Maintenance Manager by Insight Works integrates seamlessly with Business Central, offering a powerful solution for asset maintenance through proactive scheduling, real-time inventory tracking, and mobile access.
-The post Business Central Extends Asset Life with Maintenance Manager appeared first on ERP Software Blog.
-Better Information = Stronger Company in Tough Economy
-Hassle Free Upgrades with Dynamics GP Resellers!
-With Microsoft Dynamics GP, you really can have it all! Here's how...]]></summary>
-        <author>
-            <name>Insight Works</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Future-Proof Your Finances: Leveraging AI and Automation in Dynamics 365 Finance]]></title>
-        <id>https://erpsoftwareblog.com/?p=121657</id>
-        <link href="https://erpsoftwareblog.com/2024/12/ai-automation-dynamics-365-finance-cfo-solutions/"/>
-        <updated>2024-12-05T09:03:16.000Z</updated>
-        <summary type="html"><![CDATA[xxx
-The modern business landscape is marked by uncertainty. Chief Financial Officers (CFOs) face mounting challenges in managing their organization’s finances. From navigating economic uncertainties and adhering to evolving regulatory requirements […]
-The post Future-Proof Your Finances: Leveraging AI and Automation in Dynamics 365 Finance appeared first on ERP Software Blog.
-Microsoft Dynamics Invoice Capture – Key Functionalities And Benefits
-Microsoft Recognized as Visionary in 2021 Magic Quadrant for Cloud Financial Systems
-Microsoft nommée « Visionnaire » pour sa vision technologique des systèmes financiers cloud]]></summary>
-        <author>
-            <name>Dynamics Square AU</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Explorando los sistemas multiagente de Microsoft: hacia una IA colaborativa y transformadora]]></title>
-        <id>https://365community.online/explorando-los-sistemas-multiagente-de-microsoft-hacia-una-ia-colaborativa-y-transformadora</id>
-        <link href="https://365community.online/explorando-los-sistemas-multiagente-de-microsoft-hacia-una-ia-colaborativa-y-transformadora"/>
-        <updated>2024-12-05T08:24:00.000Z</updated>
-        <summary type="html"><![CDATA[Los sistemas multiagente están cambiando la forma en que la inteligencia artificial impacta nuestras vidas, y Microsoft está a la vanguardia de este desarrollo. En este artículo, me gustaría explorar la evolución de los sistemas multiagente de Microsoft, tomando como base el artículo recientemente publicado en la TechCommunity de Microsoft: «The Evolution of AI Frameworks:… […]]]></summary>
-        <author>
-            <name>jarmesto</name>
         </author>
     </entry>
     <entry>
