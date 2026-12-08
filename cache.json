@@ -648,6 +648,26 @@
       "siteUrl": "https://tomaztsql.wordpress.com",
       "articles": [
         {
+          "id": "http://tomaztsql.wordpress.com/?p=11372",
+          "author": "tomaztsql",
+          "description": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec 05: Greatest Common Divisor (GCD) and Least Common Multiple (LCM) in T-SQL Dec 06: Monte Carlo…\nRead more ›",
+          "link": "https://tomaztsql.wordpress.com/2026/12/08/advent-of-2026-day-08-t-sql-math-normal-distribution/",
+          "publishedOn": "2026-12-08T06:28:00.000Z",
+          "wordCount": 4884,
+          "title": "Advent of 2026, Day 08 – T-SQL Math – Normal distribution",
+          "imageUrl": "https://tomaztsql.wordpress.com/wp-content/uploads/2026/12/image-12.png"
+        },
+        {
+          "id": "http://tomaztsql.wordpress.com/?p=11341",
+          "author": "tomaztsql",
+          "description": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec 05: Greatest Common Divisor (GCD) and Least Common Multiple (LCM) in T-SQL Dec 06: Monte Carlo…\nRead more ›",
+          "link": "https://tomaztsql.wordpress.com/2026/12/07/advent-of-2026-day-07-t-sql-math-random-walks/",
+          "publishedOn": "2026-12-07T07:51:00.000Z",
+          "wordCount": 5552,
+          "title": "Advent of 2026, Day 07 – T-SQL Math – Random walks",
+          "imageUrl": "https://tomaztsql.wordpress.com/wp-content/uploads/2026/12/image-11.png"
+        },
+        {
           "id": "http://tomaztsql.wordpress.com/?p=11308",
           "author": "tomaztsql",
           "description": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec 05: Greatest Common Divisor (GCD) and Least Common Multiple (LCM) in T-SQL Estimating number PI using…\nRead more ›",
@@ -1291,36 +1311,6 @@
             "type": "audio/wav"
           },
           "imageUrl": "https://s0.wp.com/i/blank.jpg"
-        },
-        {
-          "id": "http://tomaztsql.wordpress.com/?p=10211",
-          "author": "tomaztsql",
-          "description": "In this Microsoft Azure AI series: Speech studio (available at URL: https://speech.microsoft.com/portal)  is a set of UI-based tools for building and integrating features from Azure AI Speech service (available in Azure portal) into your applications using no-code approach. You can…\nRead more ›",
-          "link": "https://tomaztsql.wordpress.com/2024/12/08/advent-of-2024-day-8-microsoft-azure-ai-speech-studio-in-azure-with-ai-services/",
-          "publishedOn": "2024-12-08T18:04:54.000Z",
-          "wordCount": 5036,
-          "title": "Advent of 2024, Day 8 – Microsoft Azure AI – Speech Studio in Azure with AI Services",
-          "enclosure": {
-            "url": "https://tomaztsql.wordpress.com/wp-content/uploads/2024/12/bedd11f0-b58d-11ef-944e-db4086e231ae.wav",
-            "length": "784044",
-            "type": "audio/wav"
-          },
-          "imageUrl": "https://tomaztsql.wordpress.com/wp-content/uploads/2024/12/image-20.png"
-        },
-        {
-          "id": "http://tomaztsql.wordpress.com/?p=10196",
-          "author": "tomaztsql",
-          "description": "In this Microsoft Azure AI series: In Azure AI Foundry you will find the speech playground with the vast variety of solutions to enhance and add the functionalities to your applications. Speech service will give you capabilities to convert speech…\nRead more ›",
-          "link": "https://tomaztsql.wordpress.com/2024/12/08/advent-of-2024-day-7-microsoft-azure-ai-speech-service-in-ai-services/",
-          "publishedOn": "2024-12-08T09:34:27.000Z",
-          "wordCount": 5118,
-          "title": "Advent of 2024, Day 7 – Microsoft Azure AI – Speech service in AI Services",
-          "enclosure": {
-            "url": "https://tomaztsql.wordpress.com/wp-content/uploads/2024/12/56fcab1d-c9bd-4b43-a836-2ee4351d016e.wav",
-            "length": "224044",
-            "type": "audio/wav"
-          },
-          "imageUrl": "https://tomaztsql.wordpress.com/wp-content/uploads/2024/12/image-18.png"
         }
       ]
     },
@@ -1346,6 +1336,96 @@
       "feedUrl": "https://erpsoftwareblog.com/feed/",
       "siteUrl": "https://erpsoftwareblog.com/",
       "articles": [
+        {
+          "id": "https://erpsoftwareblog.com/?p=159870",
+          "author": "Insight Works",
+          "description": "xxx\nDynamic Supplies, an Australian trade-only distributor of technology, print, workplace, and consumer electronics products, extended Business Central with Warehouse Insight, Dynamic Ship, and Dynamic Ship Analysis, raising order accuracy by an estimated 15% to 25%.\nThe post Dynamic Supplies: Eliminating double handling and improving freight accuracy with Business Central and Insight Works apps appeared first on ERP Software Blog.\nArmes Precision: Raising on-time delivery from 20 to 70 percent with Business Central and Insight Works apps\nLone Star Distribution Fast Tracks Growth with i95Dev Magento & Microsoft Dynamics NAV Integration\nAchieving ROI with a Best-of-Breed Warehouse Management Solution (WMS)",
+          "link": "https://erpsoftwareblog.com/2026/12/dynamic-supplies-case-study/",
+          "publishedOn": "2026-12-07T21:00:47.000Z",
+          "wordCount": 8550,
+          "title": "Dynamic Supplies: Eliminating double handling and improving freight accuracy with Business Central and Insight Works apps",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Dynamic_Supplies_Case_Study.jpg"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=159889",
+          "author": "Scott Burkhardt, Poize2",
+          "description": "xxx\nSomewhere past the midpoint of your Dynamics project, you ask the only question that matters: how much more is this going to cost? If the answer is a shrug, a […]\nThe post What a Transparent Estimate-at-Complete Looks Like (and Why Your ERP Partner Won't Show You One) appeared first on ERP Software Blog.\nThe Silent Margin Killer What Unmanaged SPAs and Chargebacks Are Really Costing Wholesale Distributors\nHow Microsoft Dynamics 365 Can Transform Your Manufacturing Business\nMekorma Enhances Remote Payment Services with Greater Value, Flexibility, and Security",
+          "link": "https://erpsoftwareblog.com/2026/12/what-a-transparent-estimate-at-complete-looks-like-and-why-your-erp-partner-wont-show-you-one/",
+          "publishedOn": "2026-12-07T20:27:27.000Z",
+          "wordCount": 7957,
+          "title": "What a Transparent Estimate-at-Complete Looks Like (and Why Your ERP Partner Won't Show You One)",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/12.07.26-ERP-Blog-Transpant.png"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=158993",
+          "author": "Mark Torguson",
+          "description": "xxx\nAuthor: Mark Torguson, Implementation Specialists If your team already lives in Microsoft 365 using Outlook for email, Teams for collaboration, and Excel for reporting, you are closer to a fully […]\nThe post Work Smarter with Microsoft 365 Integration: Business Central Edit in Excel appeared first on ERP Software Blog.\nHow to Reduce Microsoft Licensing Costs\nWhen Business Central Customization Makes Sense\n5 Steps to a Successful Implementation of Your New Accounting System",
+          "link": "https://erpsoftwareblog.com/2026/12/work-smarter-with-microsoft-365-integration-business-central-edit-in-excel/",
+          "publishedOn": "2026-12-07T17:00:27.000Z",
+          "wordCount": 7675,
+          "title": "Work Smarter with Microsoft 365 Integration: Business Central Edit in Excel",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/two-female-colleaegues-working-efficiently-at-side-by-side-computers-2400x1600px-300x200-1.jpeg"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=159685",
+          "author": "John Uder",
+          "description": "xxx\nEmployee expenses usually aren't complicated. Managing them can be. A salesperson emails a hotel receipt. Someone else sends accounting a picture of a restaurant bill. Mileage gets tracked in a […]\nThe post Business Central Expense Management: An Improved Way to Handle Receipts and Reimbursements appeared first on ERP Software Blog.\nHow to Reduce Microsoft Licensing Costs\nWhen Business Central Customization Makes Sense\n5 Steps to a Successful Implementation of Your New Accounting System",
+          "link": "https://erpsoftwareblog.com/2026/12/business-central-expense-management-an-improved-way-to-handle-receipts-and-reimbursements/",
+          "publishedOn": "2026-12-07T16:49:53.000Z",
+          "wordCount": 8683,
+          "title": "Business Central Expense Management: An Improved Way to Handle Receipts and Reimbursements",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/shutterstock_2642639247.jpg"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=159664",
+          "author": "Brendan Murphy",
+          "description": "xxx\nPart 3 of 4 in the series \"One Order, Four Hand-offs: What Business Central 2026 Wave 2 Means for Food & Beverage\" So far in this series, we've followed one […]\nThe post Three Lines of Sea Salt, One Invoice: How the Payables Agent Handles Food & Beverage Purchasing appeared first on ERP Software Blog.\nThe 5 Most Often Overlooked Costs of ERP\nERP Software Compliance for Regulatory Standards such as SOX, FDA, and ISO using Microsoft Dynamics NAV\nReShoring Manufacturing in the U.S.A.",
+          "link": "https://erpsoftwareblog.com/2026/12/three-lines-of-sea-salt-one-invoice-how-the-payables-agent-handles-food-beverage-purchasing/",
+          "publishedOn": "2026-12-07T15:36:43.000Z",
+          "wordCount": 9197,
+          "title": "Three Lines of Sea Salt, One Invoice: How the Payables Agent Handles Food & Beverage Purchasing",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Business-Central-Payables-Agent.jpeg"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=160006",
+          "author": "Jonathan Bye, Akita Intelligent Solutions",
+          "description": "xxx\nMicrosoft Dynamics 365 Business Central has become a popular ERP for small and mid-sized manufacturers. It brings production, stock, purchasing, sales and finance into one cloud platform. But software alone […]\nThe post Business Central Manufacturing Consultancy: A UK Manufacturer's Guide to Choosing the Right Partner appeared first on ERP Software Blog.\nHow to Reduce Microsoft Licensing Costs\nWhen Business Central Customization Makes Sense\n5 Steps to a Successful Implementation of Your New Accounting System",
+          "link": "https://erpsoftwareblog.com/2026/12/business-central-manufacturing-consultancy-guide/",
+          "publishedOn": "2026-12-07T14:40:01.000Z",
+          "wordCount": 8374,
+          "title": "Business Central Manufacturing Consultancy: A UK Manufacturer's Guide to Choosing the Right Partner",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Business-Central-Manufacturing-Consultancy-2.jpg"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=159696",
+          "author": "Velixo",
+          "description": "xxx\nA good Business Central year-end close treats the last close of the year as the first step of budget season. That means fixing how transactions are coded before the books […]\nThe post Business Central Year-End Close: A Finance Guide (2026) appeared first on ERP Software Blog.\nSelf-Service Analytics: Exploring Your ERP Data for Maximum Insights\nSee The Top Auto-Create Dimensions Tool for Microsoft Dynamics 365 Business Central for Powerful Reporting\n3 Finance Leaders Share Top Pick for Business Central Reporting",
+          "link": "https://erpsoftwareblog.com/2026/12/business-central-year-end-close-2027-budget/",
+          "publishedOn": "2026-12-07T14:15:18.000Z",
+          "wordCount": 8856,
+          "title": "Business Central Year-End Close: A Finance Guide (2026)",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Post-1-featured-image-1200×630@1x.png"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=156341",
+          "author": "CAL Business Solutions, Inc.",
+          "description": "xxx\nLast Updated: December 2026 Key Takeaways This guide explains how Microsoft Dynamics 365 Business Central users can take advantage of Copilot features that are already available in the system and […]\nThe post Practical Ways to Use Copilot in Business Central to Save Time appeared first on ERP Software Blog.\nVendor Data in Accounts Payable: Best Management Practices\nWhy We Care So Much About Your Business Central Journey\nWhat’s New in Microsoft D365 Business Central 2026 Release Wave 1",
+          "link": "https://erpsoftwareblog.com/2026/12/practical-ways-to-use-copilot-in-business-central-to-save-time/",
+          "publishedOn": "2026-12-07T13:57:29.000Z",
+          "wordCount": 9051,
+          "title": "Practical Ways to Use Copilot in Business Central to Save Time",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Practical-Ways-BC-Picture1.png"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=159708",
+          "author": "commercebuild",
+          "description": "xxx\nFor businesses that want greater flexibility and control over their online stores, WooCommerce and WordPress offer a powerful foundation for creating customized digital buying experiences. From website design and content […]\nThe post 6 Benefits of WooCommerce ERP Integration for Business Central Users appeared first on ERP Software Blog.\nGrowing crops, plants and profits: how Agriculture and Horticulture are leveraging eCommerce\nExperience-Driven Commerce: Deliver Personalized eCommerce\nBenefits of Email Automation in Business Central",
+          "link": "https://erpsoftwareblog.com/2026/12/6-benefits-of-woocommerce-erp-integration-for-business-central-users/",
+          "publishedOn": "2026-12-07T12:55:16.000Z",
+          "wordCount": 8609,
+          "title": "6 Benefits of WooCommerce ERP Integration for Business Central Users",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Blog-cover-·-1200×588@1x-2.png"
+        },
         {
           "id": "https://erpsoftwareblog.com/?p=159977",
           "author": "DATABASICS",
@@ -41700,16 +41780,6 @@
           "wordCount": 8534,
           "title": "Discover How Dynamics 365 Combines ERP and CRM to Supercharge Your Business",
           "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Dynamics-GP-screenshot-Nov-2020.jpg"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=121718",
-          "author": "Dynamics Square USA",
-          "description": "xxx\nSelecting the correct tools to manage your operations is absolutely vital in the world of digital transformation and rapidly progressing corporate environment. Microsoft Dynamics 365 stands out as a comprehensive […]\nThe post Top 5 Reasons to Choose Microsoft Dynamics 365 for Your Business  appeared first on ERP Software Blog.\nBetter Information = Stronger Company in Tough Economy\nHassle Free Upgrades with Dynamics GP Resellers!\nWith Microsoft Dynamics GP, you really can have it all! Here's how...",
-          "link": "https://erpsoftwareblog.com/2024/12/reasons-to-choose-microsoft-dynamics-365-for-your-business/",
-          "publishedOn": "2024-12-08T10:46:31.000Z",
-          "wordCount": 7725,
-          "title": "Top 5 Reasons to Choose Microsoft Dynamics 365 for Your Business",
-          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/2149399295.jpg"
         }
       ]
     },
@@ -42715,6 +42785,106 @@
       "feedUrl": "https://365community.online/feed",
       "siteUrl": "https://365community.online",
       "articles": [
+        {
+          "id": "https://365community.online/sharepoint-migration-tools-vs-a-consultant-when-can-you-do-it-yourself",
+          "author": "Billy Peralta",
+          "description": "Can you migrate to SharePoint yourself using SPMT, Migration Manager or ShareGate? Learn when DIY works, when to hire a consultant and when to combine both.",
+          "link": "https://365community.online/sharepoint-migration-tools-vs-a-consultant-when-can-you-do-it-yourself",
+          "publishedOn": "2026-12-08T04:42:00.000Z",
+          "wordCount": 3595,
+          "title": "SharePoint Migration Tools vs. a Consultant: When Can You Do It Yourself?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/what-copilot-credits-really-cost-in-copilot-studio-agents-workflows-computer-use-and-agent-accounts",
+          "author": "Valantis Avramopoulos",
+          "description": "Copilot Credits explained: what a Microsoft 365 Copilot license covers, computer use per step, agent accounts from Dec 1, 2026, and a simple cost model.",
+          "link": "https://365community.online/what-copilot-credits-really-cost-in-copilot-studio-agents-workflows-computer-use-and-agent-accounts",
+          "publishedOn": "2026-12-07T22:29:07.000Z",
+          "wordCount": 4047,
+          "title": "What Copilot Credits Really Cost in Copilot Studio: Agents, Workflows, Computer Use and Agent Accounts",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/is-your-ai-index-complete-missing-sharepoint-files-freshness-and-graph-delta-queries",
+          "author": "Kaspars Jurjāns",
+          "description": "An AI assistant answers only from what its index holds. How a SharePoint index can miss files without any error, and a test that measures freshness in your own tenant.",
+          "link": "https://365community.online/is-your-ai-index-complete-missing-sharepoint-files-freshness-and-graph-delta-queries",
+          "publishedOn": "2026-12-07T20:20:13.000Z",
+          "wordCount": 3282,
+          "title": "Is Your AI Index Complete? Missing SharePoint Files, Freshness and Graph Delta Queries",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/azure-maintenance-ledger-teaching-azure-to-remember",
+          "author": "Microsoft Tech Community",
+          "description": "Azure Maintenance Ledger: Because “I Think Azure Was Down Sometime Last Spring” Is Not an Audit Trail 📒 Audience: Cloud architects, SREs, delivery engineers, and anyone who has ever been asked “how often did Azure actually affect us?” in a…",
+          "link": "https://365community.online/azure-maintenance-ledger-teaching-azure-to-remember",
+          "publishedOn": "2026-12-07T12:11:45.000Z",
+          "wordCount": 3868,
+          "title": "Azure Maintenance Ledger: Teaching Azure to Remember",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/copilots-agents-for-bc-1-the-cronusconf-chronicles-the-whole-story-in-8-agents",
+          "author": "Stefano Demiliani",
+          "description": "From large language models and Copilot Studio to production AI agents in Business Central. 🎪 The CronusConf Chronicles, part 1 … More",
+          "link": "https://365community.online/copilots-agents-for-bc-1-the-cronusconf-chronicles-the-whole-story-in-8-agents",
+          "publishedOn": "2026-12-07T08:27:07.000Z",
+          "wordCount": 2546,
+          "title": "Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/deploying-dynamics-365-app-for-outlook-with-server-side-synchronization",
+          "author": "Nishant Rana",
+          "description": "Introduction Dynamics 365 App for Outlook allows users to work with Dynamics 365 records directly from Outlook. Users can track emails and appointments, associate them with relevant Dynamics 365 records using the Regarding option, and access CRM information without switching…",
+          "link": "https://365community.online/deploying-dynamics-365-app-for-outlook-with-server-side-synchronization",
+          "publishedOn": "2026-12-07T08:01:00.000Z",
+          "wordCount": 2083,
+          "title": "Deploying Dynamics 365 App for Outlook with Server-Side Synchronization",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/multi-role-azure-openai-microsoft-agent-framework-orchestration-without-surrendering-control",
+          "author": "Microsoft Tech Community",
+          "description": "In Part 2 of our technical series on Azure Handwriting Grader Skills, we explore how to orchestrate high-throughput multimodal vision-language models without surrendering engineering control. We demonstrate how to combine multi-role Azure OpenAI model routing with Microsoft Agent Framework (WorkflowBuilder,…",
+          "link": "https://365community.online/multi-role-azure-openai-microsoft-agent-framework-orchestration-without-surrendering-control",
+          "publishedOn": "2026-12-07T08:00:00.000Z",
+          "wordCount": 3027,
+          "title": "Multi-Role Azure OpenAI & Microsoft Agent Framework: Orchestration Without Surrendering Control",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/azure-virtual-desktop-in-the-real-world-design-decisions-that-make-or-break-your-deployment",
+          "author": "Microsoft Tech Community",
+          "description": "The Scenario Picture a typical enterprise request: \"We need to give 3,000 employees and contractors secure access to internal applications from any device, retire our ageing on-premises VDI platform, and keep costs under control.\" The requirements usually look something like…",
+          "link": "https://365community.online/azure-virtual-desktop-in-the-real-world-design-decisions-that-make-or-break-your-deployment",
+          "publishedOn": "2026-12-07T07:37:16.000Z",
+          "wordCount": 3235,
+          "title": "Azure Virtual Desktop in the Real World: Design Decisions That Make or Break Your Deployment",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/managed-or-unmanaged-the-solution-decision-that-shapes-the-next-three-years",
+          "author": "Proximo 3",
+          "description": "Solution layers decide what survives an upgrade. Why Dynamics 365 Field Service changes belong in managed solutions, and the habits that keep them clean.",
+          "link": "https://365community.online/managed-or-unmanaged-the-solution-decision-that-shapes-the-next-three-years",
+          "publishedOn": "2026-12-07T07:30:00.000Z",
+          "wordCount": 2259,
+          "title": "Managed or unmanaged: the solution decision that shapes the next three years",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/unity-catalog-meets-onelakea-blueprint-for-zero-copy-data-fabric-iq-and-microsoft-foundry-agents",
+          "author": "Microsoft Tech Community",
+          "description": "When organizations discuss enterprise AI, the conversation almost always begins with foundation models, prompts, and agents. Yet in practice, every production enterprise AI initiative succeeds or fails based on how well it answers three equally critical questions: Where does the…",
+          "link": "https://365community.online/unity-catalog-meets-onelakea-blueprint-for-zero-copy-data-fabric-iq-and-microsoft-foundry-agents",
+          "publishedOn": "2026-12-07T06:02:31.000Z",
+          "wordCount": 4421,
+          "title": "Unity Catalog Meets OneLake:A Blueprint for Zero-Copy Data, Fabric IQ, and Microsoft Foundry Agents",
+          "imageUrl": null
+        },
         {
           "id": "https://365community.online/building-always-on-agents-on-azure-from-the-claude-blueprint-to-a-microsoft-architecture",
           "author": "Stefano Demiliani",
@@ -81034,66 +81204,6 @@
           "wordCount": 1117,
           "title": "The Time Is Running Out! Think Regarding These 8 Ways To Change Your Handyman",
           "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/free-patreon-audience-exactly-how-to-receive-a-free-patreon-customer",
-          "author": "Emma D’Arcy",
-          "description": "Numerous producers choose to keep their web content special for a certain time prior to discharging it publicly. This is a terrific means to reward their customers. Typically, the benefits feature backstage talks or demo paths. A free of charge patreon visitor tool is actually a valuable source for enthusiasts of creators that would like […]",
-          "link": "https://365community.online/free-patreon-audience-exactly-how-to-receive-a-free-patreon-customer",
-          "publishedOn": "2024-12-08T18:40:31.000Z",
-          "wordCount": 1098,
-          "title": "Free Patreon Audience – Exactly How to Receive a Free Patreon Customer",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/the-time-is-running-out-consider-these-9-ways-to-adjustment-your-iptv",
-          "author": "Emma D’Arcy",
-          "description": "IPTV is actually a gigantic change in the method our team watch tv. It supplies the versatility, price discounts, as well as boosted components that present day entertainment demands. Nevertheless, ensuring a steady streaming expertise needs brilliant device management, optimal system environments, as well as consistent functionality marketing. To name a few traits, it enables […]",
-          "link": "https://365community.online/the-time-is-running-out-consider-these-9-ways-to-adjustment-your-iptv",
-          "publishedOn": "2024-12-08T14:07:43.000Z",
-          "wordCount": 1108,
-          "title": "The Time Is Running Out! Consider These 9 Ways To Adjustment Your Iptv",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/strongly-believing-these-10-misconceptions-regarding-business-development-company-keeps-you-from-increasing",
-          "author": "Emma D’Arcy",
-          "description": "A company advancement provider is actually a closed-end investment company that has chosen to become addressed as a regulated investment firm (RIC). BDCs are actually regulated by the Stocks and also Exchange Payment. When buying a BDC, it is vital to comprehend their evaluation metrics. This includes their web possession value, or NAV. Examining Your […]",
-          "link": "https://365community.online/strongly-believing-these-10-misconceptions-regarding-business-development-company-keeps-you-from-increasing",
-          "publishedOn": "2024-12-08T08:47:51.000Z",
-          "wordCount": 1114,
-          "title": "Strongly believing These 10 Misconceptions Regarding Business Development Company Keeps You From Increasing",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/attic-insulation-firm-honors-8-reasons-they-dont-work-what-you-can-possibly-do-regarding-it",
-          "author": "Emma D’Arcy",
-          "description": "Shielding your attic is among the absolute most reliable methods to save power as well as make your home a lot more comfortable. It is actually additionally necessary to pick a professional attic insulation firm to guarantee that the task is actually done correctly and carefully. Cellulose insulation is crafted from recycled newspaper and also […]",
-          "link": "https://365community.online/attic-insulation-firm-honors-8-reasons-they-dont-work-what-you-can-possibly-do-regarding-it",
-          "publishedOn": "2024-12-08T05:16:10.000Z",
-          "wordCount": 1123,
-          "title": "Attic Insulation Firm Honors: 8 Reasons They Don’t Work & What You Can possibly do Regarding It",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/database-inserts-primary-table-comparison",
-          "author": "Nathan Clouse",
-          "description": "Submitted by Nathan Clouse on 12/07/24. Last modified:  12/07/24 Database Inserts – Primary Table Comparison between dev box and Sandbox Environment In a previous article, I wrote about the fastest ways in insert data but only looked at it from a development VM ( In Azure ) perspective. I thought it would be worth while […]",
-          "link": "https://365community.online/database-inserts-primary-table-comparison",
-          "publishedOn": "2024-12-08T03:21:33.000Z",
-          "wordCount": 1068,
-          "title": "Database Inserts – Primary Table Comparison",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/the-moment-is-actually-managing-out-deal-with-these-8-ways-to-adjustment-your-gambling",
-          "author": "Emma D’Arcy",
-          "description": "Gaming is actually a task that involves jeopardizing something valuable for an opportunity to succeed a much larger award. It consists of a wide array of tasks, coming from memory card games to sports wagering. Some forms of wagering are actually legal, while others are illegal. Gaming can easily damage your health, connections and also […]",
-          "link": "https://365community.online/the-moment-is-actually-managing-out-deal-with-these-8-ways-to-adjustment-your-gambling",
-          "publishedOn": "2024-12-07T21:40:59.000Z",
-          "wordCount": 1108,
-          "title": "The Moment Is Actually Managing Out! Deal with These 8 Ways To Adjustment Your Gambling",
-          "imageUrl": null
         }
       ]
     },
@@ -83177,16 +83287,6 @@
           "publishedOn": "2024-12-09T03:19:00.000Z",
           "wordCount": 1118,
           "title": "Database Inserts - Primary Data Entity Comparison",
-          "imageUrl": null
-        },
-        {
-          "id": "1694 at https://www.atomicax.com",
-          "author": "Nathan Clouse",
-          "description": "Submitted by Nathan Clouse on 12/07/24.\n\n\nLast modified: \n\n12/07/24\n\n\n\n\n\n\n\n\n\n\n\n\nDatabase Inserts - Primary Table Comparison between dev box and Sandbox Environment\nIn a previous article, I wrote about the fastest ways in insert data but only looked at it from a development VM ( In Azure ) perspective. I thought it would be worth while to review this from a Microsoft Hosted Sandbox environment as well a (new) PPAC hosted Unified Development Environment, or UDE, which used to be known as a UNO environment - UNified Operations. The name for the UDE/UNO environment changed int he middle of me collecting and reporting on this data so that graph still refer to the UDE environments as UNO environments. However, the core findings should remain valid. This set of tests compares the differences betw…",
-          "link": "https://www.atomicax.com/article/database-inserts-primary-table-comparison",
-          "publishedOn": "2024-12-08T03:21:33.000Z",
-          "wordCount": 1563,
-          "title": "Database Inserts - Primary Table Comparison",
           "imageUrl": null
         }
       ]
@@ -87946,6 +88046,16 @@
       "feedUrl": "https://paragchapre.com/feed/",
       "siteUrl": "https://www.paragchapre.com",
       "articles": [
+        {
+          "id": "https://www.paragchapre.com/?p=17405",
+          "author": "Parag Chapre",
+          "description": "Discover how Microsoft Dynamics 365 Human Resources 2026 is transforming workforce management with AI-powered HR automation, Microsoft Copilot, intelligent recruitment, autonomous onboarding, talent development, compensation management, and workforce insights. Introduction Human Resources is entering a new era of intelligent transformation, where artificial intelligence, automation, and connected employee experiences are reshaping how organizations attract, develop, engage,…",
+          "link": "https://www.paragchapre.com/whats-new-in-microsoft-dynamics-365-human-resources/",
+          "publishedOn": "2026-12-07T10:10:41.000Z",
+          "wordCount": 4917,
+          "title": "What’s New in Microsoft Dynamics 365 Human Resources 2026",
+          "imageUrl": "https://www.paragchapre.com/wp-content/uploads/2026/12/Whats-new-in-Dynamics-365-Human-Resources.webp"
+        },
         {
           "id": "https://www.paragchapre.com/?p=17344",
           "author": "Parag Chapre",
