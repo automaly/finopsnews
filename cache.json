@@ -648,6 +648,16 @@
       "siteUrl": "https://tomaztsql.wordpress.com",
       "articles": [
         {
+          "id": "http://tomaztsql.wordpress.com/?p=11490",
+          "author": "tomaztsql",
+          "description": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec 05: Greatest Common Divisor (GCD) and Least Common Multiple (LCM) in T-SQL Dec 06: Monte Carlo…\nRead more ›",
+          "link": "https://tomaztsql.wordpress.com/2026/12/13/advent-of-2026-day-13-t-sql-math-linear-algebra/",
+          "publishedOn": "2026-12-13T16:36:40.000Z",
+          "wordCount": 5150,
+          "title": "Advent of 2026, Day 13 – T-SQL Math – Linear algebra",
+          "imageUrl": null
+        },
+        {
           "id": "http://tomaztsql.wordpress.com/?p=11470",
           "author": "tomaztsql",
           "description": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec 05: Greatest Common Divisor (GCD) and Least Common Multiple (LCM) in T-SQL Dec 06: Monte Carlo…\nRead more ›",
@@ -1286,16 +1296,6 @@
           "wordCount": 5050,
           "title": "Advent of 2024, Day 15 – Microsoft Azure AI – Content safety Python SDK",
           "imageUrl": "https://s0.wp.com/i/blank.jpg"
-        },
-        {
-          "id": "http://tomaztsql.wordpress.com/?p=10298",
-          "author": "tomaztsql",
-          "description": "In this Microsoft Azure AI series: Content safety Azure AI service detects harmful user-generated and AI-generated content in applications and services. It includes text and image APIs that allow you to detect harmful or inappropriate material. This service is ,…\nRead more ›",
-          "link": "https://tomaztsql.wordpress.com/2024/12/14/advent-of-2024-day-14-microsoft-azure-ai-content-safety-ai-service/",
-          "publishedOn": "2024-12-14T18:10:43.000Z",
-          "wordCount": 4442,
-          "title": "Advent of 2024, Day 14 – Microsoft Azure AI – Content safety AI service",
-          "imageUrl": "https://tomaztsql.wordpress.com/wp-content/uploads/2024/12/image-32.png"
         }
       ]
     },
@@ -1321,6 +1321,36 @@
       "feedUrl": "https://erpsoftwareblog.com/feed/",
       "siteUrl": "https://erpsoftwareblog.com/",
       "articles": [
+        {
+          "id": "https://erpsoftwareblog.com/?p=160409",
+          "author": "Dynamics Square USA",
+          "description": "xxx\nImport and export businesses operate in a complex environment involving international suppliers, overseas customers, customs regulations, foreign currencies, shipping arrangements, and constantly changing trade requirements. Managing these activities efficiently requires […]\nThe post Business Central for Import and Export Businesses: Managing Global Trade, Inventory & Financial Operations appeared first on ERP Software Blog.\nHow to Reduce Microsoft Licensing Costs\nWhen Business Central Customization Makes Sense\n5 Steps to a Successful Implementation of Your New Accounting System",
+          "link": "https://erpsoftwareblog.com/2026/12/business-central-for-import-and-export-businesses/",
+          "publishedOn": "2026-12-14T09:49:50.000Z",
+          "wordCount": 10092,
+          "title": "Business Central for Import and Export Businesses: Managing Global Trade, Inventory & Financial Operations",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Business-Central-Global-Trade-Logistics.png"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=160398",
+          "author": "Roman Davydov, Itransition Technology Observer",
+          "description": "xxx\nManufacturing waste associated with product defects and quality issues, including scrap, rework, or warranty claims, can consume up to 30% of companies’ revenue. If we factor in other forms of […]\nThe post How Dynamics 365 minimizes waste in manufacturing appeared first on ERP Software Blog.\nThe Product-as-a-Service advantage — a potential game-changer for equipment manufacturers\nRegister Now for JourneyTEAM’s 2021 Business Technology Summit\n4 Challenges with Your Dynamics AX Migration to Dynamics 365",
+          "link": "https://erpsoftwareblog.com/2026/12/how-dynamics-365-minimizes-waste-in-manufacturing/",
+          "publishedOn": "2026-12-14T08:03:02.000Z",
+          "wordCount": 8314,
+          "title": "How Dynamics 365 minimizes waste in manufacturing",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/erpsoftwareblog-waste-manuf.jpg"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=157189",
+          "author": "Anya Ciecierski",
+          "description": "xxx\nConvergence 2026 wrapped up in Miami, December 8–11. See which ERP and CRM Software Blog members sponsored Microsoft's premier Dynamics 365 event, the sessions they led, and how to join us next year.\nThe post Top Companies at Convergence 2026 Expo in Miami: Who Was There appeared first on ERP Software Blog.\nRouteCTRL Showcases Transportation Management and New AI Reporting Solution for Dynamics 365 at Convergence 2026\nPost Convergence 2013 Recap Webinar\nHow construction equipment rental businesses can add dealership to their portfolio",
+          "link": "https://erpsoftwareblog.com/2026/12/top-companies-convergence-2026/",
+          "publishedOn": "2026-12-14T01:43:16.000Z",
+          "wordCount": 8968,
+          "title": "Top Companies at Convergence 2026 Expo in Miami: Who Was There",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Convergence-2026-Social-Share.png"
+        },
         {
           "id": "https://erpsoftwareblog.com/?p=160369",
           "author": "Anya Ciecierski",
@@ -2010,6 +2040,16 @@
           "wordCount": 9476,
           "title": "How to Build a Cash Flow Forecast in Business Central",
           "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/business-central-cash-flow-forecast-featured-hero.jpg"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=160392",
+          "author": "Bluefort",
+          "description": "xxx\nIf you've customised Microsoft Dynamics 365 Business Central before, you've probably seen a project go off course before a line of code was written. The design is based on what […]\nThe post Design Against Your Real Dynamics 365 Business Central System: Inside ARVO's Environment Check appeared first on ERP Software Blog.\nAI, the Cloud, and Digital Adoption Are the Keys to Business Success\nHeads Up: Successful Forecasting and Demand Planning with AGR\nWebSan Solutions Inc. Invites You to Our Third Annual Interactive Virtual Half-Day Conference: Dynamics Virtual Launchpad!",
+          "link": "https://erpsoftwareblog.com/2026/12/design-against-your-real-dynamics-365-business-central-system-inside-arvos-environment-check/",
+          "publishedOn": "2026-12-02T07:29:01.000Z",
+          "wordCount": 8160,
+          "title": "Design Against Your Real Dynamics 365 Business Central System: Inside ARVO's Environment Check",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/erp-crm-cloud-blogs.jpg"
         },
         {
           "id": "https://erpsoftwareblog.com/?p=159767",
@@ -41895,26 +41935,6 @@
           "wordCount": 7755,
           "title": "NetSuite vs Microsoft Dynamics ERP: A Comprehensive Comparison",
           "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/bc-nutsuite.jpg"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=121915",
-          "author": "Dynamics Square USA",
-          "description": "xxx\nIn today's data-driven world, small businesses face the challenge of making informed decisions quickly and efficiently. Microsoft Power BI, a powerful business analytics tool from Microsoft, offers a solution tailored […]\nThe post Power BI for Small Businesses: Affordable Data Analytics at Your Fingertips  appeared first on ERP Software Blog.\nBetter Information = Stronger Company in Tough Economy\nHassle Free Upgrades with Dynamics GP Resellers!\nWith Microsoft Dynamics GP, you really can have it all! Here's how...",
-          "link": "https://erpsoftwareblog.com/2024/12/power-bi-for-small-businesses/",
-          "publishedOn": "2024-12-14T12:28:52.000Z",
-          "wordCount": 7900,
-          "title": "Power BI for Small Businesses: Affordable Data Analytics at Your Fingertips",
-          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/13382.jpg"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=121987",
-          "author": "EFOQUS",
-          "description": "xxx\nThe newly launched sustainability feature in Microsoft Dynamics 365 Business Central is available as of April 2024. The new feature equips organizations with enhanced tools to track their environmental impact […]\nThe post Implement Sustainable Business Practices with Microsoft Dynamics 365 Business Central as Your ERP appeared first on ERP Software Blog.\nTop ERP Trends to Look for in 2024\nFood Safety Supply Chain Innovations with VicinityFood and Dynamics 365 BC\n5 Steps to a Successful Implementation of Your New Accounting System",
-          "link": "https://erpsoftwareblog.com/2024/12/implement-sustainable-business-practices-with-microsoft-dynamics-365-business-central-as-your-erp/",
-          "publishedOn": "2024-12-13T23:54:25.000Z",
-          "wordCount": 7438,
-          "title": "Implement Sustainable Business Practices with Microsoft Dynamics 365 Business Central as Your ERP",
-          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/sustainable-business.jpg"
         }
       ]
     },
@@ -42920,6 +42940,26 @@
       "feedUrl": "https://365community.online/feed",
       "siteUrl": "https://365community.online",
       "articles": [
+        {
+          "id": "https://365community.online/extending-a-custom-preference-centre-using-oob-marketing-forms-to-support-leads-in-dynamics-365-customer-insights-journeys",
+          "author": "Nishant Rana",
+          "description": "Introduction In my previous article, Building a Custom Preference Centre Using Marketing Forms in Dynamics 365 Customer Insights – Journeys, we explored how to build a custom preference centre using out-of-the-box (OOB) Marketing Forms in Dynamics 365 Customer Insights –…",
+          "link": "https://365community.online/extending-a-custom-preference-centre-using-oob-marketing-forms-to-support-leads-in-dynamics-365-customer-insights-journeys",
+          "publishedOn": "2026-12-13T12:44:10.000Z",
+          "wordCount": 2454,
+          "title": "Extending a Custom Preference Centre Using OOB Marketing Forms to Support Leads in Dynamics 365 Customer Insights – Journeys",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/common-semantic-model-challenges-path-to-ai-ready-data-in-microsoft-fabric",
+          "author": "Microsoft Tech Community",
+          "description": "The story every analytics team recognizes  It usually starts with a good goal. A healthcare analytics team lands its clinical warehouse tables in a Fabric lakehouse, points Direct Lake semantic models at them, and promises the business two things: consistent…",
+          "link": "https://365community.online/common-semantic-model-challenges-path-to-ai-ready-data-in-microsoft-fabric",
+          "publishedOn": "2026-12-13T00:10:07.000Z",
+          "wordCount": 4086,
+          "title": "Common Semantic Model Challenges: Path to AI-Ready Data in Microsoft Fabric",
+          "imageUrl": null
+        },
         {
           "id": "https://365community.online/vbscript-deprecation-frequently-asked-questions",
           "author": "Microsoft Tech Community",
@@ -81109,66 +81149,6 @@
           "wordCount": 1106,
           "title": "Drug Manufacturing Honors: 8 Reasons That They Don’t Work & What You Can Do About It",
           "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/excellent-tips-about-plumbing-professional-from-unlikely-sources",
-          "author": "Emma D’Arcy",
-          "description": "There are handful of careers that provide as a lot possibility for real financial surveillance as plumbing. This is actually a sought-after trade job that gives loads of space for growth and the prospective to run your personal service. Plumbing technicians put in and fix water pipes that offer water and also lug waste away […]",
-          "link": "https://365community.online/excellent-tips-about-plumbing-professional-from-unlikely-sources",
-          "publishedOn": "2024-12-14T22:44:55.000Z",
-          "wordCount": 1107,
-          "title": "Excellent Tips About Plumbing Professional From Unlikely Sources",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/professional-magnate-honors-9-main-reason-whies-they-do-not-job-what-you-may-do-concerning-it",
-          "author": "Emma D’Arcy",
-          "description": "Lots of people possess a various idea of what it takes to be a sturdy business leader. But there are actually some popular attributes that most prosperous leaders have, consisting of self-motivation, strong interaction abilities (both created and verbal), cognitive empathy and a determination to take risks. These leadership capabilities are crucial in any sort […]",
-          "link": "https://365community.online/professional-magnate-honors-9-main-reason-whies-they-do-not-job-what-you-may-do-concerning-it",
-          "publishedOn": "2024-12-14T17:43:47.000Z",
-          "wordCount": 1130,
-          "title": "Professional Magnate Honors: 9 Main Reason Whies They Do Not Job & What You May do Concerning It",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/build-remediation-is-actually-greater-than-simply-wiping-mold-and-mildew-spores-off-surfaces",
-          "author": "Emma D’Arcy",
-          "description": "Mold and mildew remediation is greater than only rubbing mold and mildew spores coming from surfaces. It involves identifying the resource of dampness, examining the damages, and also generating an impermeable control place. To avoid recurrence, it is very important that the issue that triggered the first mold development is actually dealt with. Likewise, all […]",
-          "link": "https://365community.online/build-remediation-is-actually-greater-than-simply-wiping-mold-and-mildew-spores-off-surfaces",
-          "publishedOn": "2024-12-14T12:15:57.000Z",
-          "wordCount": 1117,
-          "title": "Build Remediation Is Actually Greater Than Simply Wiping Mold And Mildew Spores Off Surfaces",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/assume-your-plumber-is-actually-safe-10-ways-you-can-easily-lose-it-today",
-          "author": "Emma D’Arcy",
-          "description": "Daphne’s alikeness for the substantial elements of plumbing system, like teaming up with resources and finding the instant outcomes of her job, influenced her progress course. She really loves the variety that her task offers and also the continual knowing possibilities it gives. Tough analytical capabilities and also superb customer support are actually a must […]",
-          "link": "https://365community.online/assume-your-plumber-is-actually-safe-10-ways-you-can-easily-lose-it-today",
-          "publishedOn": "2024-12-14T07:30:46.000Z",
-          "wordCount": 1107,
-          "title": "Assume Your Plumber Is Actually Safe? 10 Ways You Can Easily Lose It Today",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/the-moment-is-going-out-think-of-these-7-ways-to-improvement-your-finest-thc-ink-cartridge",
-          "author": "Emma D’Arcy",
-          "description": "THC containers are a cleaner and less disorganized means to enjoy the psychoactive effects of marijuana. Ink cartridges come pre-loaded with a range of focuses that are actually stemmed from various plants, each with their own taste and also impact profile pages. The Delta 8 pushcart coming from Exhale Health is our # 1 choice […]",
-          "link": "https://365community.online/the-moment-is-going-out-think-of-these-7-ways-to-improvement-your-finest-thc-ink-cartridge",
-          "publishedOn": "2024-12-14T05:43:38.000Z",
-          "wordCount": 1122,
-          "title": "The Moment Is Going out! Think of These 7 Ways To Improvement Your Finest Thc Ink Cartridge",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/7-reasons-why-possessing-an-exceptional-cbd-gummies-is-insufficient",
-          "author": "Emma D’Arcy",
-          "description": "CBD gummies are actually eatable desserts infused along with a details amount of CBD oil. They use a variation of wellness advantages, consisting of stress control as well as boosted sleep high quality. When selecting CBD gummies, seek brand names that focus on credible sourcing as well as high quality substances. Likewise, look for COAs […]",
-          "link": "https://365community.online/7-reasons-why-possessing-an-exceptional-cbd-gummies-is-insufficient",
-          "publishedOn": "2024-12-14T00:19:38.000Z",
-          "wordCount": 1105,
-          "title": "7 Reasons Why Possessing An Exceptional Cbd Gummies Is Insufficient",
-          "imageUrl": null
         }
       ]
     },
@@ -86536,6 +86516,16 @@
       "feedUrl": "https://exploredynamics365.home.blog/feed/",
       "siteUrl": "https://exploredynamics365.home.blog",
       "articles": [
+        {
+          "id": "http://exploredynamics365.home.blog/?p=3232",
+          "author": "Saurabh Bharti",
+          "description": "The AI-Era Consultant Playbook · Part 1 of 6 AI is taking over the clicks. What’s left is consulting, and it was always most of the job. This series is a practical playbook for working that way on Dynamics 365 projects: stage by stage, with the prompts, agent skills and tools to do it. Two […]",
+          "link": "https://exploredynamics365.home.blog/2026/12/13/consulting-not-clicking-what-ai-changes-for-dynamics-365-functional-consultants-part-1/",
+          "publishedOn": "2026-12-13T12:30:35.000Z",
+          "wordCount": 5009,
+          "title": "Consulting, Not Clicking: What AI Changes for Dynamics 365 Functional Consultants (Part 1)",
+          "imageUrl": "https://i0.wp.com/exploredynamics365.home.blog/wp-content/uploads/2026/12/part-1-cover.png?fit=1200%2C628&ssl=1"
+        },
         {
           "id": "http://exploredynamics365.home.blog/?p=3222",
           "author": "Arvind Bharti",
