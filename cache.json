@@ -648,6 +648,16 @@
       "siteUrl": "https://tomaztsql.wordpress.com",
       "articles": [
         {
+          "id": "http://tomaztsql.wordpress.com/?p=11519",
+          "author": "tomaztsql",
+          "description": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec 05: Greatest Common Divisor (GCD) and Least Common Multiple (LCM) in T-SQL Dec 06: Monte Carlo…\nRead more ›",
+          "link": "https://tomaztsql.wordpress.com/2026/12/14/advent-of-2026-day-14-t-sql-math-linear-algebra/",
+          "publishedOn": "2026-12-14T19:10:55.000Z",
+          "wordCount": 5502,
+          "title": "Advent of 2026, Day 14 – T-SQL Math – Fourier Transformation",
+          "imageUrl": "https://tomaztsql.wordpress.com/wp-content/uploads/2026/12/image-18.png"
+        },
+        {
           "id": "http://tomaztsql.wordpress.com/?p=11490",
           "author": "tomaztsql",
           "description": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec 05: Greatest Common Divisor (GCD) and Least Common Multiple (LCM) in T-SQL Dec 06: Monte Carlo…\nRead more ›",
@@ -1286,16 +1296,6 @@
           "wordCount": 4765,
           "title": "Advent of 2024, Day 16 – Microsoft Azure AI – Fine-tuning a model",
           "imageUrl": "https://tomaztsql.wordpress.com/wp-content/uploads/2024/12/image-46.png"
-        },
-        {
-          "id": "http://tomaztsql.wordpress.com/?p=10312",
-          "author": "tomaztsql",
-          "description": "In this Microsoft Azure AI series: Content safety Azure AI service for detects harmful user-generated and AI-generated content has also a lot programming functions available. C#, Java and Python – all are available to add the use of services to…\nRead more ›",
-          "link": "https://tomaztsql.wordpress.com/2024/12/15/advent-of-2024-day-15-microsoft-azure-ai-content-safety-python-sdk/",
-          "publishedOn": "2024-12-15T09:26:45.000Z",
-          "wordCount": 5050,
-          "title": "Advent of 2024, Day 15 – Microsoft Azure AI – Content safety Python SDK",
-          "imageUrl": "https://s0.wp.com/i/blank.jpg"
         }
       ]
     },
@@ -1322,6 +1322,156 @@
       "siteUrl": "https://erpsoftwareblog.com/",
       "articles": [
         {
+          "id": "https://erpsoftwareblog.com/?p=160025",
+          "author": "Qixas Group",
+          "description": "xxx\nIf you are looking for practical Power Apps and Business Central examples, the following five applications are worth evaluating before investing in more complicated development. What makes a first Power […]\nThe post Power Apps Every Business Central Customer Should Build First appeared first on ERP Software Blog.\nBetter Information = Stronger Company in Tough Economy\nHassle Free Upgrades with Dynamics GP Resellers!\nWith Microsoft Dynamics GP, you really can have it all! Here's how...",
+          "link": "https://erpsoftwareblog.com/2026/12/power-apps-every-business-central-customer-should-build-first/",
+          "publishedOn": "2026-12-15T17:00:33.000Z",
+          "wordCount": null,
+          "title": "Power Apps Every Business Central Customer Should Build First",
+          "imageUrl": null
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=159363",
+          "author": "Ryan McCollum",
+          "description": "xxx\nAuthor: Ryan McCollum, Implementation Specialists Are you suffering from billing issues in Microsoft Dynamics GP? During the course of your workday, situations arise where you need slick, simplified methods to […]\nThe post How to Tackle Billing Issues in Dynamics GP appeared first on ERP Software Blog.\nBusiness intelligence - its contagious!\nFour Ways to Cut Costs by Automating Your Purchasing Process with Microsoft Dynamics GP -- #1\nBetter Information = Stronger Company in Tough Economy",
+          "link": "https://erpsoftwareblog.com/2026/12/how-to-tackle-billing-issues-in-dynamics-gp/",
+          "publishedOn": "2026-12-15T17:00:09.000Z",
+          "wordCount": null,
+          "title": "How to Tackle Billing Issues in Dynamics GP",
+          "imageUrl": null
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=160497",
+          "author": "Scott Burkhardt, Poize2",
+          "description": "xxx\nPicture the phone call. A customer, or worse, a regulator, asks which lots a specific ingredient batch went into. The clock starts. If your answer involves spreadsheets, tribal knowledge, and […]\nThe post Batch Traceability on Business Central: What Process Manufacturers Actually Need appeared first on ERP Software Blog.\nAutomated Vendor Validation: Secure and Simplify AP Compliance\nBusiness Central: A Must for C-Suite Growth in 2025\n$950/year Early Access to Mekorma Payment Hub for BC Ends in April 2025",
+          "link": "https://erpsoftwareblog.com/2026/12/batch-traceability-on-business-central-what-process-manufacturers-actually-need/",
+          "publishedOn": "2026-12-15T15:43:05.000Z",
+          "wordCount": null,
+          "title": "Batch Traceability on Business Central: What Process Manufacturers Actually Need",
+          "imageUrl": null
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=160490",
+          "author": "Trango Tech Dynamics",
+          "description": "xxx\nTrango Tech launches free Dynamics GP migration readiness assessment as 2029 support deadline nears Assessment covers data scope, Business Central licensing and a phased roadmap, at no cost and with […]\nThe post Trango Tech launches free assessment for Dynamics GP users locked out of Business Central's AI agents appeared first on ERP Software Blog.\nHow to Reduce Microsoft Licensing Costs\nWhen Business Central Customization Makes Sense\n5 Steps to a Successful Implementation of Your New Accounting System",
+          "link": "https://erpsoftwareblog.com/2026/12/trango-tech-launches-free-assessment-for-dynamics-gp-users/",
+          "publishedOn": "2026-12-15T15:36:39.000Z",
+          "wordCount": null,
+          "title": "Trango Tech launches free assessment for Dynamics GP users locked out of Business Central's AI agents",
+          "imageUrl": null
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=159908",
+          "author": "Fidesic",
+          "description": "xxx\nMicrosoft's Payables Agent is a built-in AI agent that watches a Microsoft 365 mailbox for vendor invoices and preps draft purchase invoices for review. For a small team with a […]\nThe post Where the Business Central Payables Agent Fits and When it Stops appeared first on ERP Software Blog.\nGoing Beyond ACH Payments in Business Central\nEmbedded AP Solutions vs Integrated: What’s Right for Your Team?\nSee Before You Click: A Smarter Way to Work with Files in Business Central",
+          "link": "https://erpsoftwareblog.com/2026/12/where-the-business-central-payables-agent-fits-and-when-it-stops/",
+          "publishedOn": "2026-12-15T15:15:52.000Z",
+          "wordCount": null,
+          "title": "Where the Business Central Payables Agent Fits and When it Stops",
+          "imageUrl": null
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=158793",
+          "author": "ProjectThunder",
+          "description": "xxx\nAI buying agents already read B2B catalogs. What Dynamics manufacturers and distributors should fix first: public pages, ERP attributes, units and part numbers.\nThe post What AI Buying Agents See When They Read Your B2B Catalog appeared first on ERP Software Blog.\nGetting B2B Customers to Actually Use the New Ordering Portal\nWhat We Found Reviewing 276 Manufacturer and Distributor Websites\nBenefits of Automatic Collection Efforts in Business Central",
+          "link": "https://erpsoftwareblog.com/2026/12/ai-buying-agents-b2b-catalog/",
+          "publishedOn": "2026-12-15T15:00:00.000Z",
+          "wordCount": null,
+          "title": "What AI Buying Agents See When They Read Your B2B Catalog",
+          "imageUrl": null
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=160475",
+          "author": "MetaOption LLC",
+          "description": "xxx\nManaging inventory is about more than knowing how many products are available in a warehouse. Businesses also need to know where products came from, which production batch they belong to, […]\nThe post What Is Lot Tracking Software and How Does It Work? appeared first on ERP Software Blog.\nBetter Information = Stronger Company in Tough Economy\nHassle Free Upgrades with Dynamics GP Resellers!\nWith Microsoft Dynamics GP, you really can have it all! Here's how...",
+          "link": "https://erpsoftwareblog.com/2026/12/lot-tracking-software/",
+          "publishedOn": "2026-12-15T12:45:12.000Z",
+          "wordCount": null,
+          "title": "What Is Lot Tracking Software and How Does It Work?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=160429",
+          "author": "Blue Moon Industries",
+          "description": "xxx\nAs another year closes, many distributors focus on financial reporting, inventory counts, outstanding receivables, and preparing for the year ahead. But what about the processes behind those numbers? December offers […]\nThe post 5 Questions Distributors Should Ask Before Heading into 2027 appeared first on ERP Software Blog.\nBest strategies, insights and techniques for a successful eCommerce implementation\nAutomated Vendor Validation: Secure and Simplify AP Compliance\n$950/year Early Access to Mekorma Payment Hub for BC Ends in April 2025",
+          "link": "https://erpsoftwareblog.com/2026/12/5-questions-distributors-should-ask-before-heading-into-2027/",
+          "publishedOn": "2026-12-15T12:10:31.000Z",
+          "wordCount": null,
+          "title": "5 Questions Distributors Should Ask Before Heading into 2027",
+          "imageUrl": null
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=160470",
+          "author": "Data Courage",
+          "description": "xxx\nYour ERP has run for years. Month-end closes on time, reports go out, and nobody is firefighting. So when leadership asks whether you can use AI on all that data, […]\nThe post Your ERP Is Stable. Is Your Data Actually AI-Ready? appeared first on ERP Software Blog.\nAI and the Cloud: Making Your ERP into a Platform\nHow Can Dynamics Users Get Smarter with Time Tracking?\nWhy Your Business Needs ERP as a Platform: Flexibility",
+          "link": "https://erpsoftwareblog.com/2026/12/your-erp-is-stable-is-your-data-actually-ai-ready/",
+          "publishedOn": "2026-12-15T11:34:23.000Z",
+          "wordCount": null,
+          "title": "Your ERP Is Stable. Is Your Data Actually AI-Ready?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=160460",
+          "author": "Volt Technologies",
+          "description": "xxx\nVolt Technologies has won the 2026 Microsoft Agentic Business Operations with Business Central Partner of the Year award. The recognition highlights Volt’s work bringing Microsoft Dynamics 365 Business Central and […]\nThe post Volt Technologies Named 2026 Microsoft Agentic Business Operations with Business Central Partner of the Year appeared first on ERP Software Blog.\nCrestwood Makes Bob Scott’s VAR Stars List for a 5th Year\nERP Software Blog Members Recognized as Microsoft US Partner of the Year Award Winners\nFY20 Microsoft Business Applications Inner Circle Members List Includes 8 ERP Software Blog Members",
+          "link": "https://erpsoftwareblog.com/2026/12/volt-business-central-partner-of-the-year-2026/",
+          "publishedOn": "2026-12-15T10:46:29.000Z",
+          "wordCount": null,
+          "title": "Volt Technologies Named 2026 Microsoft Agentic Business Operations with Business Central Partner of the Year",
+          "imageUrl": null
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=160466",
+          "author": "Dynamics Square UK",
+          "description": "xxx\nChoosing an ERP implementation partner is a significant decision for any business. The software you select matters, but the partner responsible for implementing it can have an equally important impact […]\nThe post What Questions Should You Ask an ERP Implementation Partner Before Signing a Contract? appeared first on ERP Software Blog.\nBetter Information = Stronger Company in Tough Economy\nHassle Free Upgrades with Dynamics GP Resellers!\nWith Microsoft Dynamics GP, you really can have it all! Here's how...",
+          "link": "https://erpsoftwareblog.com/2026/12/what-questions-should-you-ask-an-erp-implementation-partner-before-signing-a-contract/",
+          "publishedOn": "2026-12-15T10:41:43.000Z",
+          "wordCount": null,
+          "title": "What Questions Should You Ask an ERP Implementation Partner Before Signing a Contract?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=160284",
+          "author": "Insight Works",
+          "description": "xxx\nShipping a parcel often means leaving Business Central for a carrier website, retyping an address that is already on the order, and guessing which service costs less. This is relevant for shipping, warehouse, and office teams on Business Central, and their partners, who want labels, rates, and tracking without a second screen.\nThe post Parcel shipping in Business Central: Rate shop and label without leaving the order appeared first on ERP Software Blog.\nWarehouse Insight Now Available for Dynamics 365 Business Central\nOptimize your Distribution Process with Advanced Warehouse Management System\nHow to Choose a Mobile Computer to use with Business Central",
+          "link": "https://erpsoftwareblog.com/2026/12/parcel-shipping-in-business-central-rate-shop-and-label-without-leaving-the-order/",
+          "publishedOn": "2026-12-14T22:25:55.000Z",
+          "wordCount": null,
+          "title": "Parcel shipping in Business Central: Rate shop and label without leaving the order",
+          "imageUrl": null
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=159316",
+          "author": "Cheryl Simmons",
+          "description": "xxx\nAuthor: Cheryl Simmons, Implementation Specialists Why a GP to BC Migration Prep Matters More Than You Think If you are using Microsoft Dynamics GP today and thinking about a future […]\nThe post Dynamics GP to Business Central Migration: How to Prepare Early appeared first on ERP Software Blog.\n5 Steps to a Successful Implementation of Your New Accounting System\nMicrosoft Dynamics 365 Business Central: Advanced Reporting and Budgeting\nCreate a Closed-Loop Analysis, Planning, and Reporting Process",
+          "link": "https://erpsoftwareblog.com/2026/12/dynamics-gp-to-business-central-migration-how-to-prepare-early/",
+          "publishedOn": "2026-12-14T17:00:35.000Z",
+          "wordCount": null,
+          "title": "Dynamics GP to Business Central Migration: How to Prepare Early",
+          "imageUrl": null
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=160309",
+          "author": "360 Visibility",
+          "description": "xxx\nA significant discount on your Microsoft Enterprise Agreement (EA) renewal can look like a win. Procurement sees a lower price, your Microsoft partner highlights the savings, and the proposal appears […]\nThe post 10 Questions to Ask Before You Renew a Microsoft Enterprise Agreement appeared first on ERP Software Blog.\nMicrosoft makes training options available for Dynamics GP easy and convenient.\nGoogle for the perfect Microsoft Dynamics GP (Great Plains) Partner for you!\nHassle Free Upgrades with Dynamics GP Resellers!",
+          "link": "https://erpsoftwareblog.com/2026/12/10-questions-to-ask-before-you-renew-a-microsoft-enterprise-agreement/",
+          "publishedOn": "2026-12-14T15:00:11.000Z",
+          "wordCount": null,
+          "title": "10 Questions to Ask Before You Renew a Microsoft Enterprise Agreement",
+          "imageUrl": null
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=159792",
+          "author": "Rohinii K By Dax software solutions",
+          "description": "xxx\nIs paying for one more year of Windows 10 security updates still the cheaper option, or has the bill quietly crossed the line? For many firms, Windows 10 felt safe […]\nThe post ESU or Windows 11? A 2027 Windows 11 Migration Guide for Windows 10 Holdouts appeared first on ERP Software Blog.\nBetter Information = Stronger Company in Tough Economy\nWith Microsoft Dynamics GP, you really can have it all! Here's how...\n2, 4, 6, 8… What Does Dynamics GP Integrate?",
+          "link": "https://erpsoftwareblog.com/2026/12/windows-11-migration-esu-or-upgrade-2027/",
+          "publishedOn": "2026-12-14T12:00:04.000Z",
+          "wordCount": null,
+          "title": "ESU or Windows 11? A 2027 Windows 11 Migration Guide for Windows 10 Holdouts",
+          "imageUrl": null
+        },
+        {
           "id": "https://erpsoftwareblog.com/?p=160409",
           "author": "Dynamics Square USA",
           "description": "xxx\nImport and export businesses operate in a complex environment involving international suppliers, overseas customers, customs regulations, foreign currencies, shipping arrangements, and constantly changing trade requirements. Managing these activities efficiently requires […]\nThe post Business Central for Import and Export Businesses: Managing Global Trade, Inventory & Financial Operations appeared first on ERP Software Blog.\nHow to Reduce Microsoft Licensing Costs\nWhen Business Central Customization Makes Sense\n5 Steps to a Successful Implementation of Your New Accounting System",
@@ -1340,6 +1490,16 @@
           "wordCount": 8314,
           "title": "How Dynamics 365 minimizes waste in manufacturing",
           "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/erpsoftwareblog-waste-manuf.jpg"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=160393",
+          "author": "Roman Davydov, Itransition Technology Observer",
+          "description": "xxx\nBy consolidating data across finance, inventory, production, and procurement processes and automating material requirements planning, inventory replenishment, and other mid- and back-office processes, ERP software serves as the operational backbone […]\nThe post Top 5 AI capabilities reshaping manufacturing ERP software, and how to integrate them right appeared first on ERP Software Blog.\nAutomated Testing Dynamics 365 F&O: Driving Digital Transformation\nCommon Challenges Testing Dynamics 365 and How Test Automation Can Help\nVendor Data in Accounts Payable: Best Management Practices",
+          "link": "https://erpsoftwareblog.com/2026/12/how-to-benefit-from-ai-in-erp-manufacturing/",
+          "publishedOn": "2026-12-14T07:36:30.000Z",
+          "wordCount": null,
+          "title": "Top 5 AI capabilities reshaping manufacturing ERP software, and how to integrate them right",
+          "imageUrl": null
         },
         {
           "id": "https://erpsoftwareblog.com/?p=157189",
@@ -1610,6 +1770,16 @@
           "wordCount": 7748,
           "title": "#10MoreGP",
           "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Blue-Stacked-IS-Logo-scaled.png"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=160491",
+          "author": "Bluefort",
+          "description": "xxx\nIf you sell Microsoft Dynamics 365 Business Central projects, you know the routine. The prospect sends requirements. Every partner on the shortlist answers with a proposal. The prospect compares documents […]\nThe post Win Your Next Dynamics 365 Business Central Bid With a Working Prototype, Not Another Proposal appeared first on ERP Software Blog.\nHeads Up: Successful Forecasting and Demand Planning with AGR\nInsight Works Unveils Enhanced Order Fulfillment for Dynamics 365\nWhy Human Resources Should Ask Accounting About AP Clerks",
+          "link": "https://erpsoftwareblog.com/2026/12/win-your-next-dynamics-365-business-central-bid-with-a-working-prototype-not-another-proposal/",
+          "publishedOn": "2026-12-09T15:24:20.000Z",
+          "wordCount": null,
+          "title": "Win Your Next Dynamics 365 Business Central Bid With a Working Prototype, Not Another Proposal",
+          "imageUrl": null
         },
         {
           "id": "https://erpsoftwareblog.com/?p=160120",
@@ -41925,16 +42095,6 @@
           "wordCount": 7269,
           "title": "Insight Works Welcomes 13 Microsoft Partners to Boost Business Central Solutions",
           "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Microsoft-Partner-4.png"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=122116",
-          "author": "Dynamics Square UK",
-          "description": "xxx\nAs technology rapidly changes the business world, selecting an Enterprise Resource Planning (ERP) solution is of utmost importance. Two prominent systems on the market include NetSuite and Microsoft Dynamics ERP; […]\nThe post NetSuite vs Microsoft Dynamics ERP: A Comprehensive Comparison appeared first on ERP Software Blog.\nBetter Information = Stronger Company in Tough Economy\nHassle Free Upgrades with Dynamics GP Resellers!\nWith Microsoft Dynamics GP, you really can have it all! Here's how...",
-          "link": "https://erpsoftwareblog.com/2024/12/netsuite-vs-microsoft-dynamics-erp/",
-          "publishedOn": "2024-12-15T14:39:46.000Z",
-          "wordCount": 7755,
-          "title": "NetSuite vs Microsoft Dynamics ERP: A Comprehensive Comparison",
-          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/bc-nutsuite.jpg"
         }
       ]
     },
@@ -42940,6 +43100,46 @@
       "feedUrl": "https://365community.online/feed",
       "siteUrl": "https://365community.online",
       "articles": [
+        {
+          "id": "https://365community.online/x-to-sql-how-to-translate-x-select-statements",
+          "author": "Peter Ramer",
+          "description": "One of the most useful tricks I have picked up as a D365 developer is translating X++ to SQL and running the query in SQL Server Management Studio (SSMS). In X++, testing a query means building, running, and digging through…",
+          "link": "https://365community.online/x-to-sql-how-to-translate-x-select-statements",
+          "publishedOn": "2026-12-14T14:00:00.000Z",
+          "wordCount": 4006,
+          "title": "X++ to SQL: How To Translate X++ Select Statements",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/aldc-6-0-brings-a-local-development-factory-to-business-central",
+          "author": "jarmesto",
+          "description": "How AL agents work in parallel on a single extension, and what changes for teams using ALDC in Copilot Chat.",
+          "link": "https://365community.online/aldc-6-0-brings-a-local-development-factory-to-business-central",
+          "publishedOn": "2026-12-14T12:36:10.000Z",
+          "wordCount": 2182,
+          "title": "ALDC 6.0 brings a local development factory to Business Central",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/ad-cs-composite-post-quantum-certificates",
+          "author": "Microsoft Tech Community",
+          "description": "Active Directory Certificate Services (AD CS) can issue certificates signed with ML-DSA. It doesn't yet have a documented, supported way to issue certificates signed with both ML-DSA and a classical algorithm. Microsoft lists that capability as planned for Phase 2. That…",
+          "link": "https://365community.online/ad-cs-composite-post-quantum-certificates",
+          "publishedOn": "2026-12-13T21:19:20.000Z",
+          "wordCount": 2921,
+          "title": "AD CS: Composite post-quantum certificates",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/lessons-learned-567-query-store-copilot-agents-which-is-the-baddest-query-in-your-sql-workload",
+          "author": "Microsoft Tech Community",
+          "description": "“How do I find the query that’s taking the most time?” A customer asked me this during a support case. To show how I’d answer it, I recreated the problem in a SQL Server lab. What stood out was that…",
+          "link": "https://365community.online/lessons-learned-567-query-store-copilot-agents-which-is-the-baddest-query-in-your-sql-workload",
+          "publishedOn": "2026-12-13T19:54:27.000Z",
+          "wordCount": 3851,
+          "title": "Lessons Learned #567: Query Store + Copilot Agents: Which Is the Baddest Query in Your SQL Workload?",
+          "imageUrl": null
+        },
         {
           "id": "https://365community.online/extending-a-custom-preference-centre-using-oob-marketing-forms-to-support-leads-in-dynamics-365-customer-insights-journeys",
           "author": "Nishant Rana",
@@ -81099,56 +81299,6 @@
           "wordCount": 1101,
           "title": "Graciela Martinez brings Power Automate to the rescue: automate those boring Excel tasks! – YouTube",
           "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/the-impact-of-electricians-on-sustainable-electricity-solutions",
-          "author": "Emma D’Arcy",
-          "description": "As the world faces temperature improvement and the requirement for sustainable solutions, electrical experts are playing a progressively important job in the change to green energy. While domestic electricians have actually long been liable for putting up as well as preserving electrical devices, their job in renewable energy has become much more critical than in […]",
-          "link": "https://365community.online/the-impact-of-electricians-on-sustainable-electricity-solutions",
-          "publishedOn": "2024-12-15T20:16:03.000Z",
-          "wordCount": 1092,
-          "title": "The Impact of Electricians on Sustainable Electricity Solutions",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/betting-honors-8-reasons-they-do-not-job-what-you-can-possibly-do-concerning-it",
-          "author": "Emma D’Arcy",
-          "description": "Gambling includes taking the chance of amount of money or even residential property on an uncertain result. It is actually a well-known pastime that has actually created some millionaires and also others experience economic destroy. It is actually additionally a resource of intense dispute and also has actually led to powerful pro- and anti-gambling movements. […]",
-          "link": "https://365community.online/betting-honors-8-reasons-they-do-not-job-what-you-can-possibly-do-concerning-it",
-          "publishedOn": "2024-12-15T16:21:46.000Z",
-          "wordCount": 1121,
-          "title": "Betting Honors: 8 Reasons They Do Not Job & What You Can possibly do Concerning It",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/how-a-topical-map-solution-improves-online-search-engine-rankings",
-          "author": "Emma D’Arcy",
-          "description": "Contemporary maps are actually an essential action in enhancing s.e.o by developing your web site as an authorization on a topic. They aid you arrange as well as prepare your web content tactic, enhance site framework, as well as boost info power structure as well as interlinking. The most ideal topical chart company can easily […]",
-          "link": "https://365community.online/how-a-topical-map-solution-improves-online-search-engine-rankings",
-          "publishedOn": "2024-12-15T12:11:22.000Z",
-          "wordCount": 1095,
-          "title": "How a Topical Map Solution Improves Online Search Engine Rankings",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/my-lifestyle-my-project-my-profession-exactly-how-7-basic-electrical-contractor-helped-me-prosper",
-          "author": "Emma D’Arcy",
-          "description": "Power work is actually suitable for people that fit in bodily settings and enjoy hands-on, problem-solving tasks. A profession as a power service technician supplies a stable income and also the option to go up rapidly in the trade. Fortis’ Electrical Solutions Specialist plan combines class direction with functional laboratory activities to prepare students for […]",
-          "link": "https://365community.online/my-lifestyle-my-project-my-profession-exactly-how-7-basic-electrical-contractor-helped-me-prosper",
-          "publishedOn": "2024-12-15T05:38:45.000Z",
-          "wordCount": 1123,
-          "title": "My Lifestyle, My Project, My Profession: Exactly How 7 Basic Electrical Contractor Helped Me Prosper",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/drug-manufacturing-honors-8-reasons-that-they-dont-work-what-you-can-do-about-it",
-          "author": "Emma D’Arcy",
-          "description": "Pharmaceutical manufacturing is one of the best complex as well as regulated fields worldwide. Bringing a new medication to market may take 10-15 years as well as includes comprehensive trial and error, regulative authorization, as well as marketing and purchases. Agreement suppliers and also CDMOs are aiding to increase this procedure by delivering medication firms […]",
-          "link": "https://365community.online/drug-manufacturing-honors-8-reasons-that-they-dont-work-what-you-can-do-about-it",
-          "publishedOn": "2024-12-15T01:55:58.000Z",
-          "wordCount": 1106,
-          "title": "Drug Manufacturing Honors: 8 Reasons That They Don’t Work & What You Can Do About It",
-          "imageUrl": null
         }
       ]
     },
@@ -82697,6 +82847,16 @@
       "feedUrl": "https://dynamics365musings.com/feed/",
       "siteUrl": "https://dynamics365musings.com/",
       "articles": [
+        {
+          "id": "https://dynamics365musings.com/?p=4948",
+          "author": "Peter Ramer",
+          "description": "One of the most useful tricks I have picked up as a D365 developer is translating X++ to SQL and running the query in SQL Server Management Studio (SSMS). In X++, testing a query means building, running, and digging through the debugger or the infolog. In SSMS, you can change one line, press F5, and... Continue Reading →\nThe post X++ to SQL: How To Translate X++ Select Statements appeared first on Dynamics 365 Musings.",
+          "link": "https://dynamics365musings.com/x-to-sql-d365-development/?utm_source=rss&utm_medium=rss&utm_campaign=x-to-sql-d365-development",
+          "publishedOn": "2026-12-14T14:00:00.000Z",
+          "wordCount": 5889,
+          "title": "X++ to SQL: How To Translate X++ Select Statements",
+          "imageUrl": "https://dynamics365musings.com/wp-content/uploads/2026/11/X-to-SQL.png"
+        },
         {
           "id": "https://dynamics365musings.com/?p=4949",
           "author": "Peter Ramer",
@@ -85982,6 +86142,16 @@
       "feedUrl": "https://dev.goshoom.net/feed/",
       "siteUrl": "https://dev.goshoom.net",
       "articles": [
+        {
+          "id": "https://dev.goshoom.net/?p=10375",
+          "author": "Martin Dráb",
+          "description": "F&O can send telemetry to Application Insights, and I use it a lot. It creates a log that we can analyze after a problem occurres, we can log details that wouldn’t be suitable for infolog, we can set up alerts on certain entries and so on. What makes the data really useful are custom properties, ...\nContinue reading ‘Custom properties for Application Insights telemetry in F&O’ »",
+          "link": "https://dev.goshoom.net/2026/12/custom-properties-for-application-insights-telemetry-in-fo/",
+          "publishedOn": "2026-12-14T21:56:06.000Z",
+          "wordCount": 2848,
+          "title": "Custom properties for Application Insights telemetry in F&O",
+          "imageUrl": null
+        },
         {
           "id": "https://dev.goshoom.net/?p=10358",
           "author": "Martin Dráb",
