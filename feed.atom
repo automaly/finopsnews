@@ -2,10 +2,162 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://automaly.github.io/finopsnews/index.html</id>
     <title>Dynamics 365 Finance &amp; Operations Feeds</title>
-    <updated>2026-12-20T02:58:16.037Z</updated>
+    <updated>2026-12-21T03:18:08.158Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://automaly.github.io/finopsnews/index.html"/>
     <link rel="self" href="https://automaly.github.io/finopsnews/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[International Vendor Payments in Business Central: 2026 Guide]]></title>
+        <id>https://erpsoftwareblog.com/?p=160644</id>
+        <link href="https://erpsoftwareblog.com/2026/12/international-vendor-payments-in-business-central-2026-guide/"/>
+        <updated>2026-12-20T21:00:33.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+Do you make international vendor payments in Business Central? With Xe Global Business Payments, accounts payable teams can pay international vendors directly in Microsoft Dynamics 365 Business Central or Dynamics...
+The post International Vendor Payments in Business Central: 2026 Guide appeared first on ERP Software Blog.
+ASPIRE22 Aims to Provide Roadmap, Resources for Digital Journey
+Start Collecting Sales Tax In Under 5 minutes in Dynamics 365 Business Central
+Case Study: Embracing ClickLearn as a corporate Dynamics 365 training platform]]></summary>
+        <author>
+            <name>Xe</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The True Cost of Staying on Dynamics NAV vs. Business Central]]></title>
+        <id>https://erpsoftwareblog.com/?p=160663</id>
+        <link href="https://erpsoftwareblog.com/2026/12/the-true-cost-of-staying-on-dynamics-nav-vs-business-central/"/>
+        <updated>2026-12-20T21:00:29.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+For businesses still running Microsoft Dynamics NAV, the decision to upgrade to Dynamics 365 Business Central often comes down to a familiar question: If the system still works, why change...
+The post The True Cost of Staying on Dynamics NAV vs. Business Central appeared first on ERP Software Blog.
+5 Steps to a Successful Implementation of Your New Accounting System
+Microsoft Dynamics 365 Business Central: Advanced Reporting and Budgeting
+Dynamics 365 Business Central Webinar - The New Dynamics NAV]]></summary>
+        <author>
+            <name>Western Computer</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How Do You Set Up Budgeting in Dynamics 365 Finance?]]></title>
+        <id>https://erpsoftwareblog.com/?p=160854</id>
+        <link href="https://erpsoftwareblog.com/2026/12/how-do-you-set-up-budgeting-in-dynamics-365-finance/"/>
+        <updated>2026-12-20T21:00:26.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+Setting up budgeting in Microsoft Dynamics 365 Finance means defining the financial dimensions you want to budget against, setting budgeting parameters for fiscal periods and allocation rules, creating budget models...
+The post How Do You Set Up Budgeting in Dynamics 365 Finance? appeared first on ERP Software Blog.
+How Machine Learning is Transforming Accounts Payable
+What You Need to Know About the E-invoice Exchange Market Pilot
+Bank Foreign Currency Revaluation Process in Dynamics 365 Finance]]></summary>
+        <author>
+            <name>Pharos Solutions, Inc.</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Chamber of Commerce Financial Reporting in Dynamics 365 BC]]></title>
+        <id>https://erpsoftwareblog.com/?p=160757</id>
+        <link href="https://erpsoftwareblog.com/2026/12/chamber-of-commerce-financial-reporting-in-dynamics-365-bc/"/>
+        <updated>2026-12-20T21:00:23.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+Microsoft Dynamics 365 Business Central helps chambers of commerce track revenue, expenses, and cash flow in real time, giving leadership the financial information needed to make decisions between monthly reporting...
+The post Chamber of Commerce Financial Reporting in Dynamics 365 BC appeared first on ERP Software Blog.
+DYNAMICS 365 BUSINESS CENTRAL VS NAV: WHAT’S THE DIFFERENCE?
+Transform your retail business with point of sale software
+Microsoft Dynamics 365 Business Central ERP Implementation: Ask Yourself ‘Which Features Do I Really Need?’]]></summary>
+        <author>
+            <name>OmniVue</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What Business Central Data Does Inventory Planning Need?]]></title>
+        <id>https://erpsoftwareblog.com/?p=160436</id>
+        <link href="https://erpsoftwareblog.com/2026/12/what-business-central-data-does-inventory-planning-need/"/>
+        <updated>2026-12-20T21:00:21.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+Microsoft Dynamics 365 Business Central provides a central system for managing sales, purchasing, inventory, and financial operations. But along with accurate operational data, you need reliable, dedicated tools for effective...
+The post What Business Central Data Does Inventory Planning Need? appeared first on ERP Software Blog.
+Warehouse Insight Now Available for Dynamics 365 Business Central
+Optimize your Distribution Process with Advanced Warehouse Management System
+There ain't no thing as a free WMS? Think again.]]></summary>
+        <author>
+            <name>Netstock</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Replace Legacy Document Software in Dynamics 365]]></title>
+        <id>https://erpsoftwareblog.com/?p=160818</id>
+        <link href="https://erpsoftwareblog.com/2026/12/how-to-replace-legacy-document-software-in-dynamics-365/"/>
+        <updated>2026-12-20T21:00:16.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+If your business relies on aging software to generate invoices, packing lists, or purchase orders from Microsoft Dynamics 365, the best time to replace it is while it still works....
+The post How to Replace Legacy Document Software in Dynamics 365 appeared first on ERP Software Blog.
+What’s evolving in the car rental industry? Think diverse offerings and mobility
+Innovations in equipment lifecycle management (ELM) for rental and services industries
+Move with equipment-driven market trends easily with DynaRent for Microsoft Dynamics 365]]></summary>
+        <author>
+            <name>Eclipse Corporation</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Can One Plug-in Handle Multiple API Integrations in a Model-Driven App?]]></title>
+        <id>https://365community.online/can-one-plug-in-handle-multiple-api-integrations-in-a-model-driven-app</id>
+        <link href="https://365community.online/can-one-plug-in-handle-multiple-api-integrations-in-a-model-driven-app"/>
+        <updated>2026-12-20T18:35:54.000Z</updated>
+        <summary type="html"><![CDATA[I built ReyConnect Studio to reuse one Dataverse plug-in across simple API integrations. Here’s how I configured a Contact validation rule and tested both save outcomes.]]></summary>
+        <author>
+            <name>Rehan Khan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Advent of 2026, Day 20 – T-SQL Math – Eigenvalues and eigenvectors]]></title>
+        <id>http://tomaztsql.wordpress.com/?p=11669</id>
+        <link href="https://tomaztsql.wordpress.com/2026/12/20/advent-of-2026-day-20-t-sql-math-eigenvalues-and-eigenvectors/"/>
+        <updated>2026-12-20T14:26:34.000Z</updated>
+        <summary type="html"><![CDATA[In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec 05: Greatest Common Divisor (GCD) and Least Common Multiple (LCM) in T-SQL Dec 06: Monte Carlo…
+Read more ›]]></summary>
+        <author>
+            <name>tomaztsql</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What will your IT job be tomorrow?]]></title>
+        <id>https://dynamicspedia.com/?p=20777</id>
+        <link href="https://dynamicspedia.com/2026/12/what-will-your-it-job-be-tomorrow/"/>
+        <updated>2026-12-20T13:42:37.000Z</updated>
+        <summary type="html"><![CDATA[With all possibilities today with AI, for sure almost everyone working in IT is working with it daily. Developers notice that AI writes code in seconds. Functional consultants use it to draft designs and test scripts. Besides making us more productive, AI also comes with worries. Will it take my job? I do share the […]
+The post What will your IT job be tomorrow? appeared first on Dynamicspedia.]]></summary>
+        <author>
+            <name>André Arnaud de Calavon</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Five AI adoption challenges | EmPOWER Your World]]></title>
+        <id>https://365community.online/five-ai-adoption-challenges-empower-your-world</id>
+        <link href="https://365community.online/five-ai-adoption-challenges-empower-your-world"/>
+        <updated>2026-12-20T12:05:57.000Z</updated>
+        <summary type="html"><![CDATA[CHALLENGESFive places organisations get stuck with AI.Start with the one that sounds most like this week. Each page has the symptoms, how I look at it, a short test to try, and the models and evidence behind it. Get started…]]></summary>
+        <author>
+            <name>Simon Owen</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[J01 Make AI Adoption Safe | EmPOWER Your World]]></title>
+        <id>https://365community.online/j01-make-ai-adoption-safe-empower-your-world</id>
+        <link href="https://365community.online/j01-make-ai-adoption-safe-empower-your-world"/>
+        <updated>2026-12-20T12:05:53.000Z</updated>
+        <summary type="html"><![CDATA[EmPOWER Your World · Journey J01Free · no registration needed to download 1 · The Risk Spine Look inside each question, and rate your own organisation. Follow one invented use case, Wyreld Co.'s CatalogueAgent, through all six. Under each question,…]]></summary>
+        <author>
+            <name>Simon Owen</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[From Customer Email to Dispute Decision: Building an AI-Assisted Triage Workflow with Dataverse…]]></title>
+        <id>https://365community.online/from-customer-email-to-dispute-decision-building-an-ai-assisted-triage-workflow-with-dataverse</id>
+        <link href="https://365community.online/from-customer-email-to-dispute-decision-building-an-ai-assisted-triage-workflow-with-dataverse"/>
+        <updated>2026-12-20T00:46:57.000Z</updated>
+        <summary type="html"><![CDATA[From Customer Email to Dispute Decision: Building an AI-Assisted Triage Workflow with Dataverse Prompt ColumnsLondon, UK | October, 2025Customer disputes arrive through different channels. Some customers send an email explaining an incorrect charge or asking for a refund. Others submit a complaint…]]></summary>
+        <author>
+            <name>Richa Pandit</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Advent of 2026, Day 19 – T-SQL Math – Markov Chains]]></title>
         <id>http://tomaztsql.wordpress.com/?p=11644</id>
@@ -15,6 +167,16 @@
 Read more ›]]></summary>
         <author>
             <name>tomaztsql</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ask your Azure SRE Agent where the money goes: The new FinOps plugin]]></title>
+        <id>https://365community.online/ask-your-azure-sre-agent-where-the-money-goes-the-new-finops-plugin</id>
+        <link href="https://365community.online/ask-your-azure-sre-agent-where-the-money-goes-the-new-finops-plugin"/>
+        <updated>2026-12-19T00:03:16.000Z</updated>
+        <summary type="html"><![CDATA[Your Azure SRE Agent already watches the health of your apps. With the new azure-finops plugin, it can also watch what they cost. You install the plugin, type one sentence in chat, and the agent builds a cost dashboard for…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
         </author>
     </entry>
     <entry>
@@ -43,6 +205,16 @@ How can Microsoft Dynamics track more Financial Data in the Cloud in 2018?]]></s
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[GPT-Live-1.2 in Microsoft Foundry: Smarter, More Steerable Real-Time Voice]]></title>
+        <id>https://365community.online/gpt-live-1-2-in-microsoft-foundry-smarter-more-steerable-real-time-voice</id>
+        <link href="https://365community.online/gpt-live-1-2-in-microsoft-foundry-smarter-more-steerable-real-time-voice"/>
+        <updated>2026-12-18T21:17:21.000Z</updated>
+        <summary type="html"><![CDATA[Today, OpenAI GPT-Live-1.2 is available in Microsoft Foundry, joining GPT-Live-1.1, which became available in Foundry last week. The newest Azure OpenAI full-duplex voice model is built to be smarter and more natural-sounding than earlier GPT-Live models, with native live video…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Quality control bin vs separate location: 4 ways to quarantine inventory in Business Central]]></title>
         <id>https://erpsoftwareblog.com/?p=160693</id>
         <link href="https://erpsoftwareblog.com/2026/12/quarantine-inventory-business-central/"/>
@@ -55,6 +227,36 @@ Optimize your Distribution Process with Advanced Warehouse Management System
 How to Choose a Mobile Computer to use with Business Central]]></summary>
         <author>
             <name>Insight Works</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Announcing availability of Muse models from Meta in Microsoft Foundry]]></title>
+        <id>https://365community.online/announcing-availability-of-muse-models-from-meta-in-microsoft-foundry</id>
+        <link href="https://365community.online/announcing-availability-of-muse-models-from-meta-in-microsoft-foundry"/>
+        <updated>2026-12-18T20:03:44.000Z</updated>
+        <summary type="html"><![CDATA[Today we're announcing the public preview  availability of three models from Meta Superintelligence Labs in Microsoft Foundry: Muse Wonder, Muse Spark 1.3 and Muse Ember 1.1. Each one is built for a different kind of agent work. Muse Wonder is…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[mssql-python 1.19 and 1.20: native vectors, table-valued parameters, retries, and cancellation]]></title>
+        <id>https://365community.online/mssql-python-1-19-and-1-20-native-vectors-table-valued-parameters-retries-and-cancellation</id>
+        <link href="https://365community.online/mssql-python-1-19-and-1-20-native-vectors-table-valued-parameters-retries-and-cancellation"/>
+        <updated>2026-12-18T20:00:00.000Z</updated>
+        <summary type="html"><![CDATA[This post covers two releases. mssql-python 1.19.0 shipped at the end of November, the week of the US Thanksgiving holiday, and we didn't write it up at the time. 1.20.0 is out now. Together they add native vector support, table-valued…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Azure SQL Data Sync Alternatives and How to Choose]]></title>
+        <id>https://365community.online/azure-sql-data-sync-alternatives-and-how-to-choose</id>
+        <link href="https://365community.online/azure-sql-data-sync-alternatives-and-how-to-choose"/>
+        <updated>2026-12-18T19:37:20.000Z</updated>
+        <summary type="html"><![CDATA[Azure SQL Data Sync retires on 30 September 2027. If you still use it today, it is time to plan for an alternative. This post first explains what Data Sync was doing for you, then walks through five options. For…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
         </author>
     </entry>
     <entry>
@@ -113254,140 +113456,6 @@ static void findAllTablesWithRelations(TableId _tableId, FieldId _fieldId)
 Read more ›]]></summary>
         <author>
             <name>tomaztsql</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Just How 8 Points Will Definitely Change The Method You Approach Home Goods Present Cards]]></title>
-        <id>https://365community.online/just-how-8-points-will-definitely-change-the-method-you-approach-home-goods-present-cards</id>
-        <link href="https://365community.online/just-how-8-points-will-definitely-change-the-method-you-approach-home-goods-present-cards"/>
-        <updated>2024-12-21T12:56:22.000Z</updated>
-        <summary type="html"><![CDATA[Locate the excellent gift for any kind of event. Discover unpredicted finds– coming from decoration as well as furniture to cookware as well as bedding. Redeem online, in-store or load to Apple Purse. Terms administer. Offer the gift that renders along with a HomeGoods eGift card. It is actually the quickest, best way to reveal […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What Performs a Supporter Carry out?]]></title>
-        <id>https://365community.online/what-performs-a-supporter-carry-out</id>
-        <link href="https://365community.online/what-performs-a-supporter-carry-out"/>
-        <updated>2024-12-21T08:33:23.000Z</updated>
-        <summary type="html"><![CDATA[Supporter are actually little French nuts birthday cakes created with browned butter (beurre noisette) and also egg whites. They are really basic to produce as well as the outcome is actually a tasty fragile, damp and also nutty pie. The bankroller got its title coming from the condition– it is traditionally cooked in oblong mold […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Reflecting on 2024: A Memorable Year for Maplytics]]></title>
-        <id>https://365community.online/reflecting-on-2024-a-memorable-year-for-maplytics</id>
-        <link href="https://365community.online/reflecting-on-2024-a-memorable-year-for-maplytics"/>
-        <updated>2024-12-21T06:24:38.000Z</updated>
-        <summary type="html"><![CDATA[As 2024 comes to a close, it’s time to look back at the remarkable achievements and milestones that shaped this year for Maplytics, the certified geolocation solution for Dynamics 365. From exciting feature releases to enriching webinars and international conferences, Maplytics has consistently advanced innovation and community engagement. Let’s revisit the standout moments of 2024. […]]]></summary>
-        <author>
-            <name>Inogic</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Navigating Global Supply Chain Disruptions with Dynamics 365]]></title>
-        <id>https://erpsoftwareblog.com/?p=122230</id>
-        <link href="https://erpsoftwareblog.com/2024/12/navigating-global-supply-chain-disruptions-with-dynamics-365/"/>
-        <updated>2024-12-21T06:02:27.000Z</updated>
-        <summary type="html"><![CDATA[xxx
-In today’s volatile market, businesses across the globe have been grappling with unprecedented supply chain disruptions. These challenges have been driven by various factors, including natural disasters, geopolitical tensions, and […]
-The post Navigating Global Supply Chain Disruptions with Dynamics 365 appeared first on ERP Software Blog.
-Register Now for JourneyTEAM’s 2021 Business Technology Summit
-How Cloud ERP Helps Build Strong Supply Chains
-You need to know about the emerging trend: Transportation as a Service]]></summary>
-        <author>
-            <name>Dynamics Square AU</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Moment Is Actually Ending! Think About These 7 Ways To Adjustment Your Painting Solutions]]></title>
-        <id>https://365community.online/the-moment-is-actually-ending-think-about-these-7-ways-to-adjustment-your-painting-solutions</id>
-        <link href="https://365community.online/the-moment-is-actually-ending-think-about-these-7-ways-to-adjustment-your-painting-solutions"/>
-        <updated>2024-12-21T05:43:38.000Z</updated>
-        <summary type="html"><![CDATA[Painting is a kind of visual art that involves using pigments on canvas, paper, lumber, wall surfaces, as well as other areas. It may be representational or abstract. Painters prepare areas by cleaning, fining sand, and priming prior to painting. They likewise mix paints to achieve desired shades as well as surfaces. They observe venture […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Future of Real Property: Exactly How Modern Technology is actually Defining the Part of Realty Agents]]></title>
-        <id>https://365community.online/the-future-of-real-property-exactly-how-modern-technology-is-actually-defining-the-part-of-realty-agents</id>
-        <link href="https://365community.online/the-future-of-real-property-exactly-how-modern-technology-is-actually-defining-the-part-of-realty-agents"/>
-        <updated>2024-12-20T23:36:23.000Z</updated>
-        <summary type="html"><![CDATA[The realty business has experienced considerable modifications over recent many years, and also modern technology continues to revolutionize exactly how brokers work and also exactly how clients engage along with the market place. Advances in innovation are actually changing every little thing from residential or commercial property searches to virtual scenic tours, bring in the […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Using Sequences in Dynamics 365 Sales]]></title>
-        <id>https://www.encorebusiness.com/?p=66746</id>
-        <link href="https://www.encorebusiness.com/blog/sales-sequences-d365/"/>
-        <updated>2024-12-20T19:04:52.000Z</updated>
-        <summary type="html"><![CDATA[Using Sequences in Dynamics 365 Sales
-Sequences are a powerful Sales Insights feature in Dynamics 365 Sales, enabling sales managers and their teams to automate outreach activities like sending email, scheduling tasks, making phone calls, etc. While the basics of the Sequence tools are very easy to use, there are also some advanced options like conditional that require more effort to...
-Read Next: 18 Warning Signs Your Business Need the Cloud
-This post first appeared first on Encore Business Solutions.]]></summary>
-        <author>
-            <name>Erika Colson</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Wagering Awards: 10 Reasons That They Don’t Work & What You Can possibly do Regarding It]]></title>
-        <id>https://365community.online/wagering-awards-10-reasons-that-they-dont-work-what-you-can-possibly-do-regarding-it</id>
-        <link href="https://365community.online/wagering-awards-10-reasons-that-they-dont-work-what-you-can-possibly-do-regarding-it"/>
-        <updated>2024-12-20T18:59:56.000Z</updated>
-        <summary type="html"><![CDATA[Wagering is actually a form of enjoyment, however it can easily end up being troublesome when a person invests more loan than they can pay for to shed. If you understand somebody who possesses a problem, look for indications that feature being located regarding betting to loved ones, selling possessions, or even skipping costs. It […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Advent of 2024, Day 20 – Microsoft Azure AI – Models and endpoints in Azure AI Foundry]]></title>
-        <id>http://tomaztsql.wordpress.com/?p=10411</id>
-        <link href="https://tomaztsql.wordpress.com/2024/12/20/advent-of-2024-day-20-microsoft-azure-ai-models-and-endpoints-in-azure-ai-foundry/"/>
-        <updated>2024-12-20T17:45:00.000Z</updated>
-        <summary type="html"><![CDATA[In this Microsoft Azure AI series: Models from the model catalog can be deployed using programming languages or using the Foundry studio. Model deployment has two types: Deploy from the base model or deploy from the fine-tuned model. The difference…
-Read more ›]]></summary>
-        <author>
-            <name>tomaztsql</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Learn to create three types of low-code Power BI & Microsoft Fabric Extensions with Power Apps – YouTube]]></title>
-        <id>https://365community.online/learn-to-create-three-types-of-low-code-power-bi-microsoft-fabric-extensions-with-power-apps-youtube</id>
-        <link href="https://365community.online/learn-to-create-three-types-of-low-code-power-bi-microsoft-fabric-extensions-with-power-apps-youtube"/>
-        <updated>2024-12-20T17:35:27.000Z</updated>
-        <summary type="html"><![CDATA[Jon Voge presents With Power Apps we can build custom low-code extensions in Power BI and Microsoft Fabric, making the report experience more interactive for the user. This session will show you the entire journey from A to Z, of creating three different Power Apps extensions to be embedded in Power BI reports, as well […]]]></summary>
-        <author>
-            <name>Scottish Summit</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Dynamics ERP User Training : Best Practices]]></title>
-        <id>https://erpsoftwareblog.com/?p=121854</id>
-        <link href="https://erpsoftwareblog.com/2024/12/dynamics-erp-user-training-best-practices/"/>
-        <updated>2024-12-20T16:21:53.000Z</updated>
-        <summary type="html"><![CDATA[xxx
-Could you improve your company's training program for your Microsoft Dynamics ERP users? You can unlock your team's full potential with training strategies that enhance efficiency and productivity in  Dynamics […]
-The post  Dynamics ERP User Training : Best Practices appeared first on ERP Software Blog.
-Fireworks and Marching Bands at Summit 2016. Really.
-A Wake-up Call - A Game Changer Is on the Way
-Hosting Microsoft Dynamics in the Cloud - evaluating IaaS, PaaS and SaaS]]></summary>
-        <author>
-            <name>Pharos Solutions, Inc.</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[New Functionality In Microsoft Power Automate 2024 Wave 2: Use Your Voice To Interact With Copilot]]></title>
-        <id>https://365community.online/new-functionality-in-microsoft-power-automate-2024-wave-2-use-your-voice-to-interact-with-copilot</id>
-        <link href="https://365community.online/new-functionality-in-microsoft-power-automate-2024-wave-2-use-your-voice-to-interact-with-copilot"/>
-        <updated>2024-12-20T15:00:54.000Z</updated>
-        <summary type="html"><![CDATA[This post is part of the New Functionality In Microsoft Power Automate 2024 Wave 2 series in which I am taking a look at the new functionality introduced in Microsoft Power Automate 2024 Wave 2. The 15th of the new functionality in the Desktop flows section is use your voice to interact with Copilot. The […]]]></summary>
-        <author>
-            <name>Ian Grieve</name>
         </author>
     </entry>
     <entry>
