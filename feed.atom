@@ -2,10 +2,136 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://automaly.github.io/finopsnews/index.html</id>
     <title>Dynamics 365 Finance &amp; Operations Feeds</title>
-    <updated>2026-12-21T03:18:08.158Z</updated>
+    <updated>2026-12-22T04:57:58.321Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://automaly.github.io/finopsnews/index.html"/>
     <link rel="self" href="https://automaly.github.io/finopsnews/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Insight Works releases Quality Management Upgrade PowerTool on Microsoft Marketplace]]></title>
+        <id>https://erpsoftwareblog.com/?p=160701</id>
+        <link href="https://erpsoftwareblog.com/2026/12/quality-management-upgrade-powertool-microsoft-marketplace/"/>
+        <updated>2026-12-21T21:00:53.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+Insight Works releases Quality Management Upgrade PowerTool, a free Business Central app that migrates Quality Management setup and inspections to Quality Inspector, inside the same company.
+The post Insight Works releases Quality Management Upgrade PowerTool on Microsoft Marketplace appeared first on ERP Software Blog.
+Warehouse Insight Now Available for Dynamics 365 Business Central
+Optimize your Distribution Process with Advanced Warehouse Management System
+How to Choose a Mobile Computer to use with Business Central]]></summary>
+        <author>
+            <name>Insight Works</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Freeing Up Disk Space on Your D365 FinOps UDE Dev Machine]]></title>
+        <id>http://shashidotnet.wordpress.com/?p=1032</id>
+        <link href="https://shashidotnet.wordpress.com/2026/12/22/freeing-up-disk-space-on-your-d365-finops-ude-dev-machine/"/>
+        <updated>2026-12-21T20:51:02.000Z</updated>
+        <summary type="html"><![CDATA[If you’re doing Dynamics 365 FinOps UDE development locally, %LOCALAPPDATA%\Microsoft\Dynamics365 can quietly eat 100+ GB with old application versions, orphaned XRef LocalDB databases, stale RuntimeSymLinks junctions, and logs. We put together a lightweight local Web UI + PowerShell tool (Citrus D365 UDE Storage Manager) that analyzes what’s actually safe to clean up—handling shared app versions, … Continue reading Freeing Up Disk Space on Your D365 FinOps UDE Dev Machine →]]></summary>
+        <author>
+            <name>Shashi Sadasivan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Advent of 2026, Day 21 – T-SQL Math – Principal Component Analysis]]></title>
+        <id>http://tomaztsql.wordpress.com/?p=11692</id>
+        <link href="https://tomaztsql.wordpress.com/2026/12/21/advent-of-2026-day-21-t-sql-math-principal-component-analysis/"/>
+        <updated>2026-12-21T18:26:00.000Z</updated>
+        <summary type="html"><![CDATA[In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec 05: Greatest Common Divisor (GCD) and Least Common Multiple (LCM) in T-SQL Dec 06: Monte Carlo…
+Read more ›]]></summary>
+        <author>
+            <name>tomaztsql</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Prepare to Move - Dynamics GP to Business Central]]></title>
+        <id>https://erpsoftwareblog.com/?p=159335</id>
+        <link href="https://erpsoftwareblog.com/2026/12/prepare-to-move-dynamics-gp-to-business-central/"/>
+        <updated>2026-12-21T17:00:19.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+Author: Admin One, Implementation Specialists / Prepare to Move – Dynamics GP to Business Central // Considering an ERP System Upgrade to Business Central? Explore the essential steps for transitioning...
+The post Prepare to Move - Dynamics GP to Business Central appeared first on ERP Software Blog.
+How to Reduce Microsoft Licensing Costs
+When Business Central Customization Makes Sense
+5 Steps to a Successful Implementation of Your New Accounting System]]></summary>
+        <author>
+            <name>Leah Breuer</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Introducing STAEDEAN Equipment Rental IQ: Rental Intelligence]]></title>
+        <id>https://erpsoftwareblog.com/?p=160926</id>
+        <link href="https://erpsoftwareblog.com/2026/12/introducing-staedean-equipment-rental-iq/"/>
+        <updated>2026-12-21T16:51:53.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+STAEDEAN introduces Equipment Rental IQ, a rental intelligence platform built on Microsoft Azure and Microsoft Fabric that brings together data from across rental operations to support better decisions on equipment...
+The post Introducing STAEDEAN Equipment Rental IQ: Rental Intelligence appeared first on ERP Software Blog.
+5 Early Warning Signs Your D365 ERP Testing Might Be in Trouble
+Top Five Ways Sycor.Rental Leverages AI and Dynamics 365 for Superior ROI in Equipment Rental
+Top Ten Ways Microsoft D365 ERP Empowers Rental Leaders]]></summary>
+        <author>
+            <name>STAEDEAN</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Custom vs Prebuilt Ecommerce Integration for Dynamics 365 F&SCM]]></title>
+        <id>https://erpsoftwareblog.com/?p=160829</id>
+        <link href="https://erpsoftwareblog.com/2026/12/custom-vs-prebuilt-ecommerce-integration-for-dynamics-365-fscm/"/>
+        <updated>2026-12-21T15:21:37.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+The Znode Commerce Connector helps businesses running Microsoft Dynamics 365 Finance and Supply Chain Management (F&SCM) keep their B2B ecommerce operations aligned with their ERP as business requirements change. It...
+The post Custom vs Prebuilt Ecommerce Integration for Dynamics 365 F&SCM appeared first on ERP Software Blog.
+How to Simplify B2B Ecommerce Integration with Dynamics 365 Finance and Supply Chain Management
+The Benefits of Single-Stack E-Commerce for Dynamics ERPs
+Food and Beverage Industry: 3 Reasons to Embrace E-Commerce]]></summary>
+        <author>
+            <name>Znode</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PO Automation for Microsoft Dynamics 365 Without Supplier Portals: A Tier-Based Approach]]></title>
+        <id>https://erpsoftwareblog.com/?p=160921</id>
+        <link href="https://erpsoftwareblog.com/2026/12/po-automation-for-microsoft-dynamics-365-without-supplier-portals-a-tier-based-approach/"/>
+        <updated>2026-12-21T14:13:01.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+If you've ever tried to pull supplier OTIF metrics out of Dynamics 365 without custom Power BI reports or hiring a BI consultant, you know the pain. The data is...
+The post PO Automation for Microsoft Dynamics 365 Without Supplier Portals: A Tier-Based Approach appeared first on ERP Software Blog.
+Mekorma Payment Hub v0.9: New Features for Business Central
+Responsible AP Automation: Empowering Teams, Not Replacing Them
+5 Early Warning Signs Your D365 ERP Testing Might Be in Trouble]]></summary>
+        <author>
+            <name>Leverage AI</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Skills over MCP: shipping agent know-how with your tools.]]></title>
+        <id>https://365community.online/skills-over-mcp-shipping-agent-know-how-with-your-tools</id>
+        <link href="https://365community.online/skills-over-mcp-shipping-agent-know-how-with-your-tools"/>
+        <updated>2026-12-21T13:43:34.000Z</updated>
+        <summary type="html"><![CDATA[Model Context Protocol (MCP) is good at telling an agent what it can do. Tools have names, schemas and descriptions. … More]]></summary>
+        <author>
+            <name>Stefano Demiliani</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Copilot Studio | Your Agent’s Model Has an Expiry Date]]></title>
+        <id>https://365community.online/copilot-studio-your-agents-model-has-an-expiry-date</id>
+        <link href="https://365community.online/copilot-studio-your-agents-model-has-an-expiry-date"/>
+        <updated>2026-12-21T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[On February 15, 2027, four of the models you can pick for a Copilot Studio agent stop being available. A fifth goes two weeks earlier, on February 1. If you built an agent in August and have not thought about…]]></summary>
+        <author>
+            <name>Mariano Gomez</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Copilots & Agents for BC #7: Where’s My Next Session?]]></title>
+        <id>https://365community.online/copilots-agents-for-bc-7-wheres-my-next-session</id>
+        <link href="https://365community.online/copilots-agents-for-bc-7-wheres-my-next-session"/>
+        <updated>2026-12-21T08:08:35.000Z</updated>
+        <summary type="html"><![CDATA[Publishing Business Central APIs through the standard MCP server to build an AI agent for conference attendees.]]></summary>
+        <author>
+            <name>jarmesto</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[International Vendor Payments in Business Central: 2026 Guide]]></title>
         <id>https://erpsoftwareblog.com/?p=160644</id>
@@ -113326,133 +113452,6 @@ World Vision Selects Dynamics ERP for eProcurement and Global Supply Chain Manag
         <link href="https://tomaztsql.wordpress.com/2024/12/22/advent-of-2024-day-22-microsoft-azure-ai-prompt-flow-using-vs-code-and-python/"/>
         <updated>2024-12-22T16:59:48.000Z</updated>
         <summary type="html"><![CDATA[In this Microsoft Azure AI series: Prompt Flow is particularly beneficial for organisations leveraging AI to streamline operations, enhance customer experiences, and innovate in digital transformation projects. Why Use Prompt Flow? With Python you can start using prompt flow by…
-Read more ›]]></summary>
-        <author>
-            <name>tomaztsql</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[My Lifestyle, My Task, My Career: Exactly How 5 Simple Trip Guide Aided Me Be Successful]]></title>
-        <id>https://365community.online/my-lifestyle-my-task-my-career-exactly-how-5-simple-trip-guide-aided-me-be-successful</id>
-        <link href="https://365community.online/my-lifestyle-my-task-my-career-exactly-how-5-simple-trip-guide-aided-me-be-successful"/>
-        <updated>2024-12-22T14:51:09.000Z</updated>
-        <summary type="html"><![CDATA[Travel resources are actually valuable resources of details for folks intending an excursion. Many resources deliver thorough expense estimates for accommodations, transportation, meals, and also tourist attractions. Some resources likewise give recommendations for sparing money on travel. A traveling quick guide may be aesthetically appealing by using charts and also charts to break up the… […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Stairway Lifts Empower Seniors to Remain In Their Residences]]></title>
-        <id>https://365community.online/stairway-lifts-empower-seniors-to-remain-in-their-residences</id>
-        <link href="https://365community.online/stairway-lifts-empower-seniors-to-remain-in-their-residences"/>
-        <updated>2024-12-22T14:48:00.000Z</updated>
-        <summary type="html"><![CDATA[Staircase assists encourage seniors to remain in their homes, keeping self-worth and also independence. They enable them to connect with preferred analysis locations as well as household celebrations upstairs, as well as reduce the need for health professional support with backwards and forwards vacations. Whether because of joint inflammation, various sclerosis or even spinal cord […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Amount Of Time Is Actually Ending! Deal with These 6 Ways To Improvement Your Take Flight Angling Manual Service]]></title>
-        <id>https://365community.online/the-amount-of-time-is-actually-ending-deal-with-these-6-ways-to-improvement-your-take-flight-angling-manual-service</id>
-        <link href="https://365community.online/the-amount-of-time-is-actually-ending-deal-with-these-6-ways-to-improvement-your-take-flight-angling-manual-service"/>
-        <updated>2024-12-22T12:07:15.000Z</updated>
-        <summary type="html"><![CDATA[Among the very best factors to work with a resource is actually to know brand-new water. Even though the fishery knows, lots of fishermens are actually astounded at just how much they can easily get coming from a time (or perhaps half-day) with a good guide. All manuals find on their own as teachers. Alleviate […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How a Realty Broker Can Be a Prized Possession Source]]></title>
-        <id>https://365community.online/how-a-realty-broker-can-be-a-prized-possession-source</id>
-        <link href="https://365community.online/how-a-realty-broker-can-be-a-prized-possession-source"/>
-        <updated>2024-12-22T08:14:17.000Z</updated>
-        <summary type="html"><![CDATA[A real property broker may be a valuable source during a home investment or purchase. They can assist clients prepared realistic assumptions as well as navigate the intricate method. The majority of states require real estate brokers to become certified. Prior to employing an agent, inspect their certificate condition and also see to it they […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Exploring Data Visualization Capabilities in Power BI]]></title>
-        <id>https://erpsoftwareblog.com/?p=122488</id>
-        <link href="https://erpsoftwareblog.com/2024/12/exploring-data-visualization-capabilities-in-power-bi/"/>
-        <updated>2024-12-22T06:13:34.000Z</updated>
-        <summary type="html"><![CDATA[xxx
-Data visualization has become an indispensable tool for businesses aiming to interpret complex datasets and drive informed decisions. According to a study by Markets and Markets, the global Data Visualization […]
-The post Exploring Data Visualization Capabilities in Power BI  appeared first on ERP Software Blog.
-Better Information = Stronger Company in Tough Economy
-Hassle Free Upgrades with Dynamics GP Resellers!
-With Microsoft Dynamics GP, you really can have it all! Here's how...]]></summary>
-        <author>
-            <name>Dynamics Square USA</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Log Cabin Builders Awards: 5 Reasons They Do Not Work & What You Can possibly do Concerning It]]></title>
-        <id>https://365community.online/log-cabin-builders-awards-5-reasons-they-do-not-work-what-you-can-possibly-do-concerning-it</id>
-        <link href="https://365community.online/log-cabin-builders-awards-5-reasons-they-do-not-work-what-you-can-possibly-do-concerning-it"/>
-        <updated>2024-12-22T03:16:59.000Z</updated>
-        <summary type="html"><![CDATA[Log cabin home builders use a range of construction approaches to make one-of-a-kind and operational homes. They are commonly offered as kits, which streamline conventional building methods as well as entice new residents that focus on quality workmanship. They also make use of specialized corner-notching methods, including saddle and also dovetail, to make sure that […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Exactly How a Company Development Business May Aid You Grow Your Business]]></title>
-        <id>https://365community.online/exactly-how-a-company-development-business-may-aid-you-grow-your-business</id>
-        <link href="https://365community.online/exactly-how-a-company-development-business-may-aid-you-grow-your-business"/>
-        <updated>2024-12-21T23:44:29.000Z</updated>
-        <summary type="html"><![CDATA[An organization progression firm may aid you grow your service by means of techniques like enhancing operations, extending your item offerings, and creating a powerful sales and advertising program. They can also link you along with the best financiers and loan providers. BDCs are closed-end different mutual fund that make it possible for retail real […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Find all tables with relations to a given field]]></title>
-        <id>https://alexvoy.blogspot.com/2024/12/find-all-tables-with-relations-to-given.html</id>
-        <link href="https://alexvoy.blogspot.com/2024/12/find-all-tables-with-relations-to-given.html"/>
-        <updated>2024-12-21T20:05:00.003Z</updated>
-        <summary type="html"><![CDATA[Sometimes we need to know which tables are related to a given table on a given field.
-
-
-
-
-Unfortunately, none of AI generative tools I tried was able to provide me with a working code. So, I wrote this code manually based on Microsoft doc and some articles.
-
-static void findAllTablesWithRelations(TableId _tableId, FieldId _fieldId)
-    {
-        Dictionary      dict = new Dictionary();
-        DictTable       dictTable;
-        DictRelation    dictRelation;
-        TableId         tableId;
-        int             i, j;
-        int             linesCnt;
-        int             relationLine;
-        int             c;
-        int             numOfTables = dict.tableCnt();
-        boolean         relationFound;
-
-        // Loop through all tables in the system
-        for (j=1 ; j<= numOfTabl…]]></summary>
-        <author>
-            <name>Adventures in Axapta world</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Recognizing These 9 Tricks Will Certainly Make Your Electrical Contractor Appear Remarkable]]></title>
-        <id>https://365community.online/recognizing-these-9-tricks-will-certainly-make-your-electrical-contractor-appear-remarkable</id>
-        <link href="https://365community.online/recognizing-these-9-tricks-will-certainly-make-your-electrical-contractor-appear-remarkable"/>
-        <updated>2024-12-21T19:27:07.000Z</updated>
-        <summary type="html"><![CDATA[Electricians collaborate with a variety of devices and equipment. They should translate blueprints as well as meticulously follow power codes and also security methods. They additionally work together with various other professionals on building and construction internet sites. Many electricians acquire instruction coming from a profession school or apprenticeship system. A lot of instruction… Continue […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Advent of 2024, Day 21 – Microsoft Azure AI – Prompt flow in Azure AI Foundry]]></title>
-        <id>http://tomaztsql.wordpress.com/?p=10430</id>
-        <link href="https://tomaztsql.wordpress.com/2024/12/21/advent-of-2024-day-21-microsoft-azure-ai-prompt-flow-in-azure-ai-foundry/"/>
-        <updated>2024-12-21T18:12:49.000Z</updated>
-        <summary type="html"><![CDATA[In this Microsoft Azure AI series: Prompt flow in Azure AI Foundry is development tool for designing the flows (streamlines) for the complete end-to-end development cycle of LLM’s AI application. You can create, iterate, test, orchestrate, debug, and monitor your…
 Read more ›]]></summary>
         <author>
             <name>tomaztsql</name>
