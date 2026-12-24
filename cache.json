@@ -628,6 +628,16 @@
       "siteUrl": "https://tomaztsql.wordpress.com",
       "articles": [
         {
+          "id": "http://tomaztsql.wordpress.com/?p=11731",
+          "author": "tomaztsql",
+          "description": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec 05: Greatest Common Divisor (GCD) and Least Common Multiple (LCM) in T-SQL Dec 06: Monte Carlo…\nRead more ›",
+          "link": "https://tomaztsql.wordpress.com/2026/12/23/advent-of-2026-day-23-t-sql-math-logistic-regression/",
+          "publishedOn": "2026-12-23T20:20:42.000Z",
+          "wordCount": 5753,
+          "title": "Advent of 2026, Day 23 – T-SQL Math – Logistic regression",
+          "imageUrl": "https://tomaztsql.wordpress.com/wp-content/uploads/2026/12/image-27.png"
+        },
+        {
           "id": "http://tomaztsql.wordpress.com/?p=11710",
           "author": "tomaztsql",
           "description": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec 05: Greatest Common Divisor (GCD) and Least Common Multiple (LCM) in T-SQL Dec 06: Monte Carlo…\nRead more ›",
@@ -1276,16 +1286,6 @@
           "wordCount": 4671,
           "title": "Advent of 2024, Day 24 – Microsoft Azure AI – Evaluation in Azure AI Foundry",
           "imageUrl": "https://tomaztsql.wordpress.com/wp-content/uploads/2024/12/image-71.png"
-        },
-        {
-          "id": "http://tomaztsql.wordpress.com/?p=10463",
-          "author": "tomaztsql",
-          "description": "In this Microsoft Azure AI series: Tracing is a powerful tool that offers developers an in-depth understanding of the execution process of their generative AI applications. Though still in preview (in the time of writing this post), It provides a…\nRead more ›",
-          "link": "https://tomaztsql.wordpress.com/2024/12/23/advent-of-2024-day-23-microsoft-azure-ai-tracing-in-azure-ai-foundry/",
-          "publishedOn": "2024-12-23T19:04:56.000Z",
-          "wordCount": 4902,
-          "title": "Advent of 2024, Day 23 – Microsoft Azure AI – Tracing in Azure AI Foundry",
-          "imageUrl": "https://tomaztsql.wordpress.com/wp-content/uploads/2024/12/image-65.png"
         }
       ]
     },
@@ -1311,6 +1311,46 @@
       "feedUrl": "https://erpsoftwareblog.com/feed/",
       "siteUrl": "https://erpsoftwareblog.com/",
       "articles": [
+        {
+          "id": "https://erpsoftwareblog.com/?p=161012",
+          "author": "Dynamic Budgets",
+          "description": "xxx\nThe hidden costs of manual budgeting for Microsoft Dynamics GP, Dynamics 365 Business Central, and other ERP users. Your ERP Has Evolved. Has Your Budgeting Process? You've invested in an...\nThe post Your ERP Has the Data. Why Is Budgeting Still Stuck in Excel? appeared first on ERP Software Blog.\nThe Important Business Function Your ERP System CAN'T Do\nBeyond the Annual Budget: How Better Forecasting Helps Non-Profits Grow With Confidence\nHow to Seamlessly Transfer Data from Excel to Microsoft Dynamics GP",
+          "link": "https://erpsoftwareblog.com/2026/12/your-erp-has-the-data-why-is-budgeting-still-stuck-in-excel/",
+          "publishedOn": "2026-12-23T18:27:12.000Z",
+          "wordCount": 11795,
+          "title": "Your ERP Has the Data. Why Is Budgeting Still Stuck in Excel?",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/DynBud-Vertical_white-surround-1.jpg"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=161076",
+          "author": "proMX Group",
+          "description": "xxx\nIf you already work with Dynamics 365 Project Operations, you might have noticed that the solution is being agentified. Instead of clicking around, users can now tell AI agents about the desired outcome, and...\nThe post Dynamics 365 Project Operations: How to drive profitable growth for project-driven businesses in 2027 appeared first on ERP Software Blog.\nThe Future of Professional Services: Why Structured Data Will Define the Next Generation of Project Management Tools\nThe add-on solutions to maximize the capabilities of Microsoft Dynamics 365 Project Operations\nMastering Project Portfolio Management",
+          "link": "https://erpsoftwareblog.com/2026/12/dynamics-365-project-operations-how-to-drive-profitable-growth-for-project-driven-businesses-in-2027/",
+          "publishedOn": "2026-12-23T14:06:22.000Z",
+          "wordCount": 10419,
+          "title": "Dynamics 365 Project Operations: How to drive profitable growth for project-driven businesses in 2027",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Designer-2026-12-23T150336.854.png"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=161058",
+          "author": "Alletec ( All e Technologies)",
+          "description": "xxx\nFor professional services firms, people are both a major operating cost and the primary source of revenue. Getting the right consultants onto the right projects at the right time directly...\nThe post Matching Demand with the Right Skills: Resource Planning for Professional Services with Dynamics 365 Project Operations appeared first on ERP Software Blog.\nTech Insider Update Features Latest ERP Enhancements to Microsoft Dynamics 365 and Full Microsoft Suite\nTech Insider Update Reviews Latest Enhancements to Microsoft Technology Stack\nJoin Us At Dynamic Communities Summit - Booth 800",
+          "link": "https://erpsoftwareblog.com/2026/12/resource-planning-for-professional-services-with-dynamics-365-project-operations/",
+          "publishedOn": "2026-12-23T08:49:15.000Z",
+          "wordCount": 10338,
+          "title": "Matching Demand with the Right Skills: Resource Planning for Professional Services with Dynamics 365 Project Operations",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Matching-skills-to-demand-with-Dynamics-365.png"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=161042",
+          "author": "Folio3 Dynamics",
+          "description": "xxx\nMicrosoft’s Dynamics GP cloud migration tools can transfer eligible master records, financial information, open transactions and selected historical data to Microsoft Dynamics 365 Business Central online. They do not automatically...\nThe post GP to Business Central Cloud Migration: What Microsoft’s Tool Moves, and What It Leaves Behind appeared first on ERP Software Blog.\nMicrosoft Dynamics 365 Business Central: Advanced Reporting and Budgeting\nMicrosoft Dynamics 365 Business Central is now available! Business without silos, actionable insights, built to evolve\nMore Than Just a Name Change: The New Microsoft Dynamics 365 Business Central",
+          "link": "https://erpsoftwareblog.com/2026/12/gp-to-business-central-cloud-migration-data/",
+          "publishedOn": "2026-12-23T07:56:31.000Z",
+          "wordCount": 10541,
+          "title": "GP to Business Central Cloud Migration: What Microsoft’s Tool Moves, and What It Leaves Behind",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/GP-to-Business-Central-Cloud-Migration_-What-Microsofts-Tool-Moves-and-What-It-Leaves-Behind-625x352.png"
+        },
         {
           "id": "https://erpsoftwareblog.com/?p=160948",
           "author": "ERP Software Blog Writer",
@@ -1880,6 +1920,16 @@
           "wordCount": 9412,
           "title": "How Do You Migrate from SYSPRO to Business Central?: Key Considerations",
           "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/businesswoman-at-screen-front-view-625x351.png"
+        },
+        {
+          "id": "https://erpsoftwareblog.com/?p=160671",
+          "author": "Paul Skurpski",
+          "description": "xxx\nExecutive Summary Both GCC and GCC High serve government workloads in Microsoft 365, but GCC High offers strict isolation tailored for defense contractors handling CUI and export-controlled data. GCC relies...\nThe post Navigating Microsoft GCC vs. GCC High: Essential Insights for Defense Contractors appeared first on ERP Software Blog.\nBetter Information = Stronger Company in Tough Economy\nHassle Free Upgrades with Dynamics GP Resellers!\nWith Microsoft Dynamics GP, you really can have it all! Here's how...",
+          "link": "https://erpsoftwareblog.com/2026/12/navigating-microsoft-gcc-vs-gcc-high-essential-insights-for-defense-contractors/",
+          "publishedOn": "2026-12-15T21:49:07.000Z",
+          "wordCount": 10981,
+          "title": "Navigating Microsoft GCC vs. GCC High: Essential Insights for Defense Contractors",
+          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Navigating-Microsoft-GCC-vs.-GCC-High-Essential-Insights-for-Defense-Contractors.jpg"
         },
         {
           "id": "https://erpsoftwareblog.com/?p=160359",
@@ -42335,56 +42385,6 @@
           "wordCount": 7980,
           "title": "Dynamics ERP for Retail: Integrating Metafields Between Dynamics 365 Business Central and Shopify Directly",
           "imageUrl": "https://static.wixstatic.com/media/40cdf3_917a3b4097fd4b16b87219557e1377f6~mv2.png/v1/fill/w_833,h_344,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/40cdf3_917a3b4097fd4b16b87219557e1377f6~mv2.png"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=122379",
-          "author": "Korcomptenz Inc",
-          "description": "xxx\nERP Services    Enterprises typically adopt IT infrastructure in stages, gradually integrating new technologies with existing systems rather than making full replacements. As businesses increasingly turn to Microsoft ERP for […]\nThe post Streamline Business Integration with Dynamics 365 appeared first on ERP Software Blog.\nBetter Information = Stronger Company in Tough Economy\nHassle Free Upgrades with Dynamics GP Resellers!\nWith Microsoft Dynamics GP, you really can have it all! Here's how...",
-          "link": "https://erpsoftwareblog.com/2024/12/streamline-business-integration-with-dynamics-365/",
-          "publishedOn": "2024-12-24T15:05:47.000Z",
-          "wordCount": 7796,
-          "title": "Streamline Business Integration with Dynamics 365",
-          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Dynamics-GP-screenshot-Nov-2020.jpg"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=122502",
-          "author": "Dynamics Square CA",
-          "description": "xxx\nAccording to Hostinger, 58% of people prefer shopping from a website that offers fast and reliable shipping/delivery services. Businesses require an online store that is more than essential. Thus, Business […]\nThe post Ecommerce Integration with Dynamics 365 Business Central appeared first on ERP Software Blog.\nMicrosoft Dynamics 365 Business Central is now available! Business without silos, actionable insights, built to evolve\nAdvanced Budgeting, Reporting and Consolidates Empowering Dynamics 365 Business Central\nk-eCommerce: Open for Business (Central) on Microsoft AppSource",
-          "link": "https://erpsoftwareblog.com/2024/12/ecommerce-dynamics-365-business-central/",
-          "publishedOn": "2024-12-24T12:32:10.000Z",
-          "wordCount": 8115,
-          "title": "Ecommerce Integration with Dynamics 365 Business Central",
-          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Business-Central-Ecommerce.png"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=122094",
-          "author": "Professional Advantage",
-          "description": "xxx\nFor businesses still using Dynamics GP and evaluating a move to the cloud, Microsoft’s Bridge to the Cloud 2 promotion provides an exceptional opportunity to make the transition both cost-effective […]\nThe post Microsoft Bridge to the Cloud 2 Promotion: A Strategic Opportunity for Dynamics GP Users appeared first on ERP Software Blog.\nMicrosoft Dynamics GP End of Life: Key Milestones and Why Now is the Time to Act\nHow to move from Microsoft Dynamics GP to Business Central in a few easy steps\nThe True Cost of Migrating Dynamics GP to Business Central",
-          "link": "https://erpsoftwareblog.com/2024/12/microsoft-bridge-to-the-cloud-2-promotion-a-strategic-opportunity-for-dynamics-gp-users/",
-          "publishedOn": "2024-12-24T03:00:05.000Z",
-          "wordCount": 7488,
-          "title": "Microsoft Bridge to the Cloud 2 Promotion: A Strategic Opportunity for Dynamics GP Users",
-          "imageUrl": "https://erpsoftwareblog.com/wp-content/uploads/Start-planning-your-GP-migration.png"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=122295",
-          "author": "Benito Ramirez, BGR Softworks LLC",
-          "description": "xxx\nIntegrating Metafields Between Business Central and Shopify via Azure Functions In today's fast-paced e-commerce landscape, businesses are constantly seeking ways to enhance their operations and customer experiences. One critical aspect […]\nThe post Dynamics ERP for Retail: Integrating Metafields Between Dynamics 365 Business Central and Shopify via Azure Functions appeared first on ERP Software Blog.\nMicrosoft Dynamics 365 Customer Insights: 6 Reasons to Switch\n4 Reasons Why Restaurants Cook with Microsoft Dynamics GP\nMicrosoft Dynamics GP Reduces ERP Costs For Popular Restaurant Chain And Food Manufacturer",
-          "link": "https://erpsoftwareblog.com/2024/12/dynamics-erp-for-retail-integrating-metafields-between-dynamics-365-business-central-and-shopify-via-azure-functions/",
-          "publishedOn": "2024-12-23T21:35:54.000Z",
-          "wordCount": 7844,
-          "title": "Dynamics ERP for Retail: Integrating Metafields Between Dynamics 365 Business Central and Shopify via Azure Functions",
-          "imageUrl": "https://static.wixstatic.com/media/40cdf3_64b64dd0674c42eb92f029615e69c77c~mv2.png"
-        },
-        {
-          "id": "https://erpsoftwareblog.com/?p=122276",
-          "author": "Andrew King, WebSan Solutions, Inc.",
-          "description": "xxx\nLaying the Foundation for Manufacturing Success When it comes to manufacturing, master data is the blueprint that drives your operations. Accurate and complete master data isn't just a technical requirement; it's the […]\nThe post Mastering Manufacturing with Business Central: Setting the Stage – Master Data in Business Central appeared first on ERP Software Blog.\nMastering Manufacturing with Business Central: Introduction to Manufacturing in Business Central\nHow Cloud ERP Helps Build Strong Supply Chains\nMicrosoft Dynamics 365 Business Central: The Best Choice for Manufacturers",
-          "link": "https://erpsoftwareblog.com/2024/12/mastering-manufacturing-with-business-central-setting-the-stage-master-data-in-business-central/",
-          "publishedOn": "2024-12-23T16:33:54.000Z",
-          "wordCount": 7525,
-          "title": "Mastering Manufacturing with Business Central: Setting the Stage – Master Data in Business Central",
-          "imageUrl": "https://www.websan.com/images/easyblog_articles/645/a1sx2_Medium_Manufacturing-Blog-Screenshot-1-Timestamp-2307-2350-Item-master-setup.png"
         }
       ]
     },
@@ -42393,6 +42393,16 @@
       "feedUrl": "https://www.encorebusiness.com/blog/feed/",
       "siteUrl": "https://www.encorebusiness.com/blog/",
       "articles": [
+        {
+          "id": "https://www.encorebusiness.com/?p=61666",
+          "author": "Jim Slinn",
+          "description": "What Is Encore’s Business Central Migration Assessment?\nFor organizations using Microsoft Dynamics GP or Dynamics NAV, moving to Dynamics 365 Business Central is an important decision that requires careful planning. With Dynamics GP approaching its end of life in 2029, many organizations are beginning to think more seriously about their next steps. Others, including Dynamics NAV customers, may be evaluating Business Central...\nRead Next: 18 Warning Signs Your Business Need the Cloud\nThis post first appeared first on Encore Business Solutions.",
+          "link": "https://www.encorebusiness.com/blog/on-premise-to-cloud-erp-assessment/",
+          "publishedOn": "2026-12-23T11:13:18.000Z",
+          "wordCount": 2687,
+          "title": "What Is Encore’s Business Central Migration Assessment?",
+          "imageUrl": "https://www.encorebusiness.com/wp-content/uploads/2025/08/Encore-BCMA-LI.png"
+        },
         {
           "id": "https://www.encorebusiness.com/?p=53596",
           "author": "Don McNulty",
@@ -43380,6 +43390,76 @@
       "feedUrl": "https://365community.online/feed",
       "siteUrl": "https://365community.online",
       "articles": [
+        {
+          "id": "https://365community.online/happy-holidays-from-the-workbench",
+          "author": "Mariano Gomez",
+          "description": "For eighteen years, I was The Dynamics GP Blogster. Not the author of a blog that happened to carry that name. That was me, at conferences, in forums, in inboxes, in the small mental index people keep of who to…",
+          "link": "https://365community.online/happy-holidays-from-the-workbench",
+          "publishedOn": "2026-12-23T12:00:00.000Z",
+          "wordCount": 3729,
+          "title": "Happy Holidays from The Workbench!!",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/onboarding-applications-to-azure-at-scale",
+          "author": "Microsoft Tech Community",
+          "description": "The problem: every new application is a ticket queue In most enterprises, the Azure platform is in good shape. The management groups, policies, hub networking and identity foundation are already in place. The bottleneck shows up later, when application teams…",
+          "link": "https://365community.online/onboarding-applications-to-azure-at-scale",
+          "publishedOn": "2026-12-23T09:45:51.000Z",
+          "wordCount": 2799,
+          "title": "Onboarding Applications to Azure at Scale",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/copilots-agents-for-bc-9-the-conference-is-over-the-learning-isnt",
+          "author": "Stefano Demiliani",
+          "description": "Building a post-event AI agent with .NET, Microsoft Agent Framework, and Azure AI Search, on the web and in Business … More",
+          "link": "https://365community.online/copilots-agents-for-bc-9-the-conference-is-over-the-learning-isnt",
+          "publishedOn": "2026-12-23T08:23:24.000Z",
+          "wordCount": 2373,
+          "title": "Copilots & Agents for BC #9: The conference is over. The learning isn’t.",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/your-ai-feature-will-hit-azure-openai-429s-in-week-one",
+          "author": "Microsoft Tech Community",
+          "description": "The pattern repeats with almost every startup I work with that ships an AI feature on Azure OpenAI. The demo runs fine for weeks. Launch day goes well. Then the first real traffic spike lands, someone posts 429 Too Many…",
+          "link": "https://365community.online/your-ai-feature-will-hit-azure-openai-429s-in-week-one",
+          "publishedOn": "2026-12-23T01:22:51.000Z",
+          "wordCount": 2307,
+          "title": "Your AI feature will hit Azure OpenAI 429s in week one",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/tag-once-govern-forever-adaptive-scopes-and-property-bags-made-simple",
+          "author": "Microsoft Tech Community",
+          "description": "If your organization has hundreds or thousands of SharePoint sites, applying retention or compliance policies to them one at a time isn't practical. Sites are created and retired every day, so static lists of sites quickly go out of date. …",
+          "link": "https://365community.online/tag-once-govern-forever-adaptive-scopes-and-property-bags-made-simple",
+          "publishedOn": "2026-12-22T22:53:44.000Z",
+          "wordCount": 3388,
+          "title": "Tag Once, Govern Forever: Adaptive Scopes and Property Bags Made Simple",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/available-today-anthropics-claude-opus-5-6-and-claude-sonnet-5-6-in-microsoft-copilot",
+          "author": "Microsoft Tech Community",
+          "description": "Different work calls for different models. That's why we bring models from multiple providers into Microsoft Copilot, so you can match the model to the task.  Today, we're adding Anthropic's Claude Opus 5.6 and Claude Sonnet 5.6 to that lineup.…",
+          "link": "https://365community.online/available-today-anthropics-claude-opus-5-6-and-claude-sonnet-5-6-in-microsoft-copilot",
+          "publishedOn": "2026-12-22T21:37:08.000Z",
+          "wordCount": 1866,
+          "title": "Available today: Anthropic’s Claude Opus 5.6 and Claude Sonnet 5.6 in Microsoft Copilot",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/self-service-disaster-recovery-for-dynamics-365-ce-what-to-have-ready-before-you-need-it",
+          "author": "Microsoft Tech Community",
+          "description": "When a Dynamics 365 Customer Engagement (CE) environment stops responding, the first question from the business is usually \"don't we have disaster recovery?\" The honest answer is that it depends on which kind of recovery you mean, and on whether…",
+          "link": "https://365community.online/self-service-disaster-recovery-for-dynamics-365-ce-what-to-have-ready-before-you-need-it",
+          "publishedOn": "2026-12-22T18:58:58.000Z",
+          "wordCount": 3144,
+          "title": "Self-Service Disaster Recovery for Dynamics 365 CE: What to Have Ready Before You Need It",
+          "imageUrl": null
+        },
         {
           "id": "https://365community.online/a-complete-guide-to-workforce-engagement-management-capacity-plans",
           "author": "Dian Taylor",
@@ -81198,106 +81278,6 @@
           "publishedOn": "2024-12-24T19:53:11.000Z",
           "wordCount": 1098,
           "title": "Common Mouse Types as well as Exactly How to Handle Them",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/the-relevance-of-industrial-venting-for-work-environment-protection",
-          "author": "Emma D’Arcy",
-          "description": "Industrial venting is actually a vital part of preserving a risk-free and also healthy and balanced workplace. In fields like manufacturing, chemical processing, as well as exploration, sky quality can dramatically affect staff member wellness and operational efficiency. Correct ventilation systems help regulate air-borne impurities, regulate temperature level, as well as guarantee observance… Continue Reading […]",
-          "link": "https://365community.online/the-relevance-of-industrial-venting-for-work-environment-protection",
-          "publishedOn": "2024-12-24T15:33:06.000Z",
-          "wordCount": 1066,
-          "title": "The Relevance of Industrial Venting for Work Environment Protection",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/new-functionality-in-microsoft-power-automate-2024-wave-2-process-mining-process-simulations",
-          "author": "Ian Grieve",
-          "description": "This post is part of the New Functionality In Microsoft Power Automate 2024 Wave 2 series in which I am taking a look at the new functionality introduced in Microsoft Power Automate 2024 Wave 2. The 2nd of the new functionality in the Process mining section is process mining process simulations. Process simulations enable you […]",
-          "link": "https://365community.online/new-functionality-in-microsoft-power-automate-2024-wave-2-process-mining-process-simulations",
-          "publishedOn": "2024-12-24T11:00:54.000Z",
-          "wordCount": 1111,
-          "title": "New Functionality In Microsoft Power Automate 2024 Wave 2: Process Mining Process Simulations",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/rajarshi-ray-will-tell-us-how-to-keep-up-with-ms-dynamics-releases-using-test-automation-youtube",
-          "author": "Scottish Summit",
-          "description": "Keeping up with Microsoft Dynamics releases is vital to maximize benefits from new features and improvements for any Organisation. Test automation helps manage frequent updates by streamlining regression testing and reducing manual errors. By integrating automated testing with CI/CD pipelines, businesses can enhance upgrade efficiency, minimize risks, and maintain system performance. source",
-          "link": "https://365community.online/rajarshi-ray-will-tell-us-how-to-keep-up-with-ms-dynamics-releases-using-test-automation-youtube",
-          "publishedOn": "2024-12-24T10:55:46.000Z",
-          "wordCount": 1055,
-          "title": "Rajarshi Ray will tell us how to keep up with MS Dynamics Releases using Test Automation – YouTube",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/how-to-send-emails-with-options-in-dynamics-365-crm-using-power-automate-youtube",
-          "author": "Manish chauhan",
-          "description": "Learn how to effortlessly create and automate emails with actionable options in Dynamics 365 CRM using Power Automate. This comprehensive step-by-step tutorial showcases how to engage customers with interactive choices and dynamically add new records to entities based on their selections. Learn the power of conditional logic through Switch cases to streamline workflows and enhance […]",
-          "link": "https://365community.online/how-to-send-emails-with-options-in-dynamics-365-crm-using-power-automate-youtube",
-          "publishedOn": "2024-12-24T10:30:20.000Z",
-          "wordCount": 1129,
-          "title": "How to send Emails with Options in Dynamics 365 CRM using Power Automate – YouTube",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/set-your-crm-up-for-success-in-2025-with-inogics-data-quality-apps",
-          "author": "Inogic",
-          "description": "The holiday season is a time for joy, reflection, and preparation for the year ahead . But as businesses wrap up year-end activities and gear up for the new year, the pressure of managing CRM data can make the festive cheer feel a little overwhelming . Don’t let data mishaps spoil your holiday spirit! With […]",
-          "link": "https://365community.online/set-your-crm-up-for-success-in-2025-with-inogics-data-quality-apps",
-          "publishedOn": "2024-12-24T06:06:05.000Z",
-          "wordCount": 1372,
-          "title": "Set Your CRM Up for Success in 2025 with Inogic’s Data Quality Apps!",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/understanding-these-7-secrets-will-certainly-make-your-sales-educating-field-look-outstanding",
-          "author": "Emma D’Arcy",
-          "description": "Purchases instruction is actually a vital component of any organization approach. From taking care of consumer issues, to shutting an offer– purchases instruction could be an activity changer for your group. Leading profit from purchases instruction feature strengthened allocation achievement, brand new pipeline progression and minimized time to close. However, knowledge recognition after… Continue Reading […]",
-          "link": "https://365community.online/understanding-these-7-secrets-will-certainly-make-your-sales-educating-field-look-outstanding",
-          "publishedOn": "2024-12-24T05:27:40.000Z",
-          "wordCount": 1093,
-          "title": "Understanding These 7 Secrets Will Certainly Make Your Sales Educating Field Look Outstanding",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/just-how-tech-giants-are-changing-the-face-of-organization",
-          "author": "Emma D’Arcy",
-          "description": "Tech Giants, like Google.com, Facebook, Apple, and also Amazon.com, dominate their sectors through regulating customer information and also building brand name commitment. For much smaller companies, entering this yard may believe that discovering a fortification. Business can be swamped and also shrouded due to the titans’ sizable money, thorough marketing research, and also developed service… […]",
-          "link": "https://365community.online/just-how-tech-giants-are-changing-the-face-of-organization",
-          "publishedOn": "2024-12-24T05:23:51.000Z",
-          "wordCount": 1069,
-          "title": "Just How Tech Giants Are Changing the Face of Organization",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/thinking-these-5-misconceptions-concerning-virtual-holding-program-maintains-you-coming-from-increasing",
-          "author": "Emma D’Arcy",
-          "description": "Online setting up is a realty fad that offers a dependable and economical method to stage uninhabited residential properties. This procedure enables brokers to exhibit rooms at their best as well as gets rid of the problem of furnishings rentals. A good online setting up program should have the ability to properly represent space scale […]",
-          "link": "https://365community.online/thinking-these-5-misconceptions-concerning-virtual-holding-program-maintains-you-coming-from-increasing",
-          "publishedOn": "2024-12-24T02:48:43.000Z",
-          "wordCount": 1094,
-          "title": "Thinking These 5 Misconceptions Concerning Virtual Holding Program Maintains You Coming From Increasing",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/exactly-how-5-points-will-change-the-means-you-approach-wedding-site",
-          "author": "Emma D’Arcy",
-          "description": "Selecting the appropriate Wedding event Location is actually crucial to the results of your occasion. It sets the tone and also describes your day and also can easily determine every thing coming from attendee experience to logistics considering. It can easily also affect digital photography setups. Invite as much as 180 guests to commemorate your […]",
-          "link": "https://365community.online/exactly-how-5-points-will-change-the-means-you-approach-wedding-site",
-          "publishedOn": "2024-12-23T22:52:04.000Z",
-          "wordCount": 1099,
-          "title": "Exactly How 5 Points Will Change The Means You Approach Wedding Site",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/awesome-tips-regarding-dot-checkup-from-unlikely-sources",
-          "author": "Emma D’Arcy",
-          "description": "If you are an office driver, you require to pass a Team of Transportation health examination. This is a clinical assessment that inspects your eyes, ears, heart, bronchis, abdomen, spine and extremities. The examiner is going to also use a stethoscope to pay attention to your heart as well as lungs. The supervisor will certainly […]",
-          "link": "https://365community.online/awesome-tips-regarding-dot-checkup-from-unlikely-sources",
-          "publishedOn": "2024-12-23T16:09:53.000Z",
-          "wordCount": 1091,
-          "title": "Awesome Tips Regarding Dot Checkup From Unlikely Sources",
           "imageUrl": null
         }
       ]
