@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://automaly.github.io/finopsnews/index.html</id>
     <title>Dynamics 365 Finance &amp; Operations Feeds</title>
-    <updated>2026-12-24T04:17:14.441Z</updated>
+    <updated>2026-12-25T03:58:25.823Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://automaly.github.io/finopsnews/index.html"/>
     <link rel="self" href="https://automaly.github.io/finopsnews/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Advent of 2026, Day 24 – T-SQL Math – K-means Clustering]]></title>
+        <id>http://tomaztsql.wordpress.com/?p=11752</id>
+        <link href="https://tomaztsql.wordpress.com/2026/12/24/advent-of-2026-day-24-t-sql-math-k-means-clustering/"/>
+        <updated>2026-12-24T08:15:00.000Z</updated>
+        <summary type="html"><![CDATA[In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec 05: Greatest Common Divisor (GCD) and Least Common Multiple (LCM) in T-SQL Dec 06: Monte Carlo…
+Read more ›]]></summary>
+        <author>
+            <name>tomaztsql</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Advent of 2026, Day 23 – T-SQL Math – Logistic regression]]></title>
         <id>http://tomaztsql.wordpress.com/?p=11731</id>
@@ -30,6 +41,36 @@ Beyond the Annual Budget: How Better Forecasting Helps Non-Profits Grow With Con
 How to Seamlessly Transfer Data from Excel to Microsoft Dynamics GP]]></summary>
         <author>
             <name>Dynamic Budgets</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ep 47 | How Microsoft Partners Can Differentiate Beyond Technology]]></title>
+        <id>https://365community.online/ep-47-how-microsoft-partners-can-differentiate-beyond-technology</id>
+        <link href="https://365community.online/ep-47-how-microsoft-partners-can-differentiate-beyond-technology"/>
+        <updated>2026-12-23T17:00:00.000Z</updated>
+        <summary type="html"><![CDATA[In today's Microsoft partner ecosystem, technology alone is no longer enough to create a competitive advantage.   Whether you're implementing Microsoft 365, Azure, Dynamics 365, Power Platform, or AI solutions, chances are another partner offers similar technical capabilities. The real…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Think like an attacker, defend proactively with red team agents in Microsoft Perception]]></title>
+        <id>https://365community.online/think-like-an-attacker-defend-proactively-with-red-team-agents-in-microsoft-perception</id>
+        <link href="https://365community.online/think-like-an-attacker-defend-proactively-with-red-team-agents-in-microsoft-perception"/>
+        <updated>2026-12-23T16:27:28.000Z</updated>
+        <summary type="html"><![CDATA[A vulnerable application, a cloud misconfiguration, or an overly permissive identity can create an opportunity for attackers. When these weaknesses connect, they can create paths to sensitive data, privileged access, and business-critical resources. AI-powered offensive frameworks like ARTEX are accelerating…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Your container isn’t a cage: Securing AI agents on Kubernetes]]></title>
+        <id>https://365community.online/your-container-isnt-a-cage-securing-ai-agents-on-kubernetes</id>
+        <link href="https://365community.online/your-container-isnt-a-cage-securing-ai-agents-on-kubernetes"/>
+        <updated>2026-12-23T16:23:55.000Z</updated>
+        <summary type="html"><![CDATA[As AI agents increasingly run in containers, securing the container image is only part of the challenge. New research highlights why runtime visibility is critical for identifying when agents act beyond their intended boundaries. AI agents don't just answer questions…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
         </author>
     </entry>
     <entry>
@@ -113420,37 +113461,6 @@ Tools Within Microsoft Dynamics ERP Streamline Your Retail Business]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Wedding Event Site Does Not Have To Be Challenging. Review These 5 Tips]]></title>
-        <id>https://365community.online/wedding-event-site-does-not-have-to-be-challenging-review-these-5-tips</id>
-        <link href="https://365community.online/wedding-event-site-does-not-have-to-be-challenging-review-these-5-tips"/>
-        <updated>2024-12-25T15:47:17.000Z</updated>
-        <summary type="html"><![CDATA[Have a grand wedding ceremony reception at the marine-inspired Pacific Ball room that seats approximately 650 attendees along with a honeycomb ceiling and also present day light fixtures. Its own pillarless style is motivated due to the soft dappled lighting of plants. Possess a hypnotic ceremony among gothic-style architecture and high roofs at CHIJMES, a […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Duty of Technology in Modern Rat Management Solutions]]></title>
-        <id>https://365community.online/the-duty-of-technology-in-modern-rat-management-solutions</id>
-        <link href="https://365community.online/the-duty-of-technology-in-modern-rat-management-solutions"/>
-        <updated>2024-12-25T09:03:35.000Z</updated>
-        <summary type="html"><![CDATA[Rodent control has advanced dramatically throughout the years, thanks to developments in innovation. Typical strategies like catches and also poisonous substances are currently complemented through impressive devices that use better productivity and also durability. Right here’s a check out just how innovation is changing rodent management. Smart Traps Modern rodent snares are geared up along… […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Advent of 2024, Day 25 – Microsoft Azure AI – Documentation and learning path for Azure AI Foundry]]></title>
-        <id>http://tomaztsql.wordpress.com/?p=10500</id>
-        <link href="https://tomaztsql.wordpress.com/2024/12/25/advent-of-2024-day-25-microsoft-azure-ai-documentation-and-learning-path-for-azure-ai-foundry/"/>
-        <updated>2024-12-25T08:26:28.000Z</updated>
-        <summary type="html"><![CDATA[In this Microsoft Azure AI series: Documentation and material for Azure AI Foundry are plentiful and growing on a daily basis, since the topic on AI and GenAI is evermore so popular. General and best way to start is with…
-Read more ›]]></summary>
-        <author>
-            <name>tomaztsql</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[How Power BI Empowers Data-Driven Decision Making in Organizations]]></title>
         <id>https://erpsoftwareblog.com/?p=122498</id>
         <link href="https://erpsoftwareblog.com/2024/12/how-power-bi-empowers-data-driven-decision-making-in-organizations/"/>
@@ -113466,26 +113476,6 @@ With Microsoft Dynamics GP, you really can have it all! Here's how...]]></summar
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Strongly believing These 8 Misconceptions About Specialist Maintains You Coming From Increasing]]></title>
-        <id>https://365community.online/strongly-believing-these-8-misconceptions-about-specialist-maintains-you-coming-from-increasing</id>
-        <link href="https://365community.online/strongly-believing-these-8-misconceptions-about-specialist-maintains-you-coming-from-increasing"/>
-        <updated>2024-12-24T23:12:20.000Z</updated>
-        <summary type="html"><![CDATA[If you struggle with a disorder such as constant discomfort, wooziness or even harmony concerns, you may need to have to find a specialist. These doctors manage people along with ailments and conditions of the peripheral nervous system like migraine, epilepsy, Parkinson’s disease, shakes as well as seizures. A specialist will definitely review your medical […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Microsoft Excel Awards: 8 Reasons They Do Not Job & What You May do Regarding It]]></title>
-        <id>https://365community.online/microsoft-excel-awards-8-reasons-they-do-not-job-what-you-may-do-regarding-it</id>
-        <link href="https://365community.online/microsoft-excel-awards-8-reasons-they-do-not-job-what-you-may-do-regarding-it"/>
-        <updated>2024-12-24T21:49:26.000Z</updated>
-        <summary type="html"><![CDATA[A spreadsheet is a collection of rows and rows of tissues with records. Excel is utilized to stash and examine this records. Excel is an excellent device for managing as well as assessing large volumes of data. It may be a bit mind-boggling to make use of for a newbie, yet it acquires less complicated […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Dynamics ERP for Retail: Integrating Metafields Between Dynamics 365 Business Central and Shopify Directly]]></title>
         <id>https://erpsoftwareblog.com/?p=122293</id>
         <link href="https://erpsoftwareblog.com/2024/12/dynamics-erp-for-retail-integrating-metafields-between-dynamics-365-business-central-and-shopify-directly/"/>
@@ -113498,67 +113488,6 @@ Microsoft Dynamics GP Reduces ERP Costs For Popular Restaurant Chain And Food Ma
 ‘Tis The Season …For Physical Inventory Made Easier With Microsoft Dynamics GP]]></summary>
         <author>
             <name>Benito Ramirez, BGR Softworks LLC</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Tables metada browser]]></title>
-        <id>https://alexvoy.blogspot.com/2024/12/tables-metada-browser.html</id>
-        <link href="https://alexvoy.blogspot.com/2024/12/tables-metada-browser.html"/>
-        <updated>2024-12-24T20:00:00.002Z</updated>
-        <summary type="html"><![CDATA[Following my previous article I add a simple form to browse tables metada, like, fields, relations, their attributes, etc.
-It has the old good horizontal and vertical splitters to facilitate your browsing.
-
-
-Filtering by attributes like System or Data entity lets rapidly find required subset of tables and fields.
-
-
-
-
-Do not forget that each grid can be exported to Excel.
-
-
-All data are saved in three InMemory temporary tables, and all the logic is implemented in one class wzhTableTools.
-
-
-
-
-
-
-So, you can easily elaborate this solution if some other metada need to be exposed.
-Challenge: I still cannot find how to get OnDelete action type for a relation. :(
-
-
-Class
-
-
-internal final class wzhTableTools
-{
-    public static wzhTablesTmp populateTables()
-    {
-        Dictionary      dict       …]]></summary>
-        <author>
-            <name>Adventures in Axapta world</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Common Mouse Types as well as Exactly How to Handle Them]]></title>
-        <id>https://365community.online/common-mouse-types-as-well-as-exactly-how-to-handle-them</id>
-        <link href="https://365community.online/common-mouse-types-as-well-as-exactly-how-to-handle-them"/>
-        <updated>2024-12-24T19:53:11.000Z</updated>
-        <summary type="html"><![CDATA[Unique rodent types need distinct command approaches. Knowing the routines as well as actions of typical rodents can aid in making effective techniques. House Computer mouse (Mus musculus). Appeal: Small, along with a pointed nose and also big ears. Practices: Home computer mice are actually after dark and also favor to home near food sources. […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Advent of 2024, Day 24 – Microsoft Azure AI – Evaluation in Azure AI Foundry]]></title>
-        <id>http://tomaztsql.wordpress.com/?p=10477</id>
-        <link href="https://tomaztsql.wordpress.com/2024/12/24/advent-of-2024-day-24-microsoft-azure-ai-evaluation-in-azure-ai-foundry/"/>
-        <updated>2024-12-24T17:15:56.000Z</updated>
-        <summary type="html"><![CDATA[In this Microsoft Azure AI series: With evaluation you performing iterative, systematic evaluations with the right evaluators and measure and address potential response quality, safety, or security concerns throughout the AI development lifecycle, from initial model selection through post-production monitoring.…
-Read more ›]]></summary>
-        <author>
-            <name>tomaztsql</name>
         </author>
     </entry>
     <entry>

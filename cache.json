@@ -628,6 +628,16 @@
       "siteUrl": "https://tomaztsql.wordpress.com",
       "articles": [
         {
+          "id": "http://tomaztsql.wordpress.com/?p=11752",
+          "author": "tomaztsql",
+          "description": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec 05: Greatest Common Divisor (GCD) and Least Common Multiple (LCM) in T-SQL Dec 06: Monte Carlo…\nRead more ›",
+          "link": "https://tomaztsql.wordpress.com/2026/12/24/advent-of-2026-day-24-t-sql-math-k-means-clustering/",
+          "publishedOn": "2026-12-24T08:15:00.000Z",
+          "wordCount": 5799,
+          "title": "Advent of 2026, Day 24 – T-SQL Math – K-means Clustering",
+          "imageUrl": "https://tomaztsql.wordpress.com/wp-content/uploads/2026/12/image-31.png"
+        },
+        {
           "id": "http://tomaztsql.wordpress.com/?p=11731",
           "author": "tomaztsql",
           "description": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec 05: Greatest Common Divisor (GCD) and Least Common Multiple (LCM) in T-SQL Dec 06: Monte Carlo…\nRead more ›",
@@ -1266,26 +1276,6 @@
           "wordCount": 5523,
           "title": "Some of the more useful Tidyverse functions",
           "imageUrl": "https://tomaztsql.wordpress.com/wp-content/uploads/2025/01/855f8-18v8kee6v7vrplhqwxzkcsg.png"
-        },
-        {
-          "id": "http://tomaztsql.wordpress.com/?p=10500",
-          "author": "tomaztsql",
-          "description": "In this Microsoft Azure AI series: Documentation and material for Azure AI Foundry are plentiful and growing on a daily basis, since the topic on AI and GenAI is evermore so popular. General and best way to start is with…\nRead more ›",
-          "link": "https://tomaztsql.wordpress.com/2024/12/25/advent-of-2024-day-25-microsoft-azure-ai-documentation-and-learning-path-for-azure-ai-foundry/",
-          "publishedOn": "2024-12-25T08:26:28.000Z",
-          "wordCount": 4558,
-          "title": "Advent of 2024, Day 25 – Microsoft Azure AI – Documentation and learning path for Azure AI Foundry",
-          "imageUrl": "https://s0.wp.com/i/blank.jpg"
-        },
-        {
-          "id": "http://tomaztsql.wordpress.com/?p=10477",
-          "author": "tomaztsql",
-          "description": "In this Microsoft Azure AI series: With evaluation you performing iterative, systematic evaluations with the right evaluators and measure and address potential response quality, safety, or security concerns throughout the AI development lifecycle, from initial model selection through post-production monitoring.…\nRead more ›",
-          "link": "https://tomaztsql.wordpress.com/2024/12/24/advent-of-2024-day-24-microsoft-azure-ai-evaluation-in-azure-ai-foundry/",
-          "publishedOn": "2024-12-24T17:15:56.000Z",
-          "wordCount": 4671,
-          "title": "Advent of 2024, Day 24 – Microsoft Azure AI – Evaluation in Azure AI Foundry",
-          "imageUrl": "https://tomaztsql.wordpress.com/wp-content/uploads/2024/12/image-71.png"
         }
       ]
     },
@@ -43391,6 +43381,36 @@
       "siteUrl": "https://365community.online",
       "articles": [
         {
+          "id": "https://365community.online/ep-47-how-microsoft-partners-can-differentiate-beyond-technology",
+          "author": "Microsoft Tech Community",
+          "description": "In today's Microsoft partner ecosystem, technology alone is no longer enough to create a competitive advantage.   Whether you're implementing Microsoft 365, Azure, Dynamics 365, Power Platform, or AI solutions, chances are another partner offers similar technical capabilities. The real…",
+          "link": "https://365community.online/ep-47-how-microsoft-partners-can-differentiate-beyond-technology",
+          "publishedOn": "2026-12-23T17:00:00.000Z",
+          "wordCount": 2545,
+          "title": "Ep 47 | How Microsoft Partners Can Differentiate Beyond Technology",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/think-like-an-attacker-defend-proactively-with-red-team-agents-in-microsoft-perception",
+          "author": "Microsoft Tech Community",
+          "description": "A vulnerable application, a cloud misconfiguration, or an overly permissive identity can create an opportunity for attackers. When these weaknesses connect, they can create paths to sensitive data, privileged access, and business-critical resources. AI-powered offensive frameworks like ARTEX are accelerating…",
+          "link": "https://365community.online/think-like-an-attacker-defend-proactively-with-red-team-agents-in-microsoft-perception",
+          "publishedOn": "2026-12-23T16:27:28.000Z",
+          "wordCount": 3162,
+          "title": "Think like an attacker, defend proactively with red team agents in Microsoft Perception",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/your-container-isnt-a-cage-securing-ai-agents-on-kubernetes",
+          "author": "Microsoft Tech Community",
+          "description": "As AI agents increasingly run in containers, securing the container image is only part of the challenge. New research highlights why runtime visibility is critical for identifying when agents act beyond their intended boundaries. AI agents don't just answer questions…",
+          "link": "https://365community.online/your-container-isnt-a-cage-securing-ai-agents-on-kubernetes",
+          "publishedOn": "2026-12-23T16:23:55.000Z",
+          "wordCount": 2667,
+          "title": "Your container isn’t a cage: Securing AI agents on Kubernetes",
+          "imageUrl": null
+        },
+        {
           "id": "https://365community.online/happy-holidays-from-the-workbench",
           "author": "Mariano Gomez",
           "description": "For eighteen years, I was The Dynamics GP Blogster. Not the author of a blog that happened to carry that name. That was me, at conferences, in forums, in inboxes, in the small mental index people keep of who to…",
@@ -81229,56 +81249,6 @@
           "wordCount": 1569,
           "title": "Blending Tradition and Technology: C R Bhargavi’s Journey with Power Platform at Ford – YouTube",
           "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/wedding-event-site-does-not-have-to-be-challenging-review-these-5-tips",
-          "author": "Emma D’Arcy",
-          "description": "Have a grand wedding ceremony reception at the marine-inspired Pacific Ball room that seats approximately 650 attendees along with a honeycomb ceiling and also present day light fixtures. Its own pillarless style is motivated due to the soft dappled lighting of plants. Possess a hypnotic ceremony among gothic-style architecture and high roofs at CHIJMES, a […]",
-          "link": "https://365community.online/wedding-event-site-does-not-have-to-be-challenging-review-these-5-tips",
-          "publishedOn": "2024-12-25T15:47:17.000Z",
-          "wordCount": 1100,
-          "title": "Wedding Event Site Does Not Have To Be Challenging. Review These 5 Tips",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/the-duty-of-technology-in-modern-rat-management-solutions",
-          "author": "Emma D’Arcy",
-          "description": "Rodent control has advanced dramatically throughout the years, thanks to developments in innovation. Typical strategies like catches and also poisonous substances are currently complemented through impressive devices that use better productivity and also durability. Right here’s a check out just how innovation is changing rodent management. Smart Traps Modern rodent snares are geared up along… […]",
-          "link": "https://365community.online/the-duty-of-technology-in-modern-rat-management-solutions",
-          "publishedOn": "2024-12-25T09:03:35.000Z",
-          "wordCount": 1081,
-          "title": "The Duty of Technology in Modern Rat Management Solutions",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/strongly-believing-these-8-misconceptions-about-specialist-maintains-you-coming-from-increasing",
-          "author": "Emma D’Arcy",
-          "description": "If you struggle with a disorder such as constant discomfort, wooziness or even harmony concerns, you may need to have to find a specialist. These doctors manage people along with ailments and conditions of the peripheral nervous system like migraine, epilepsy, Parkinson’s disease, shakes as well as seizures. A specialist will definitely review your medical […]",
-          "link": "https://365community.online/strongly-believing-these-8-misconceptions-about-specialist-maintains-you-coming-from-increasing",
-          "publishedOn": "2024-12-24T23:12:20.000Z",
-          "wordCount": 1101,
-          "title": "Strongly believing These 8 Misconceptions About Specialist Maintains You Coming From Increasing",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/microsoft-excel-awards-8-reasons-they-do-not-job-what-you-may-do-regarding-it",
-          "author": "Emma D’Arcy",
-          "description": "A spreadsheet is a collection of rows and rows of tissues with records. Excel is utilized to stash and examine this records. Excel is an excellent device for managing as well as assessing large volumes of data. It may be a bit mind-boggling to make use of for a newbie, yet it acquires less complicated […]",
-          "link": "https://365community.online/microsoft-excel-awards-8-reasons-they-do-not-job-what-you-may-do-regarding-it",
-          "publishedOn": "2024-12-24T21:49:26.000Z",
-          "wordCount": 1115,
-          "title": "Microsoft Excel Awards: 8 Reasons They Do Not Job & What You May do Regarding It",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/common-mouse-types-as-well-as-exactly-how-to-handle-them",
-          "author": "Emma D’Arcy",
-          "description": "Unique rodent types need distinct command approaches. Knowing the routines as well as actions of typical rodents can aid in making effective techniques. House Computer mouse (Mus musculus). Appeal: Small, along with a pointed nose and also big ears. Practices: Home computer mice are actually after dark and also favor to home near food sources. […]",
-          "link": "https://365community.online/common-mouse-types-as-well-as-exactly-how-to-handle-them",
-          "publishedOn": "2024-12-24T19:53:11.000Z",
-          "wordCount": 1098,
-          "title": "Common Mouse Types as well as Exactly How to Handle Them",
-          "imageUrl": null
         }
       ]
     },
@@ -87098,16 +87068,6 @@
           "wordCount": 2219,
           "title": "Getting OnDelete value for Table metadata browser",
           "imageUrl": null
-        },
-        {
-          "id": "https://alexvoy.blogspot.com/2024/12/tables-metada-browser.html",
-          "author": null,
-          "description": "Following my previous article I add a simple form to browse tables metada, like, fields, relations, their attributes, etc.\nIt has the old good horizontal and vertical splitters to facilitate your browsing.\n\n\nFiltering by attributes like System or Data entity lets rapidly find required subset of tables and fields.\n\n\n\n\nDo not forget that each grid can be exported to Excel.\n\n\nAll data are saved in three InMemory temporary tables, and all the logic is implemented in one class wzhTableTools.\n\n\n\n\n\n\nSo, you can easily elaborate this solution if some other metada need to be exposed.\nChallenge: I still cannot find how to get OnDelete action type for a relation. :(\n\n\nClass\n\n\ninternal final class wzhTableTools\n{\n    public static wzhTablesTmp populateTables()\n    {\n        Dictionary      dict       …",
-          "link": "https://alexvoy.blogspot.com/2024/12/tables-metada-browser.html",
-          "publishedOn": "2024-12-24T20:00:00.002Z",
-          "wordCount": 2527,
-          "title": "Tables metada browser",
-          "imageUrl": "https://blogger.googleusercontent.com/img/a/AVvXsEjUMmD8nlyt_cuZArV-Ll5Qif_wiMByKlUVdFQFCKEnyzOvyNPsjs3gIaZJfetZVzkIR_BblLI3iDMYDraGgH-crJ3KWdux0GwepTrQB7FIVhSAJs1Fql9AOxvhaq5KnjnterOe1WnB5PFfEJ82nDbNJ6EVIU9rnxdEOYJMp-F68fPX5Oea08bzv_vy_O4=w1200-h630-p-k-no-nu"
         }
       ]
     },
