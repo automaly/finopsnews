@@ -2,10 +2,46 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://automaly.github.io/finopsnews/index.html</id>
     <title>Dynamics 365 Finance &amp; Operations Feeds</title>
-    <updated>2026-12-25T03:58:25.823Z</updated>
+    <updated>2026-12-26T03:56:55.471Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://automaly.github.io/finopsnews/index.html"/>
     <link rel="self" href="https://automaly.github.io/finopsnews/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Copilot in Dynamics 365 Business Central: no more an halfway experience.]]></title>
+        <id>https://365community.online/copilot-in-dynamics-365-business-central-no-more-an-halfway-experience</id>
+        <link href="https://365community.online/copilot-in-dynamics-365-business-central-no-more-an-halfway-experience"/>
+        <updated>2026-12-25T18:46:24.000Z</updated>
+        <summary type="html"><![CDATA[For a long time, Copilot in Dynamics 365 Business Central felt like a close relative of the “real” Microsoft Copilot: … More]]></summary>
+        <author>
+            <name>Stefano Demiliani</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[FSMA 204 in Business Central: What Growers and Packers Must Record Before July 20, 2028]]></title>
+        <id>https://erpsoftwareblog.com/?p=161048</id>
+        <link href="https://erpsoftwareblog.com/2026/12/fsma-204-business-central-growers-packers/"/>
+        <updated>2026-12-25T08:02:21.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+The FDA originally set January 20, 2026, as the compliance date for the Food Traceability Rule under FSMA Section 204. It subsequently proposed extending that date to July 20, 2028,...
+The post FSMA 204 in Business Central: What Growers and Packers Must Record Before July 20, 2028 appeared first on ERP Software Blog.
+How to Reduce Microsoft Licensing Costs
+When Business Central Customization Makes Sense
+5 Steps to a Successful Implementation of Your New Accounting System]]></summary>
+        <author>
+            <name>Folio3 Dynamics</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Advent of 2026, Day 25 – T-SQL Math – Wishlist and 25 days of T-SQL Math]]></title>
+        <id>http://tomaztsql.wordpress.com/?p=11776</id>
+        <link href="https://tomaztsql.wordpress.com/2026/12/25/advent-of-2026-day-25-t-sql-math-wishlist-and-25-days-of-t-sql-math/"/>
+        <updated>2026-12-25T07:15:00.000Z</updated>
+        <summary type="html"><![CDATA[In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec 05: Greatest Common Divisor (GCD) and Least Common Multiple (LCM) in T-SQL Dec 06: Monte Carlo…
+Read more ›]]></summary>
+        <author>
+            <name>tomaztsql</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Advent of 2026, Day 24 – T-SQL Math – K-means Clustering]]></title>
         <id>http://tomaztsql.wordpress.com/?p=11752</id>
@@ -15,6 +51,41 @@
 Read more ›]]></summary>
         <author>
             <name>tomaztsql</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Catch Weight in Business Central: ISV Apps, Workarounds, and When Food Companies Need Supply Chain Management]]></title>
+        <id>https://erpsoftwareblog.com/?p=161045</id>
+        <link href="https://erpsoftwareblog.com/2026/12/catch-weight-business-central/"/>
+        <updated>2026-12-24T07:59:14.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+Microsoft Dynamics 365 Business Central supports item units of measure, but it does not provide a full native catch weight workflow for independently tracking a variable-weight item’s count and actual...
+The post Catch Weight in Business Central: ISV Apps, Workarounds, and When Food Companies Need Supply Chain Management appeared first on ERP Software Blog.
+Better Information = Stronger Company in Tough Economy
+Hassle Free Upgrades with Dynamics GP Resellers!
+With Microsoft Dynamics GP, you really can have it all! Here's how...]]></summary>
+        <author>
+            <name>Folio3 Dynamics</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Azure SRE Agent expands inference options with Anthropic EU data zone and OpenAI Direct]]></title>
+        <id>https://365community.online/azure-sre-agent-expands-inference-options-with-anthropic-eu-data-zone-and-openai-direct</id>
+        <link href="https://365community.online/azure-sre-agent-expands-inference-options-with-anthropic-eu-data-zone-and-openai-direct"/>
+        <updated>2026-12-24T06:16:04.000Z</updated>
+        <summary type="html"><![CDATA[As we've expanded Azure SRE Agent to more Azure regions, teams have gained more choice about where to deploy their agents. But for teams in Europe that wanted to use Anthropic models, deploying an agent in the EU wasn't enough:…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[When Terraform Cloud Goes Dark: Building Resilient Infrastructure as Code on Azure]]></title>
+        <id>https://365community.online/when-terraform-cloud-goes-dark-building-resilient-infrastructure-as-code-on-azure</id>
+        <link href="https://365community.online/when-terraform-cloud-goes-dark-building-resilient-infrastructure-as-code-on-azure"/>
+        <updated>2026-12-24T05:12:51.000Z</updated>
+        <summary type="html"><![CDATA[Executive summary Infrastructure resilience extends beyond keeping applications and cloud resources available. It also requires ensuring that the tools responsible for managing and recovering infrastructure remain operational during disruptions. Using the December 2026 HashiCorp incident as a case study, this article…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
         </author>
     </entry>
     <entry>
@@ -113323,171 +113394,6 @@ How to Improve Compliance with a Document Management Solution?]]></summary>
         <summary type="html"><![CDATA[Online casino site games in Finland is actually controlled by rigorous requirements as well as treatments. Accredited drivers must adhere to these policies, or even face sanctions and also various other enforcement actions. Gamers can easily make use of a range of payment methods to finance their gambling enterprise profiles. Relying on the online casino, […]]]></summary>
         <author>
             <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Microsoft Dynamics 365 ERP Services: A Catalyst for Your Business Expansion]]></title>
-        <id>https://erpsoftwareblog.com/?p=122410</id>
-        <link href="https://erpsoftwareblog.com/2024/12/microsoft-dynamics-365-erp-services-a-catalyst-for-your-business-expansion/"/>
-        <updated>2024-12-26T14:54:45.000Z</updated>
-        <summary type="html"><![CDATA[xxx
-Today, incorporating advanced technology into core operations is no longer optional but a necessity for staying competitive and achieving growth. Central to this evolution is the adoption of Dynamics 365 […]
-The post Microsoft Dynamics 365 ERP Services: A Catalyst for Your Business Expansion appeared first on ERP Software Blog.
-Better Information = Stronger Company in Tough Economy
-Hassle Free Upgrades with Dynamics GP Resellers!
-With Microsoft Dynamics GP, you really can have it all! Here's how...]]></summary>
-        <author>
-            <name>Korcomptenz Inc</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[UI UX Designer vs Developer #uiuxdesign #developermemes #funnymemes – YouTube]]></title>
-        <id>https://365community.online/ui-ux-designer-vs-developer-uiuxdesign-developermemes-funnymemes-youtube</id>
-        <link href="https://365community.online/ui-ux-designer-vs-developer-uiuxdesign-developermemes-funnymemes-youtube"/>
-        <updated>2024-12-26T14:11:55.000Z</updated>
-        <summary type="html"><![CDATA[When UI/UX designers hand over the perfect design, developers try to bring it to life, but the final design has its own twist. Watch this hilarious take on the never-ending battle of designers vs developers and the last-minute magic. 📌 Subscribe to our channel to get video updates. Click on the link to subscribe: https://www.youtube.com/channel/UCkKemMaRnFPlNLHZ0zOYfpA […]]]></summary>
-        <author>
-            <name>365 Community Online</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Split Text Into Columns Using DELIMITER Function in Excel? #exceltutorial #shorts | MindMajix – YouTube]]></title>
-        <id>https://365community.online/how-to-split-text-into-columns-using-delimiter-function-in-excel-exceltutorial-shorts-mindmajix-youtube</id>
-        <link href="https://365community.online/how-to-split-text-into-columns-using-delimiter-function-in-excel-exceltutorial-shorts-mindmajix-youtube"/>
-        <updated>2024-12-26T12:35:49.000Z</updated>
-        <summary type="html"><![CDATA[Looking for how to split text into two columns in excel? In this step-by-step tutorial, we show you how to use the Delimiter Function in excel to separate data based on commas, spaces, or other delimiters. Perfect for organizing large datasets and saving time. Datasets we used in this video: https://docs.google.com/spreadsheets/d/1_3td97t4ccOp0q2Ms6sf84xcDq3mb1q9/edit?gid=1505268617#gid=1505268617 ⏩ Learn more Excel […]]]></summary>
-        <author>
-            <name>365 Community Online</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to share Personal Views in Microsoft Dynamics 365 CE – YouTube]]></title>
-        <id>https://365community.online/how-to-share-personal-views-in-microsoft-dynamics-365-ce-youtube-2</id>
-        <link href="https://365community.online/how-to-share-personal-views-in-microsoft-dynamics-365-ce-youtube-2"/>
-        <updated>2024-12-26T12:30:18.000Z</updated>
-        <summary type="html"><![CDATA[In this video, you’ll learn how to easily share your personal views in Microsoft Dynamics 365 Customer Engagement (CE). We’ll walk you through the simple steps to share your custom views with your team or colleagues, making collaboration easier. Whether you’re managing data, leads, or customer information, sharing views ensures everyone has access to the […]]]></summary>
-        <author>
-            <name>Manish chauhan</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Dental Implants Mistakes That Will Price You $1m Over The Next ten years]]></title>
-        <id>https://365community.online/dental-implants-mistakes-that-will-price-you-1m-over-the-next-ten-years</id>
-        <link href="https://365community.online/dental-implants-mistakes-that-will-price-you-1m-over-the-next-ten-years"/>
-        <updated>2024-12-26T11:23:51.000Z</updated>
-        <summary type="html"><![CDATA[Oral implants provide a pearly white replacement alternative that is actually similar in strength to all-natural pearly whites. They additionally give convenience as well as aesthetic appeals. Candidates for dental implants have to possess healthy and balanced gum tissues as well as adequate bone tissue to sustain the dental implant. Smokers, people that squeeze their […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Unlocking Business Growth with Customer Data: Insights from Dynamics 365]]></title>
-        <id>https://erpsoftwareblog.com/?p=122400</id>
-        <link href="https://erpsoftwareblog.com/2024/12/unlocking-business-growth-with-customer-data-insights-from-dynamics-365/"/>
-        <updated>2024-12-26T09:52:54.000Z</updated>
-        <summary type="html"><![CDATA[xxx
-Today’s people have more ways to access content, make purchases, and choose brands than ever before. As a result, their expectations for excellent customer experience keep rising, even in tough […]
-The post Unlocking Business Growth with Customer Data: Insights from Dynamics 365 appeared first on ERP Software Blog.
-Tech Insider Update Features Latest ERP Enhancements to Microsoft Dynamics 365 and Full Microsoft Suite
-NONPROFIT CENTRALIZES DATA WITH MICROSOFT DYNAMICS 365 CRM
-Join Us At Dynamic Communities Summit - Booth 800]]></summary>
-        <author>
-            <name>Dynamics Square AU</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Power Automate Error: The ‘inputs.parameters’ of workflow operation of type ‘OpenApiConnection’ is not valid.]]></title>
-        <id>https://365community.online/power-automate-error-the-inputs-parameters-of-workflow-operation-of-type-openapiconnection-is-not-valid</id>
-        <link href="https://365community.online/power-automate-error-the-inputs-parameters-of-workflow-operation-of-type-openapiconnection-is-not-valid"/>
-        <updated>2024-12-26T07:18:33.000Z</updated>
-        <summary type="html"><![CDATA[I got the below error message while testing a scenario in Power Automate. The ‘inputs.parameters’ of workflow operation ‘Create_Credit_Memo’ of type ‘OpenApiConnection’ is not valid. Error details: The API operation ‘CreateRecord’ requires the property ‘item/arun_name’ to be a string of maximum length ‘100’ but is of length ‘104’. By looking at the error, we can […]]]></summary>
-        <author>
-            <name>Arun Potti</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[My Life, My Project, My Profession: How 10 Simple Dental Implants Aided Me Do Well]]></title>
-        <id>https://365community.online/my-life-my-project-my-profession-how-10-simple-dental-implants-aided-me-do-well</id>
-        <link href="https://365community.online/my-life-my-project-my-profession-how-10-simple-dental-implants-aided-me-do-well"/>
-        <updated>2024-12-26T06:07:29.000Z</updated>
-        <summary type="html"><![CDATA[Dental implants appear, believe, as well as feature like your all-natural teeth. They can easily rejuvenate your smile, make it much easier to chomp, and stop bone loss in the mouth. They are also quite simple to maintain due to the fact that they demand the exact same treatment as your natural pearly whites. This […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[T Tshirt Printing Honors: 7 Main Reason Whies They Do Not Job & What You May do Concerning It]]></title>
-        <id>https://365community.online/t-tshirt-printing-honors-7-main-reason-whies-they-do-not-job-what-you-may-do-concerning-it</id>
-        <link href="https://365community.online/t-tshirt-printing-honors-7-main-reason-whies-they-do-not-job-what-you-may-do-concerning-it"/>
-        <updated>2024-12-26T01:16:22.000Z</updated>
-        <summary type="html"><![CDATA[When it relates to t tee printing, there are a number of procedures that could be utilized. These techniques include warmth transmission and display publishing. They are simple to use as well as affordable. They likewise use adaptability in concept, colour, and size. Guarantee that your styles and logos are actually sized appropriately. Avoid small […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Dynamics ERP for Retail: The Benefits of Integrating Metafields Between Dynamics 365 Business Central and Shopify]]></title>
-        <id>https://erpsoftwareblog.com/?p=122283</id>
-        <link href="https://erpsoftwareblog.com/2024/12/dynamics-erp-for-retail-metafield-integration-between-dynamics-365-business-central-and-shopify/"/>
-        <updated>2024-12-25T21:35:48.000Z</updated>
-        <summary type="html"><![CDATA[xxx
-The Benefits of Integrating Metafields Between Business Central and Shopify In today's fast-paced digital landscape, e-commerce platforms must offer robust customization and seamless data management to stay competitive. Shopify, a […]
-The post Dynamics ERP for Retail: The Benefits of Integrating Metafields Between Dynamics 365 Business Central and Shopify appeared first on ERP Software Blog.
-Microsoft Dynamics GP Reduces ERP Costs For Popular Restaurant Chain And Food Manufacturer
-Dynamics AX for Retail Point of Sale Solution Launched
-Tools Within Microsoft Dynamics ERP Streamline Your Retail Business]]></summary>
-        <author>
-            <name>Benito Ramirez, BGR Softworks LLC</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Catering Company Blunders That Will Certainly Cost You $1m Over The Upcoming ten years]]></title>
-        <id>https://365community.online/catering-company-blunders-that-will-certainly-cost-you-1m-over-the-upcoming-ten-years</id>
-        <link href="https://365community.online/catering-company-blunders-that-will-certainly-cost-you-1m-over-the-upcoming-ten-years"/>
-        <updated>2024-12-25T19:24:40.000Z</updated>
-        <summary type="html"><![CDATA[Catering services are actually food-preparation experts who focus on cooking excellence, specialist solution, and interest to detail. They deal with respectable suppliers to get superior substances and prepare mouthwatering recipes. They team up along with clients to design menus that line up along with their dietary choices and also celebration styles. They are actually also […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Blending Tradition and Technology: C R Bhargavi’s Journey with Power Platform at Ford – YouTube]]></title>
-        <id>https://365community.online/blending-tradition-and-technology-c-r-bhargavis-journey-with-power-platform-at-ford-youtube</id>
-        <link href="https://365community.online/blending-tradition-and-technology-c-r-bhargavis-journey-with-power-platform-at-ford-youtube"/>
-        <updated>2024-12-25T17:15:03.000Z</updated>
-        <summary type="html"><![CDATA[Blending Tradition and Technology: C R Bhargavi’s Journey with Power Platform at Ford Send me a Text Message here (https://www.buzzsprout.com/twilio/text_messages/1796418/open_sms) FULL SHOW NOTES https://podcast.nz365guy.com/638 Experience the inspiring journey of C R Bhargavi, a senior software engineer at Ford Motor Company, who blends her technological expertise with her rich cultural heritage. Sparked by her father’s legacy […]]]></summary>
-        <author>
-            <name>NZ365Guy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How Power BI Empowers Data-Driven Decision Making in Organizations]]></title>
-        <id>https://erpsoftwareblog.com/?p=122498</id>
-        <link href="https://erpsoftwareblog.com/2024/12/how-power-bi-empowers-data-driven-decision-making-in-organizations/"/>
-        <updated>2024-12-25T08:25:50.000Z</updated>
-        <summary type="html"><![CDATA[xxx
-Data is the most important thing for making good decisions. From USD 33.34 billion in 2024 to USD 61.86 billion by 2029, the global business intelligence market is expected to […]
-The post How Power BI Empowers Data-Driven Decision Making in Organizations  appeared first on ERP Software Blog.
-Better Information = Stronger Company in Tough Economy
-Hassle Free Upgrades with Dynamics GP Resellers!
-With Microsoft Dynamics GP, you really can have it all! Here's how...]]></summary>
-        <author>
-            <name>Dynamics Square USA</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Dynamics ERP for Retail: Integrating Metafields Between Dynamics 365 Business Central and Shopify Directly]]></title>
-        <id>https://erpsoftwareblog.com/?p=122293</id>
-        <link href="https://erpsoftwareblog.com/2024/12/dynamics-erp-for-retail-integrating-metafields-between-dynamics-365-business-central-and-shopify-directly/"/>
-        <updated>2024-12-24T21:35:10.000Z</updated>
-        <summary type="html"><![CDATA[xxx
-Integrating Metafields Between Business Central and Shopify In this blog post, we will explore the power of Shopify metafields, the benefits they bring to customization and data management, and how […]
-The post Dynamics ERP for Retail: Integrating Metafields Between Dynamics 365 Business Central and Shopify Directly appeared first on ERP Software Blog.
-4 Reasons Why Restaurants Cook with Microsoft Dynamics GP
-Microsoft Dynamics GP Reduces ERP Costs For Popular Restaurant Chain And Food Manufacturer
-‘Tis The Season …For Physical Inventory Made Easier With Microsoft Dynamics GP]]></summary>
-        <author>
-            <name>Benito Ramirez, BGR Softworks LLC</name>
         </author>
     </entry>
     <entry>
