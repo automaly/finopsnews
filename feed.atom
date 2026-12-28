@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://automaly.github.io/finopsnews/index.html</id>
     <title>Dynamics 365 Finance &amp; Operations Feeds</title>
-    <updated>2026-12-27T03:38:16.177Z</updated>
+    <updated>2026-12-28T04:00:10.997Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://automaly.github.io/finopsnews/index.html"/>
     <link rel="self" href="https://automaly.github.io/finopsnews/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Dozer: one window for all your Claude Code sessions]]></title>
+        <id>https://365community.online/dozer-one-window-for-all-your-claude-code-sessions</id>
+        <link href="https://365community.online/dozer-one-window-for-all-your-claude-code-sessions"/>
+        <updated>2026-12-27T15:03:24.000Z</updated>
+        <summary type="html"><![CDATA[I have a Claude account for work, and one of my own. I run sessions in a lot of project folders, on more than one Mac. And at some point, I noticed that I was spending my time on the…]]></summary>
+        <author>
+            <name>Waldo</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Grower Settlements in Business Central: Pools, Advances and Deductions Without the Spreadsheet]]></title>
         <id>https://erpsoftwareblog.com/?p=161051</id>
@@ -113202,36 +113212,6 @@ With Microsoft Dynamics GP, you really can have it all! Here's how...]]></summar
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[D365 Behind the Scenes of X++ Code, Compilation, and Runtime]]></title>
-        <id>https://365community.online/d365-behind-the-scenes-of-x-code-compilation-and-runtime</id>
-        <link href="https://365community.online/d365-behind-the-scenes-of-x-code-compilation-and-runtime"/>
-        <updated>2024-12-28T14:00:57.000Z</updated>
-        <summary type="html"><![CDATA[These notes show my personal learning and interpretations, and they are not official documentation from Microsoft. The goal is to offer a deeper look into how X++ code, the compiler, and the runtime work in Dynamics 365. Where is the X++ code stored in the file system? X++ code resides in XML files that define […]]]></summary>
-        <author>
-            <name>Kurt Hatlevik</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[D365 Behind the Scenes of X++ Code, Compilation, and Runtime]]></title>
-        <id>http://kurthatlevik.com/?p=4680</id>
-        <link href="https://kurthatlevik.com/2024/12/28/d365-behind-the-scenes-of-x-code-compilation-and-runtime/"/>
-        <updated>2024-12-28T14:00:57.000Z</updated>
-        <summary type="html"><![CDATA[These notes show my personal learning and interpretations, and they are not official documentation from Microsoft. The goal is to offer a deeper look into how X++ code, the compiler, and the runtime work in Dynamics 365. Where is the X++ code stored in the file system? X++ code resides in XML files that define … Continue reading D365 Behind the Scenes of X++ Code, Compilation, and Runtime]]></summary>
-        <author>
-            <name>Kurt Hatlevik</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[30 Power BI Interview Questions For 2025 | Top Power BI Interview Questions & Answers | MindMajix – YouTube]]></title>
-        <id>https://365community.online/30-power-bi-interview-questions-for-2025-top-power-bi-interview-questions-answers-mindmajix-youtube</id>
-        <link href="https://365community.online/30-power-bi-interview-questions-for-2025-top-power-bi-interview-questions-answers-mindmajix-youtube"/>
-        <updated>2024-12-28T14:00:18.000Z</updated>
-        <summary type="html"><![CDATA[Ace your Power BI interview in 2025. This video covers frequently asked Power BI interview questions and answers perfect for freshers and experienced candidates. We have covered key conceptual questions that build a strong foundation in Power BI and give you the confidence you need to succeed in your next interview. 🔥 Join Microsoft Power […]]]></summary>
-        <author>
-            <name>365 Community Online</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[ERP Software as a service | Transform your Business Operations]]></title>
         <id>https://erpsoftwareblog.com/?p=122540</id>
         <link href="https://erpsoftwareblog.com/2024/12/erp-software-as-a-service/"/>
@@ -113244,16 +113224,6 @@ Ready to Move Your On-Premise ERP to Azure Cloud? Here’s How
 How Cloud Based ERP Architecture is Transforming the ERP Landscape?]]></summary>
         <author>
             <name>Dynamics Square CA</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Depending DevOps pipelines on Customer’s current version]]></title>
-        <id>https://365community.online/depending-devops-pipelines-on-customers-current-version</id>
-        <link href="https://365community.online/depending-devops-pipelines-on-customers-current-version"/>
-        <updated>2024-12-27T17:00:36.000Z</updated>
-        <summary type="html"><![CDATA[I wanted to add one more blogpost before the end of the year.  A short one.  But one I think might be interesting to some – and I just want to present it as an idea, nothing else.. The context Some pipelines in DevOps (or GitHub for that matter) should simply not be dependent on […]]]></summary>
-        <author>
-            <name>Waldo</name>
         </author>
     </entry>
     <entry>

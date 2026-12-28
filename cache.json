@@ -43311,6 +43311,16 @@
       "siteUrl": "https://365community.online",
       "articles": [
         {
+          "id": "https://365community.online/dozer-one-window-for-all-your-claude-code-sessions",
+          "author": "Waldo",
+          "description": "I have a Claude account for work, and one of my own. I run sessions in a lot of project folders, on more than one Mac. And at some point, I noticed that I was spending my time on the…",
+          "link": "https://365community.online/dozer-one-window-for-all-your-claude-code-sessions",
+          "publishedOn": "2026-12-27T15:03:24.000Z",
+          "wordCount": 3819,
+          "title": "Dozer: one window for all your Claude Code sessions",
+          "imageUrl": null
+        },
+        {
           "id": "https://365community.online/copilot-in-dynamics-365-business-central-no-more-an-halfway-experience",
           "author": "Stefano Demiliani",
           "description": "For a long time, Copilot in Dynamics 365 Business Central felt like a close relative of the “real” Microsoft Copilot: … More",
@@ -81049,36 +81059,6 @@
           "wordCount": 1104,
           "title": "Ready to master ALM? The New Dynamics 365 ALM Guide is Here!",
           "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/d365-behind-the-scenes-of-x-code-compilation-and-runtime",
-          "author": "Kurt Hatlevik",
-          "description": "These notes show my personal learning and interpretations, and they are not official documentation from Microsoft. The goal is to offer a deeper look into how X++ code, the compiler, and the runtime work in Dynamics 365. Where is the X++ code stored in the file system? X++ code resides in XML files that define […]",
-          "link": "https://365community.online/d365-behind-the-scenes-of-x-code-compilation-and-runtime",
-          "publishedOn": "2024-12-28T14:00:57.000Z",
-          "wordCount": 1085,
-          "title": "D365 Behind the Scenes of X++ Code, Compilation, and Runtime",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/30-power-bi-interview-questions-for-2025-top-power-bi-interview-questions-answers-mindmajix-youtube",
-          "author": null,
-          "description": "Ace your Power BI interview in 2025. This video covers frequently asked Power BI interview questions and answers perfect for freshers and experienced candidates. We have covered key conceptual questions that build a strong foundation in Power BI and give you the confidence you need to succeed in your next interview. 🔥 Join Microsoft Power […]",
-          "link": "https://365community.online/30-power-bi-interview-questions-for-2025-top-power-bi-interview-questions-answers-mindmajix-youtube",
-          "publishedOn": "2024-12-28T14:00:18.000Z",
-          "wordCount": 1348,
-          "title": "30 Power BI Interview Questions For 2025 | Top Power BI Interview Questions & Answers | MindMajix – YouTube",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/depending-devops-pipelines-on-customers-current-version",
-          "author": "Waldo",
-          "description": "I wanted to add one more blogpost before the end of the year.  A short one.  But one I think might be interesting to some – and I just want to present it as an idea, nothing else.. The context Some pipelines in DevOps (or GitHub for that matter) should simply not be dependent on […]",
-          "link": "https://365community.online/depending-devops-pipelines-on-customers-current-version",
-          "publishedOn": "2024-12-27T17:00:36.000Z",
-          "wordCount": 1065,
-          "title": "Depending DevOps pipelines on Customer’s current version",
-          "imageUrl": null
         }
       ]
     },
@@ -83510,16 +83490,6 @@
           "wordCount": 4085,
           "title": "D365 and the Mode of delivery trap",
           "imageUrl": "https://kurthatlevik.com/wp-content/uploads/2025/01/image.png"
-        },
-        {
-          "id": "http://kurthatlevik.com/?p=4680",
-          "author": "Kurt Hatlevik",
-          "description": "These notes show my personal learning and interpretations, and they are not official documentation from Microsoft. The goal is to offer a deeper look into how X++ code, the compiler, and the runtime work in Dynamics 365. Where is the X++ code stored in the file system? X++ code resides in XML files that define … Continue reading D365 Behind the Scenes of X++ Code, Compilation, and Runtime",
-          "link": "https://kurthatlevik.com/2024/12/28/d365-behind-the-scenes-of-x-code-compilation-and-runtime/",
-          "publishedOn": "2024-12-28T14:00:57.000Z",
-          "wordCount": 4661,
-          "title": "D365 Behind the Scenes of X++ Code, Compilation, and Runtime",
-          "imageUrl": "https://kurthatlevik.com/wp-content/uploads/2024/12/stressed.jpg"
         }
       ]
     },
