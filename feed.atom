@@ -2,10 +2,206 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://automaly.github.io/finopsnews/index.html</id>
     <title>Dynamics 365 Finance &amp; Operations Feeds</title>
-    <updated>2026-12-29T05:23:17.984Z</updated>
+    <updated>2026-12-30T04:19:13.617Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://automaly.github.io/finopsnews/index.html"/>
     <link rel="self" href="https://automaly.github.io/finopsnews/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Send ZUGFeRD Invoices by Email from D365FO]]></title>
+        <id>https://ax.docentric.com/?p=36218</id>
+        <link href="https://ax.docentric.com/send-zugferd-invoices-by-email-from-d365fo/"/>
+        <updated>2026-12-29T23:01:47.000Z</updated>
+        <summary type="html"><![CDATA[From January 1, 2027, most German companies must send e-invoices to their business customers. If you use Docentric in D365FO, you can continue sending invoices by email as you do today. The only difference is that the PDF now embeds the ZUGFeRD XML file. Your […]
+The post Send ZUGFeRD Invoices by Email from D365FO appeared first on Docentric AX.]]></summary>
+        <author>
+            <name>Albin Lotric</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GS1-128 SSCC labels in Business Central: What trading partners expect]]></title>
+        <id>https://erpsoftwareblog.com/?p=161106</id>
+        <link href="https://erpsoftwareblog.com/2026/12/gs1-128-sscc-labels-business-central/"/>
+        <updated>2026-12-29T21:00:50.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+GS1-128 SSCC labels identify a pallet so a retailer’s receiving dock can match one scan to the Advance Ship Notice.
+The post GS1-128 SSCC labels in Business Central: What trading partners expect appeared first on ERP Software Blog.
+Warehouse Insight Now Available for Dynamics 365 Business Central
+Optimize your Distribution Process with Advanced Warehouse Management System
+How to Choose a Mobile Computer to use with Business Central]]></summary>
+        <author>
+            <name>Insight Works</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Business Central Budgeting and Forecasting: Why Your Annual Budget Isn't Enough]]></title>
+        <id>https://erpsoftwareblog.com/?p=161226</id>
+        <link href="https://erpsoftwareblog.com/2026/12/business-central-budgeting-forecasting/"/>
+        <updated>2026-12-29T19:37:56.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+Your budget tells you what you planned. Your forecast helps you understand where you're actually heading. Let's admit it. Forecasting can be intimidating. After spending weeks, or sometimes months, preparing...
+The post Business Central Budgeting and Forecasting: Why Your Annual Budget Isn't Enough appeared first on ERP Software Blog.
+Self-Service Analytics: Exploring Your ERP Data for Maximum Insights
+How to Seamlessly Transfer Data from Excel to Microsoft Dynamics GP
+Why Are Microsoft Dynamics GP Customers Moving Their Solution to the Cloud?]]></summary>
+        <author>
+            <name>Dynamic Budgets</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Improving Lot Traceability with Barcode Scanning in Dynamics 365 BC]]></title>
+        <id>https://erpsoftwareblog.com/?p=160191</id>
+        <link href="https://erpsoftwareblog.com/2026/12/improve-lot-traceability-with-barcode-scanning-in-dynamics-365-bc/"/>
+        <updated>2026-12-29T19:01:12.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+For manufacturers using Microsoft Dynamics 365 Business Central, accurate lot traceability depends on knowing exactly which ingredients went into each batch and where those materials came from. Yet traceability can...
+The post Improving Lot Traceability with Barcode Scanning in Dynamics 365 BC appeared first on ERP Software Blog.
+Dynamics 365 Business Central and Industry-Tailored Functionality
+Microsoft Dynamics 365 Business Central: Advanced Reporting and Budgeting
+Don’t Stop the Flow: Managing a Job Shop]]></summary>
+        <author>
+            <name>Randy Smith</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Dynamics GP to Business Central Migration: What AP Needs]]></title>
+        <id>https://erpsoftwareblog.com/?p=161157</id>
+        <link href="https://erpsoftwareblog.com/2026/12/dynamics-gp-to-business-central-migration-what-ap-needs/"/>
+        <updated>2026-12-29T18:47:51.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+On 25 September 2024, Microsoft confirmed that Dynamics GP is reaching the end of its product support and has announced two major deadlines: December 31, 2029: Product enhancements, regulatory updates,...
+The post Dynamics GP to Business Central Migration: What AP Needs appeared first on ERP Software Blog.
+Better Information = Stronger Company in Tough Economy
+Hassle Free Upgrades with Dynamics GP Resellers!
+With Microsoft Dynamics GP, you really can have it all! Here's how...]]></summary>
+        <author>
+            <name>MetaViewer AP Automation</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[8 Essential Features to Look for in Pharmaceutical Distribution Software]]></title>
+        <id>https://erpsoftwareblog.com/?p=161212</id>
+        <link href="https://erpsoftwareblog.com/2026/12/pharmaceutical-distribution-software-features/"/>
+        <updated>2026-12-29T17:46:50.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+Good pharmaceutical distribution software does eight things inside one order flow: it tracks every lot and expiry date, exchanges DSCSA serial data, handles controlled substance orders, monitors for suspicious orders,...
+The post 8 Essential Features to Look for in Pharmaceutical Distribution Software appeared first on ERP Software Blog.
+Solving Supply Chain Management Problems with Business Central
+Microsoft Dynamics 365 Business Central Supply Chain Management Functionality
+Sunrise Technologies’ Sunrise 365® Supply Chain for Microsoft Dynamics 365 Is TEC Certified for ERP for Fashion Industries]]></summary>
+        <author>
+            <name>MetaOption LLC</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Simplify Overtime and Tip Reporting in Dynamics GP with OVTPremium]]></title>
+        <id>https://erpsoftwareblog.com/?p=159327</id>
+        <link href="https://erpsoftwareblog.com/2026/12/simplify-overtime-and-tip-reporting-in-dynamics-gp-with-ovtpremium/"/>
+        <updated>2026-12-29T17:00:01.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+Author: Admin One, Implementation Specialists Payroll compliance is becoming increasingly complex, especially for organizations that manage overtime, premium pay, and tips. Accurate W-2 reporting is critical, yet manual calculations and...
+The post Simplify Overtime and Tip Reporting in Dynamics GP with OVTPremium appeared first on ERP Software Blog.
+Better Information = Stronger Company in Tough Economy
+Hassle Free Upgrades with Dynamics GP Resellers!
+With Microsoft Dynamics GP, you really can have it all! Here's how...]]></summary>
+        <author>
+            <name>Leah Breuer</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Special Pricing Agreements in Business Central: How Distributors Can Recover What They Earn]]></title>
+        <id>https://erpsoftwareblog.com/?p=161203</id>
+        <link href="https://erpsoftwareblog.com/2026/12/special-pricing-agreements-in-business-central-how-distributors-can-recover-what-they-earn/"/>
+        <updated>2026-12-29T16:46:20.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+In wholesale distribution, offering competitive pricing while maintaining healthy margins is a constant balancing act. Special pricing agreements (SPAs) play an important role in helping distributors achieve both. By negotiating...
+The post Special Pricing Agreements in Business Central: How Distributors Can Recover What They Earn appeared first on ERP Software Blog.
+Choosing the Right AP Automation Solution: Checklist
+Microsoft Dynamics GP Phase-Out: Smooth ERP Transition
+Automated Vendor Validation: Secure and Simplify AP Compliance]]></summary>
+        <author>
+            <name>Vyas Consulting</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sharing to learn. A test that passes even when Cancel saves the note]]></title>
+        <id>https://365community.online/sharing-to-learn-a-test-that-passes-even-when-cancel-saves-the-note</id>
+        <link href="https://365community.online/sharing-to-learn-a-test-that-passes-even-when-cancel-saves-the-note"/>
+        <updated>2026-12-29T11:35:00.000Z</updated>
+        <summary type="html"><![CDATA[On 3 May I wrote about how AI agents can use BCQuality, Microsoft’s collection of development practices for Business Central. It became the most viewed article on TechSphere Dynamics this year, with 1,458 views by 28 December. In December I…]]></summary>
+        <author>
+            <name>jarmesto</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[D365: Giving Copilot access to ALL the X++ source code]]></title>
+        <id>https://365community.online/d365-giving-copilot-access-to-all-the-x-source-code</id>
+        <link href="https://365community.online/d365-giving-copilot-access-to-all-the-x-source-code"/>
+        <updated>2026-12-29T08:07:39.000Z</updated>
+        <summary type="html"><![CDATA[I guess most of you working with Dynamics 365 have spent quite some time reading Microsoft Learn, searching the internet, asking colleagues and lately also asking your favorite AI about how D365 actually works. But as many of you know,…]]></summary>
+        <author>
+            <name>Kurt Hatlevik</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[D365: Giving Copilot access to ALL the X++ source code]]></title>
+        <id>https://kurthatlevik.com/?p=5731</id>
+        <link href="https://kurthatlevik.com/2026/12/29/d365-giving-copilot-access-to-all-the-x-source-code/"/>
+        <updated>2026-12-29T08:07:39.000Z</updated>
+        <summary type="html"><![CDATA[I guess most of you working with Dynamics 365 have spent quite some time reading Microsoft Learn, searching the internet, asking colleagues and lately also asking your favorite AI about how D365 actually works. But as many of you know, I have always preferred to look into the X++ source code to understand what is … Continue reading D365: Giving Copilot access to ALL the X++ source code]]></summary>
+        <author>
+            <name>Kurt Hatlevik</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Business Central 29: How will it affect your custom reports?]]></title>
+        <id>https://erpsoftwareblog.com/?p=161185</id>
+        <link href="https://erpsoftwareblog.com/2026/12/business-central-29-custom-report-layout-migration/"/>
+        <updated>2026-12-29T07:27:13.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+Introduction: What’s changing with custom report layouts in Business Central 29? Custom report layouts determine how Business Central presents information in documents such as sales invoices, credit memos, purchase orders,...
+The post Business Central 29: How will it affect your custom reports? appeared first on ERP Software Blog.
+Better Information = Stronger Company in Tough Economy
+Hassle Free Upgrades with Dynamics GP Resellers!
+With Microsoft Dynamics GP, you really can have it all! Here's how...]]></summary>
+        <author>
+            <name>LevelShift</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Quality Management in Business Central: Improving Manufacturing Inspections, Traceability, and Inventory Control]]></title>
+        <id>https://erpsoftwareblog.com/?p=161181</id>
+        <link href="https://erpsoftwareblog.com/2026/12/quality-management-in-business-central-improving-manufacturing-inspections-traceability-and-inventory-control/"/>
+        <updated>2026-12-29T06:37:19.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+Effective quality management in manufacturing requires inspections to be integrated with inventory and production workflows. Manufacturers therefore need more than inspection records; they need quality checks linked to the inventory...
+The post Quality Management in Business Central: Improving Manufacturing Inspections, Traceability, and Inventory Control appeared first on ERP Software Blog.
+How to Reduce Microsoft Licensing Costs
+When Business Central Customization Makes Sense
+5 Steps to a Successful Implementation of Your New Accounting System]]></summary>
+        <author>
+            <name>Alletec ( All e Technologies)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Won Before the Workshop: Discovery and Requirements with AI for Dynamics 365 ERP Consultants (Part 2)]]></title>
+        <id>http://exploredynamics365.home.blog/?p=3249</id>
+        <link href="https://exploredynamics365.home.blog/2026/12/29/won-before-the-workshop-discovery-and-requirements-with-ai-for-dynamics-365-erp-consultants-part-2/"/>
+        <updated>2026-12-29T06:19:06.000Z</updated>
+        <summary type="html"><![CDATA[Discover isn’t won in the workshop. It’s won in the days before it and the hours after it. This week you’re the procure-to-pay consultant on Fabrikam, a UK and India manufacturer moving from Dynamics AX 2012 to Dynamics 365. On Thursday you run your first workshop with their finance team. You’ll walk in prepared like […]]]></summary>
+        <author>
+            <name>Saurabh Bharti</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Won Before the Workshop: Discovery and Requirements with AI for Dynamics 365 ERP Consultants (Part 2)]]></title>
+        <id>http://exploredynamics365.home.blog/?p=3249</id>
+        <link href="https://exploredynamics365.home.blog/2026/12/29/won-before-the-workshop-discovery-and-requirements-with-ai-for-dynamics-365-erp-consultants-part-2/"/>
+        <updated>2026-12-29T06:19:06.000Z</updated>
+        <summary type="html"><![CDATA[Discover isn’t won in the workshop. It’s won in the days before it and the hours after it. This week you’re the procure-to-pay consultant on Fabrikam, a UK and India manufacturer moving from Dynamics AX 2012 to Dynamics 365. On Thursday you run your first workshop with their finance team. You’ll walk in prepared like […]]]></summary>
+        <author>
+            <name>Saurabh Bharti</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Best Payment Processing Solutions for Fire and Life Safety Companies Using Business Central]]></title>
         <id>https://erpsoftwareblog.com/?p=161151</id>
@@ -62,6 +258,16 @@ With Microsoft Dynamics GP, you really can have it all! Here's how...]]></summar
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Look Back at Your Year with OneDrive’s 2026 Rewind]]></title>
+        <id>https://365community.online/look-back-at-your-year-with-onedrives-2026-rewind</id>
+        <link href="https://365community.online/look-back-at-your-year-with-onedrives-2026-rewind"/>
+        <updated>2026-12-28T17:59:43.000Z</updated>
+        <summary type="html"><![CDATA[As 2026 comes to a close, here's a chance to look back on the moments that made your year special. We take a lot of photos over the year, capturing the big moments and the small ones: a birthday, a…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[7 Factors Affecting Shipping Costs in Dynamics 365 Business Central]]></title>
         <id>https://erpsoftwareblog.com/?p=161144</id>
         <link href="https://erpsoftwareblog.com/2026/12/factors-affecting-shipping-costs-business-central/"/>
@@ -92,6 +298,16 @@ Using Dynamics 365 Customer Engagement to Create a Great Customer Experience]]><
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Holiday how-to, Part 3: Secure access to AI apps and agents in 2027 with Microsoft Entra Suite]]></title>
+        <id>https://365community.online/holiday-how-to-part-3-secure-access-to-ai-apps-and-agents-in-2027-with-microsoft-entra-suite</id>
+        <link href="https://365community.online/holiday-how-to-part-3-secure-access-to-ai-apps-and-agents-in-2027-with-microsoft-entra-suite"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <summary type="html"><![CDATA[This is the final post in the Microsoft Entra Suite Holiday How-To Series. If you missed them, start with Part 1 on least-privilege access and Part 2 on VPN replacement. Every prompt is a chance for data to leave. Employees…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Dynamics GP to Business Central Procurement Migration (2026)]]></title>
         <id>https://erpsoftwareblog.com/?p=160537</id>
         <link href="https://erpsoftwareblog.com/2026/12/dynamics-gp-to-business-central-procurement-migration-2026/"/>
@@ -104,6 +320,16 @@ Best Practices For Dispatchers
 How to Enhance User Security and Productivity in Dynamics 365 Business Central with Advanced User Management]]></summary>
         <author>
             <name>ReQlogic</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Full and Differential Backups on Secondary Replicas in SQL Server 2025]]></title>
+        <id>https://365community.online/full-and-differential-backups-on-secondary-replicas-in-sql-server-2025</id>
+        <link href="https://365community.online/full-and-differential-backups-on-secondary-replicas-in-sql-server-2025"/>
+        <updated>2026-12-28T14:33:10.000Z</updated>
+        <summary type="html"><![CDATA[What changes in SQL Server 2025 What changes in SQL Server 2025 In SQL Server 2022 and earlier, a secondary could take regular log backups and copy-only full backups but not differential database backups. A copy-only full is useful for…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
         </author>
     </entry>
     <entry>
@@ -2138,6 +2364,21 @@ How Can Dynamics Users Get Smarter with Time Tracking?
 Why Your Business Needs ERP as a Platform: Flexibility]]></summary>
         <author>
             <name>Data Courage</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CIOReview Recognizes Volt Technologies as a Top Business Central Partner for 2026]]></title>
+        <id>https://erpsoftwareblog.com/?p=160462</id>
+        <link href="https://erpsoftwareblog.com/2026/12/volt-technologies-cioreview-business-central-2026/"/>
+        <updated>2026-12-15T10:46:38.000Z</updated>
+        <summary type="html"><![CDATA[xxx
+Volt Technologies has been named the exclusive recipient of CIOReview’s “Top Microsoft Solutions Partner For Dynamics 365 Business Central 2026” recognition. The profile highlights Volt’s work helping small and mid-sized...
+The post CIOReview Recognizes Volt Technologies as a Top Business Central Partner for 2026 appeared first on ERP Software Blog.
+How to Reduce Microsoft Licensing Costs
+When Business Central Customization Makes Sense
+5 Steps to a Successful Implementation of Your New Accounting System]]></summary>
+        <author>
+            <name>Volt Technologies</name>
         </author>
     </entry>
     <entry>
@@ -113286,105 +113527,6 @@ iOS 7 Prepares Apple for the Enterprise
 What is the Chinese New Year and How to Plan Your Supply Chain]]></summary>
         <author>
             <name>StockIQ Technologies</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Getting OnDelete value for Table metadata browser]]></title>
-        <id>https://alexvoy.blogspot.com/2024/12/getting-ondelete-value-for-table.html</id>
-        <link href="https://alexvoy.blogspot.com/2024/12/getting-ondelete-value-for-table.html"/>
-        <updated>2024-12-30T16:08:00.004Z</updated>
-        <summary type="html"><![CDATA[Thanks to Martin Drab's article New metadata API – Goshoom.NET Dev Blog, I refactored one method of my Table Metadata browser by using Microsoft.Dynamics.AX.Metadata.MetaModel API to loop through the list of table relations.
-
-public static wzhRelatedTablesTmp populateRelatedTables(TableId _tableId, FieldId _fieldId)
-    {
-        wzhRelatedTablesTmp                     wzhRelatedTablesTmp;
-
-        System.Collections.IEnumerable          relations;
-        System.Collections.IEnumerator          enumRelations;
-        System.Collections.IEnumerable          constraints;
-        System.Collections.IEnumerator          enumConstraints;
-        mtdModel.AxTableRelation                relation;
-        mtdModel.AxTableRelationConstraint      constraint;
-        mtdModel.AxTableRelationConstrai…]]></summary>
-        <author>
-            <name>Adventures in Axapta world</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[It’s the end of the year and I’m thinking about AI…]]></title>
-        <id>https://365community.online/its-the-end-of-the-year-and-im-thinking-about-ai</id>
-        <link href="https://365community.online/its-the-end-of-the-year-and-im-thinking-about-ai"/>
-        <updated>2024-12-30T15:38:44.000Z</updated>
-        <summary type="html"><![CDATA[I usually use the short holiday working period between Christmas and the new year for fully recharging my batteries and to relax my mind. This is the period where I usually slow down the usage of my computers and where I increase my favourite sport activities (running and cycling, more cycling now). But when the […]]]></summary>
-        <author>
-            <name>Stefano Demiliani</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Microsoft Dynamics 365 for the Energy Industry: Powering Transformation and Efficiency]]></title>
-        <id>https://erpsoftwareblog.com/?p=122507</id>
-        <link href="https://erpsoftwareblog.com/2024/12/dynamics-365-for-the-energy-industry/"/>
-        <updated>2024-12-30T13:19:35.000Z</updated>
-        <summary type="html"><![CDATA[xxx
-The energy sector, a cornerstone of the global economy, faces challenges ranging from fluctuating demands to stringent environmental regulations. As the industry evolves, companies are increasingly turning to advanced technology […]
-The post Microsoft Dynamics 365 for the Energy Industry: Powering Transformation and Efficiency appeared first on ERP Software Blog.
-Register Now for JourneyTEAM’s 2021 Business Technology Summit
-JourneyTEAM's Tech Insider Update Webinar May 17th, 2022
-Outsourcing Application Maintenance Support Can Save Your Business More Than It Costs]]></summary>
-        <author>
-            <name>Dynamics Square UK</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Stop Autoplay of Gifs in Microsoft Teams]]></title>
-        <id>https://365community.online/stop-autoplay-of-gifs-in-microsoft-teams</id>
-        <link href="https://365community.online/stop-autoplay-of-gifs-in-microsoft-teams"/>
-        <updated>2024-12-30T11:00:30.000Z</updated>
-        <summary type="html"><![CDATA[Most companies using Microsoft products in anything other than a minor way will also be using Microsoft Teams, which allows for communication and collaboration. The last few companies I’ve worked at have all used it, so I’m fairly used to it now. Usually the chat feature is good, allowing you to communicate with others, but […]]]></summary>
-        <author>
-            <name>Ian Grieve</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to send an interactive Adaptive Card in an email using Power Automate flow in D365 CRM – YouTube]]></title>
-        <id>https://365community.online/how-to-send-an-interactive-adaptive-card-in-an-email-using-power-automate-flow-in-d365-crm-youtube</id>
-        <link href="https://365community.online/how-to-send-an-interactive-adaptive-card-in-an-email-using-power-automate-flow-in-d365-crm-youtube"/>
-        <updated>2024-12-30T09:30:02.000Z</updated>
-        <summary type="html"><![CDATA[Send Adaptive Card in Email via Power Automate Flow & Create Record in Feedback Entity In this video, learn how to create a dynamic, interactive solution using Power Automate! 🚀   We’ll explore step-by-step how to send an Adaptive Card in an email via Power Automate and use the feedback collected to create a record […]]]></summary>
-        <author>
-            <name>Manish chauhan</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Docentric Label Browser for D365FO]]></title>
-        <id>https://ax.docentric.com/?p=29578</id>
-        <link href="https://ax.docentric.com/docentric-label-browser/"/>
-        <updated>2024-12-30T09:21:36.000Z</updated>
-        <summary type="html"><![CDATA[Have you ever been stuck trying to find a label in Dynamics 365 Finance and Operations (D365FO) but didn’t have access to a development environment? Maybe you’ve been deep into report creation or doing other improvements, needing the perfect label, but had to bother a […]
-The post Docentric Label Browser for D365FO appeared first on Docentric AX.]]></summary>
-        <author>
-            <name>Adria Ariste Santacreu</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Copy Text to Clipboard in D365FO]]></title>
-        <id>https://ax.docentric.com/?p=29708</id>
-        <link href="https://ax.docentric.com/copy-text-to-clipboard-in-d365fo/"/>
-        <updated>2024-12-30T09:21:24.000Z</updated>
-        <summary type="html"><![CDATA[Wouldn’t it be fantastic if Dynamics 365 Finance and Operations (D365FO) included a feature to copy text to the clipboard with just a button click? We could do this in previous versions, but since the D365FO client is a web application, we can't do that […]
-The post Copy Text to Clipboard in D365FO appeared first on Docentric AX.]]></summary>
-        <author>
-            <name>Adria Ariste Santacreu</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Enhancing Power Fx Formulas with Copilot in Canvas Apps]]></title>
-        <id>https://365community.online/enhancing-power-fx-formulas-with-copilot-in-canvas-apps</id>
-        <link href="https://365community.online/enhancing-power-fx-formulas-with-copilot-in-canvas-apps"/>
-        <updated>2024-12-30T06:26:45.000Z</updated>
-        <summary type="html"><![CDATA[Copilot is an AI-powered feature in Power Apps Studio that streamlines the process of creating and modifying Power Fx formulas in Canvas Apps. This innovative tool allows you to leverage natural language to interact with the formula bar, making it easier to build and understand formulas. With Copilot, you can: Generate Power Fx Formulas: Simply […]]]></summary>
-        <author>
-            <name>Inogic</name>
         </author>
     </entry>
     <entry>
