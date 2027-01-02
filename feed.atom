@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://automaly.github.io/finopsnews/index.html</id>
     <title>Dynamics 365 Finance &amp; Operations Feeds</title>
-    <updated>2027-01-01T04:46:08.599Z</updated>
+    <updated>2027-01-02T04:13:23.913Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://automaly.github.io/finopsnews/index.html"/>
     <link rel="self" href="https://automaly.github.io/finopsnews/feed.atom"/>
@@ -5474,29 +5474,6 @@ MS ODATA Link
 
 
 Keep Daxing!!]]></summary>
-        <author>
-            <name>Dynamics World</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to assign the generated token to a global variable and use it in Postman]]></title>
-        <id>https://kishoredynamics11.blogspot.com/2025/01/how-to-assign-generated-token-to-global.html</id>
-        <link href="https://kishoredynamics11.blogspot.com/2025/01/how-to-assign-generated-token-to-global.html"/>
-        <updated>2025-01-02T07:00:00.000Z</updated>
-        <summary type="html"><![CDATA[How to assign the generated token to a global variable and use of environments in Postman:
-            Copying the token and assigning it to different requests can be difficult. Instead, you can create a variable and assign the token to that variable. In your requests, you can use the variable directly. Simply trigger the token URL, and then proceed to trigger your GET or POST requests.
-
-Generate Token and Assign to Global variable: 
-           1. Click on the main collection, which will populate the right-side window. Select the "Variables" tab and add the variables you need.
-                For the Resource variable, I am assigning my dev machine URL.
-
-
-
-
-
-
-            2. For the AccessToken variable field, I want to capture the generated token after triggering the API.
-            3.Cre…]]></summary>
         <author>
             <name>Dynamics World</name>
         </author>
